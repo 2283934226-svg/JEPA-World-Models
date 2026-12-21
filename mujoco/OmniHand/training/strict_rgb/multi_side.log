@@ -1,0 +1,15 @@
+initial 50 96
+[4, 3, 0, 4, 4, 2, 4, 4, 0, 2, 4, 3]
+search-0 50 144
+validation-0 68 96
+[4, 4, 4, 4, 4, 2, 4, 4, 2, 4, 4, 4]
+search-1 52 144
+validation-1 64 96
+[4, 4, 4, 4, 4, 3, 4, 4, 4, 4, 4, 4]
+search-2 61 144
+validation-2 76 96
+[4, 4, 4, 4, 4, 3, 4, 4, 4, 4, 4, 4]
+overhead 84 140
+{'counts': {'cylinder': 10, 'box': 5, 'sphere': 9, 'tall_cylinder': 10, 'rectangular_block': 9, 'ellipsoid': 7, 'wide_cylinder': 9, 'short_block': 10, 'capsule': 1, 'small_cube': 0, 'flat_oval': 0, 'medium_cylinder': 4, 'new_cube': 0, 'new_cylinder': 10}, 'total': 84}
+horizontal 109 140
+{'counts': {'cylinder': 10, 'box': 7, 'sphere': 7, 'tall_cylinder': 10, 'rectangular_block': 9, 'ellipsoid': 5, 'wide_cylinder': 10, 'short_block': 9, 'capsule': 8, 'small_cube': 6, 'flat_oval': 10, 'medium_cylinder': 10, 'new_cube': 8, 'new_cylinder': 0}, 'total': 109}

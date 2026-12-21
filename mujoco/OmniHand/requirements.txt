@@ -1,0 +1,2 @@
+mujoco==3.3.7
+opencv-contrib-python==4.12.0.88

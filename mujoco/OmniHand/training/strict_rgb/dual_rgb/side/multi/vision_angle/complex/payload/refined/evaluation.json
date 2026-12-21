@@ -1,0 +1,124 @@
+{
+  "seed": 68715,
+  "gains": [
+    -0.008,
+    -0.011,
+    0.0007,
+    0.18
+  ],
+  "repeats": 10,
+  "fixed": {
+    "teacup": {
+      "74": {
+        "verified": 10
+      },
+      "94": {
+        "verified": 10
+      },
+      "114": {
+        "verified": 10
+      },
+      "134": {
+        "verified": 10
+      },
+      "154": {
+        "verified": 10
+      },
+      "164": {
+        "verified": 10
+      },
+      "169": {
+        "rim risk": 7,
+        "verified": 3
+      }
+    },
+    "pen": {
+      "12": {
+        "hold criteria": 6,
+        "penetration limit": 3,
+        "verified": 1
+      },
+      "16": {
+        "penetration limit": 7,
+        "hold criteria": 2,
+        "verified": 1
+      },
+      "22": {
+        "penetration limit": 4,
+        "hold criteria": 4,
+        "verified": 2
+      }
+    },
+    "asymmetric": {
+      "35": {
+        "verified": 10
+      },
+      "56": {
+        "verified": 10
+      },
+      "90": {
+        "verified": 10
+      },
+      "120": {
+        "verified": 10
+      }
+    }
+  },
+  "feedback": {
+    "teacup": {
+      "74": {
+        "verified": 10
+      },
+      "94": {
+        "verified": 10
+      },
+      "114": {
+        "verified": 10
+      },
+      "134": {
+        "verified": 10
+      },
+      "154": {
+        "verified": 10
+      },
+      "164": {
+        "verified": 10
+      },
+      "169": {
+        "rim risk": 7,
+        "verified": 3
+      }
+    },
+    "pen": {
+      "12": {
+        "hold criteria": 6,
+        "penetration limit": 3,
+        "verified": 1
+      },
+      "16": {
+        "penetration limit": 7,
+        "hold criteria": 2,
+        "placement criteria": 1
+      },
+      "22": {
+        "penetration limit": 4,
+        "hold criteria": 4,
+        "verified": 2
+      }
+    },
+    "asymmetric": {
+      "35": {
+        "verified": 10
+      },
+      "56": {
+        "verified": 10
+      },
+      "90": {
+        "verified": 10
+      },
+      "120": {
+        "verified": 10
+      }
+    }
+  }
+}

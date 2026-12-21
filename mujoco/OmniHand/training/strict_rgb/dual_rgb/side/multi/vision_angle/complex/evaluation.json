@@ -1,0 +1,14 @@
+{
+  "seed": 98200,
+  "trials_per_object": 12,
+  "baseline": {
+    "teacup": 0,
+    "pen": 0,
+    "asymmetric": 12
+  },
+  "adapted": {
+    "teacup": 12,
+    "pen": 0,
+    "asymmetric": 12
+  }
+}

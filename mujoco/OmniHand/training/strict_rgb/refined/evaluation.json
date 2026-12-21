@@ -1,0 +1,82 @@
+{
+  "seed": 421,
+  "chosen": [
+    "mean-1",
+    "elite-0",
+    "ppo-3",
+    "ppo-0",
+    "mean-3",
+    "ppo-2"
+  ],
+  "validation": [
+    [
+      6,
+      3.5694134990939705
+    ],
+    [
+      3,
+      2.4776022530635817
+    ],
+    [
+      6,
+      3.4713091693183866
+    ],
+    [
+      1,
+      0.42240829517668227
+    ],
+    [
+      6,
+      3.5797545303028606
+    ],
+    [
+      0,
+      0.45677424572590963
+    ]
+  ],
+  "reference": {
+    "counts": {
+      "cylinder": 7,
+      "box": 0,
+      "sphere": 0,
+      "tall_cylinder": 0,
+      "rectangular_block": 1,
+      "ellipsoid": 0,
+      "wide_cylinder": 0,
+      "short_block": 3
+    },
+    "seen": 8,
+    "novel": 3,
+    "worst_rgb_mm": 0.4623144110257772
+  },
+  "first_ppo": {
+    "counts": {
+      "cylinder": 4,
+      "box": 4,
+      "sphere": 0,
+      "tall_cylinder": 1,
+      "rectangular_block": 7,
+      "ellipsoid": 0,
+      "wide_cylinder": 1,
+      "short_block": 0
+    },
+    "seen": 16,
+    "novel": 1,
+    "worst_rgb_mm": 0.4623144110257772
+  },
+  "refined": {
+    "counts": {
+      "cylinder": 6,
+      "box": 4,
+      "sphere": 10,
+      "tall_cylinder": 1,
+      "rectangular_block": 8,
+      "ellipsoid": 0,
+      "wide_cylinder": 0,
+      "short_block": 7
+    },
+    "seen": 29,
+    "novel": 7,
+    "worst_rgb_mm": 0.4623144110257772
+  }
+}

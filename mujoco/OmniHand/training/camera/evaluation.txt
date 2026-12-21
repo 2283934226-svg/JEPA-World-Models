@@ -1,0 +1,9 @@
+Training shapes, held-out poses (8 per object)
+Prior: {'cylinder': 0, 'box': 1, 'sphere': 0, 'tall_cylinder': 0, 'rectangular_block': 0, 'ellipsoid': 1, 'capsule': 0}, reward 2.031
+PPO:   {'cylinder': 0, 'box': 2, 'sphere': 1, 'tall_cylinder': 0, 'rectangular_block': 3, 'ellipsoid': 1, 'capsule': 0}, reward 2.389
+Max RGB target error: 0.31 mm
+
+Unseen shapes and poses (12 per object)
+Prior: {'wide_cylinder': 0, 'short_block': 0}, reward 1.044
+PPO:   {'wide_cylinder': 1, 'short_block': 0}, reward 1.349
+Max RGB target error: 0.32 mm

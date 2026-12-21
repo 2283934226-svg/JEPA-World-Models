@@ -1,0 +1,21 @@
+# 环境与缓存
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+.ros-deps/
+agilink_omnihand_sdk-main/
+sdk.zip
+
+# 大文件（保留在原工作区 / 归档 zip）
+*.webm
+*.mp4
+*.zip
+mujoco/sim_mujoco-*/
+mujoco/archives/
+mujoco/Log/
+
+# 临时
+tmp/
+*.log.tmp

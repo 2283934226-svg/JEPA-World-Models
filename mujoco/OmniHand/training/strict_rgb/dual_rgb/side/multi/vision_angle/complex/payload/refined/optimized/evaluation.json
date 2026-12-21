@@ -1,0 +1,119 @@
+{
+  "seed": 56581,
+  "repeats": 10,
+  "original": {
+    "teacup": {
+      "74": {
+        "verified": 10
+      },
+      "94": {
+        "verified": 10
+      },
+      "114": {
+        "verified": 10
+      },
+      "134": {
+        "verified": 10
+      },
+      "154": {
+        "verified": 10
+      },
+      "164": {
+        "verified": 10
+      },
+      "169": {
+        "rim risk": 6,
+        "verified": 4
+      }
+    },
+    "pen": {
+      "12": {
+        "hold criteria": 3,
+        "penetration limit": 7
+      },
+      "16": {
+        "hold criteria": 3,
+        "penetration limit": 5,
+        "placement criteria": 2
+      },
+      "22": {
+        "penetration limit": 5,
+        "verified": 1,
+        "placement criteria": 2,
+        "hold criteria": 2
+      }
+    },
+    "asymmetric": {
+      "35": {
+        "verified": 10
+      },
+      "56": {
+        "verified": 10
+      },
+      "90": {
+        "verified": 10
+      },
+      "120": {
+        "verified": 10
+      }
+    }
+  },
+  "optimized": {
+    "teacup": {
+      "74": {
+        "verified": 10
+      },
+      "94": {
+        "verified": 10
+      },
+      "114": {
+        "verified": 10
+      },
+      "134": {
+        "verified": 10
+      },
+      "154": {
+        "verified": 10
+      },
+      "164": {
+        "verified": 10
+      },
+      "169": {
+        "verified": 7,
+        "rim risk": 3
+      }
+    },
+    "pen": {
+      "12": {
+        "penetration limit": 8,
+        "verified": 1,
+        "hold criteria": 1
+      },
+      "16": {
+        "penetration limit": 8,
+        "verified": 1,
+        "hold criteria": 1
+      },
+      "22": {
+        "penetration limit": 6,
+        "verified": 2,
+        "placement criteria": 1,
+        "hold criteria": 1
+      }
+    },
+    "asymmetric": {
+      "35": {
+        "verified": 10
+      },
+      "56": {
+        "verified": 10
+      },
+      "90": {
+        "verified": 10
+      },
+      "120": {
+        "verified": 10
+      }
+    }
+  }
+}

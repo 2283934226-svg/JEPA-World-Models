@@ -1,0 +1,3 @@
+Held-out, 20 each (cylinder, box, sphere)
+Baseline: reward 2.246, successes [3, 2, 1]
+Selected PPO: reward 3.187, successes [2, 11, 0]

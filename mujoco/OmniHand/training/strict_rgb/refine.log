@@ -1,0 +1,43 @@
+4 validation-reference 6 / 36
+valid [4, 0, 0, 1, 1, 0] ['reference', 'reference', 'reference', 'reference', 'reference', 'reference']
+13 search-0 11 / 144
+16 validation-elite-0 12 / 36
+valid [4, 3, 0, 1, 5, 0] ['reference', 'elite-0', 'reference', 'reference', 'elite-0', 'reference']
+18 validation-mean-0 7 / 36
+valid [4, 3, 0, 1, 5, 0] ['reference', 'elite-0', 'mean-0', 'reference', 'elite-0', 'reference']
+29 search-1 12 / 144
+32 validation-elite-1 17 / 36
+valid [4, 3, 4, 1, 5, 0] ['reference', 'elite-0', 'elite-1', 'reference', 'elite-0', 'reference']
+35 validation-mean-1 10 / 36
+valid [6, 3, 4, 1, 5, 0] ['mean-1', 'elite-0', 'elite-1', 'reference', 'elite-0', 'reference']
+45 search-2 17 / 144
+48 validation-elite-2 11 / 36
+valid [6, 3, 5, 1, 5, 0] ['mean-1', 'elite-0', 'elite-2', 'reference', 'elite-0', 'elite-2']
+51 validation-mean-2 10 / 36
+valid [6, 3, 5, 1, 5, 0] ['mean-1', 'elite-0', 'elite-2', 'reference', 'elite-0', 'elite-2']
+63 search-3 24 / 144
+66 validation-elite-3 10 / 36
+valid [6, 3, 5, 1, 5, 0] ['mean-1', 'elite-0', 'elite-2', 'reference', 'elite-0', 'elite-2']
+70 validation-mean-3 12 / 36
+valid [6, 3, 5, 1, 6, 0] ['mean-1', 'elite-0', 'elite-2', 'reference', 'mean-3', 'elite-2']
+78 ppo-0 27 / 96
+82 validation-ppo-0 17 / 36
+valid [6, 3, 5, 1, 6, 0] ['mean-1', 'elite-0', 'ppo-0', 'ppo-0', 'mean-3', 'elite-2']
+90 ppo-1 33 / 96
+93 validation-ppo-1 17 / 36
+valid [6, 3, 5, 1, 6, 0] ['mean-1', 'elite-0', 'ppo-1', 'ppo-0', 'mean-3', 'elite-2']
+102 ppo-2 30 / 96
+105 validation-ppo-2 17 / 36
+valid [6, 3, 6, 1, 6, 0] ['mean-1', 'elite-0', 'ppo-2', 'ppo-0', 'mean-3', 'ppo-2']
+114 ppo-3 35 / 96
+117 validation-ppo-3 18 / 36
+valid [6, 3, 6, 1, 6, 0] ['mean-1', 'elite-0', 'ppo-3', 'ppo-0', 'mean-3', 'ppo-2']
+126 ppo-4 31 / 96
+129 validation-ppo-4 16 / 36
+valid [6, 3, 6, 1, 6, 0] ['mean-1', 'elite-0', 'ppo-3', 'ppo-0', 'mean-3', 'ppo-2']
+135 test-reference 11 / 80
+reference {'counts': {'cylinder': 7, 'box': 0, 'sphere': 0, 'tall_cylinder': 0, 'rectangular_block': 1, 'ellipsoid': 0, 'wide_cylinder': 0, 'short_block': 3}, 'seen': 8, 'novel': 3, 'worst_rgb_mm': 0.4623144110257772}
+141 test-first_ppo 17 / 80
+first_ppo {'counts': {'cylinder': 4, 'box': 4, 'sphere': 0, 'tall_cylinder': 1, 'rectangular_block': 7, 'ellipsoid': 0, 'wide_cylinder': 1, 'short_block': 0}, 'seen': 16, 'novel': 1, 'worst_rgb_mm': 0.4623144110257772}
+149 test-refined 36 / 80
+refined {'counts': {'cylinder': 6, 'box': 4, 'sphere': 10, 'tall_cylinder': 1, 'rectangular_block': 8, 'ellipsoid': 0, 'wide_cylinder': 0, 'short_block': 7}, 'seen': 29, 'novel': 7, 'worst_rgb_mm': 0.4623144110257772}

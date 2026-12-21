@@ -1,0 +1,31 @@
+{
+  "seed": 61092,
+  "trials_per_object": 20,
+  "original": {
+    "teacup": {
+      "penetration limit": 14,
+      "hold criteria": 4,
+      "verified": 2
+    },
+    "pen": {
+      "penetration limit": 19,
+      "hold criteria": 1
+    },
+    "asymmetric": {
+      "verified": 20
+    }
+  },
+  "final": {
+    "teacup": {
+      "verified": 20
+    },
+    "pen": {
+      "verified": 7,
+      "penetration limit": 10,
+      "hold criteria": 3
+    },
+    "asymmetric": {
+      "verified": 20
+    }
+  }
+}

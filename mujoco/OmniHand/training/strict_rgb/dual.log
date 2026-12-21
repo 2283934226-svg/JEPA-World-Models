@@ -1,0 +1,35 @@
+val-start 22 / 60
+selected [3, 1, 4, 5, 3, 2, 0, 4, 0, 0, 0, 0] wide yaw 0.0
+search-0 11 / 96
+val-search-0 11 / 15
+selected [3, 1, 4, 5, 3, 2, 5, 4, 0, 0, 0, 0] wide yaw 0.0
+search-1 23 / 228
+val-search-1 27 / 180
+selected [3, 3, 4, 5, 3, 3, 5, 4, 2, 1, 0, 1] wide yaw 0.0
+search-2 27 / 96
+val-search-2 5 / 15
+selected [3, 3, 4, 5, 3, 3, 5, 4, 2, 1, 0, 1] wide yaw 0.0
+search-3 53 / 228
+val-search-3 50 / 180
+selected [3, 3, 5, 5, 3, 3, 5, 5, 3, 1, 0, 3] wide yaw 0.0
+search-4 32 / 96
+val-search-4 7 / 15
+selected [3, 3, 5, 5, 3, 3, 5, 5, 3, 1, 0, 3] wide yaw 0.0
+PPO-0 83 / 180
+val-PPO-0 34 / 60
+selected [3, 3, 5, 5, 4, 3, 5, 5, 3, 1, 0, 4] wide yaw 0.0
+PPO-1 97 / 180
+val-PPO-1 35 / 60
+selected [5, 3, 5, 5, 4, 3, 5, 5, 3, 1, 0, 4] wide yaw 0.0
+PPO-2 93 / 180
+val-PPO-2 35 / 60
+selected [5, 3, 5, 5, 4, 3, 5, 5, 3, 1, 0, 4] wide yaw 0.0
+PPO-3 101 / 180
+val-PPO-3 39 / 60
+selected [5, 3, 5, 5, 4, 3, 5, 5, 3, 1, 0, 4] wide yaw 0.0
+baseline 65 / 168
+{'counts': {'cylinder': 6, 'box': 0, 'sphere': 11, 'tall_cylinder': 12, 'rectangular_block': 9, 'ellipsoid': 7, 'wide_cylinder': 0, 'short_block': 7, 'capsule': 0, 'small_cube': 0, 'flat_oval': 0, 'medium_cylinder': 3, 'new_cube': 10, 'new_cylinder': 0}, 'passed': 65, 'pick_max_mm': 0.9857556234533693, 'goal_max_mm': 0.3165040978289884}
+trained 95 / 168
+{'counts': {'cylinder': 10, 'box': 6, 'sphere': 9, 'tall_cylinder': 11, 'rectangular_block': 6, 'ellipsoid': 6, 'wide_cylinder': 11, 'short_block': 12, 'capsule': 2, 'small_cube': 1, 'flat_oval': 0, 'medium_cylinder': 9, 'new_cube': 0, 'new_cylinder': 12}, 'passed': 95, 'pick_max_mm': 0.9857556234533693, 'goal_max_mm': 0.3165040978289884}
+/usr/lib/python3.10/multiprocessing/resource_tracker.py:224: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
