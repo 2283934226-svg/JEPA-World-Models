@@ -1,0 +1,241 @@
+scene,g,action,score,selected,passed,reason,max_overlap_mm,slip_mm,collision
+0,12,0,-0.13499678671360016,1,0,penetration limit,0.618,0.35,floor/pen_cap
+0,12,1,-0.16457639634609222,0,0,penetration limit,0.543,0.12,floor/pen_grip
+0,12,2,-0.15084268152713776,0,0,penetration limit,0.711,0.06,floor/pen_grip
+0,12,3,-0.1928188055753708,0,0,penetration limit,0.725,0.74,floor/pen_grip
+0,12,4,-0.16268311440944672,0,0,penetration limit,0.647,0.23,floor/pen_geom
+1,16,0,-0.14324627816677094,1,0,hold criteria,0.468,0.15,
+1,16,1,-0.16202355921268463,0,0,penetration limit,0.681,0.11,pen_geom/destination
+1,16,2,-0.15123926103115082,0,0,penetration limit,0.534,0.09,pen_geom/destination
+1,16,3,-0.18746183812618256,0,0,hold criteria,0.37,0.36,
+1,16,4,-0.159701868891716,0,0,penetration limit,0.666,0.09,pen_geom/destination
+2,22,0,-0.11657366156578064,1,0,penetration limit,0.604,0.4,pen_geom/destination
+2,22,1,-0.14719654619693756,0,0,hold criteria,0.476,0.11,
+2,22,2,-0.13416418433189392,0,0,penetration limit,0.618,0.11,pen_geom/destination
+2,22,3,-0.17334187030792236,0,0,hold criteria,0.402,0.65,
+2,22,4,-0.1427474319934845,0,0,hold criteria,0.362,0.26,
+3,12,0,-0.0872294157743454,1,0,penetration limit,0.561,1.82,pen_geom/destination
+3,12,1,-0.12830547988414764,0,1,verified,0.368,3.55,
+3,12,2,-0.11467774212360382,0,0,penetration limit,0.594,2.75,pen_cap/destination
+3,12,3,-0.1535036265850067,0,0,penetration limit,0.674,2.91,pen_geom/destination
+3,12,4,-0.12319006025791168,0,0,placement criteria,0.382,1.65,
+4,16,0,-0.09722909331321716,1,0,penetration limit,0.519,3.98,pen_geom/destination
+4,16,1,-0.12825579941272736,0,0,penetration limit,0.618,3.65,pen_geom/destination
+4,16,2,-0.11541147530078888,0,1,verified,0.41,4.43,
+4,16,3,-0.15164969861507416,0,1,verified,0.343,5.01,
+4,16,4,-0.12376691401004791,0,1,verified,0.459,3.68,
+5,22,0,-0.08200037479400635,1,0,hold criteria,0.438,19.31,
+5,22,1,-0.1116383820772171,0,0,penetration limit,0.506,17.97,pen_geom/destination
+5,22,2,-0.09941835701465607,0,0,hold criteria,0.473,18.27,
+5,22,3,-0.1326858550310135,0,0,hold criteria,0.463,0.92,
+5,22,4,-0.10588227212429047,0,0,hold criteria,0.35,5.27,
+6,12,0,-0.11336173117160797,1,0,penetration limit,1.008,0.25,floor/pen_geom
+6,12,1,-0.1513499766588211,0,0,penetration limit,0.553,0.04,floor/pen_clip
+6,12,2,-0.13651005923748016,0,0,penetration limit,0.533,0.09,floor/pen_clip
+6,12,3,-0.17848719656467438,0,0,penetration limit,0.817,0.72,floor/pen_geom
+6,12,4,-0.14726318418979645,0,0,penetration limit,0.593,0.2,floor/pen_geom
+7,16,0,-0.11281375586986542,1,0,penetration limit,0.638,0.17,pen_geom/destination
+7,16,1,-0.1439683437347412,0,0,hold criteria,0.47,0.09,
+7,16,2,-0.12980733811855316,0,0,penetration limit,0.514,0.09,pen_cap/destination
+7,16,3,-0.1690763682126999,0,0,penetration limit,0.511,0.5,pen_geom/destination
+7,16,4,-0.13896498084068298,0,0,penetration limit,0.672,0.1,pen_geom/destination
+8,22,0,-0.10066916048526764,1,0,penetration limit,0.511,0.75,floor/pen_cap
+8,22,1,-0.138800710439682,0,0,penetration limit,0.507,0.53,floor/pen_cap
+8,22,2,-0.1238444447517395,0,0,penetration limit,0.803,0.27,floor/pen_geom
+8,22,3,-0.16686035692691803,0,0,penetration limit,0.519,0.65,floor/pen_cap
+8,22,4,-0.13302741944789886,0,0,penetration limit,0.781,0.7,floor/pen_cap
+9,12,0,-0.08069100975990295,1,1,verified,0.296,3.72,
+9,12,1,-0.12040509283542633,0,1,verified,0.499,4.23,
+9,12,2,-0.1059708446264267,0,0,penetration limit,0.529,4.69,pen_geom/destination
+9,12,3,-0.14347055554389954,0,0,penetration limit,0.667,4.04,pen_geom/destination
+9,12,4,-0.11349990963935852,0,1,verified,0.409,3.95,
+10,16,0,-0.11422057449817657,1,0,penetration limit,0.595,0.16,pen_geom/destination
+10,16,1,-0.13902899622917175,0,0,penetration limit,0.608,0.08,pen_geom/destination
+10,16,2,-0.12775032222270966,0,0,penetration limit,0.582,0.1,pen_geom/destination
+10,16,3,-0.16447530686855316,0,0,penetration limit,0.647,0.21,pen_geom/destination
+10,16,4,-0.1353272795677185,0,0,hold criteria,0.44,0.15,
+11,22,0,-0.14073871076107025,1,0,penetration limit,0.772,2.62,floor/pen_geom
+11,22,1,-0.16362489759922028,0,1,verified,0.24,3.04,
+11,22,2,-0.15193963050842285,0,0,hold criteria,0.365,2.93,
+11,22,3,-0.1867082715034485,0,1,verified,0.483,3.05,
+11,22,4,-0.16129790246486664,0,1,verified,0.176,2.23,
+12,12,0,-0.08962598443031311,1,0,penetration limit,0.734,9.9,pen_geom/destination
+12,12,1,-0.1337975412607193,0,0,hold criteria,0.492,9.27,
+12,12,2,-0.11618392169475555,0,0,hold criteria,0.299,8.86,
+12,12,3,-0.16498255729675293,0,0,penetration limit,0.514,8.43,pen_cap/destination
+12,12,4,-0.12722338736057281,0,0,penetration limit,0.518,5.61,pen_geom/destination
+13,16,0,-0.10447095334529877,1,0,penetration limit,0.636,0.25,floor/pen_grip
+13,16,1,-0.13787822425365448,0,0,penetration limit,0.747,0.09,floor/pen_geom
+13,16,2,-0.12545113265514374,0,0,penetration limit,0.658,0.02,floor/pen_grip
+13,16,3,-0.16528205573558807,0,0,penetration limit,0.602,0.59,floor/pen_clip
+13,16,4,-0.13460014760494232,0,0,penetration limit,0.559,0.15,floor/pen_grip
+14,22,0,-0.14824433624744415,1,0,penetration limit,0.501,0.25,pen_geom/destination
+14,22,1,-0.17066645622253418,0,0,hold criteria,0.424,0.11,
+14,22,2,-0.15840213000774384,0,0,penetration limit,0.529,0.04,pen_cap/destination
+14,22,3,-0.19767168164253235,0,0,penetration limit,0.675,0.64,pen_geom/destination
+14,22,4,-0.16868014633655548,0,0,penetration limit,0.517,0.16,pen_cap/destination
+15,12,0,-0.13695847988128662,1,0,penetration limit,0.836,0.46,floor/pen_cap
+15,12,1,-0.1670307070016861,0,0,penetration limit,0.61,0.24,floor/pen_geom
+15,12,2,-0.15272721648216248,0,0,penetration limit,0.827,0.19,floor/pen_geom
+15,12,3,-0.19650539755821228,0,0,penetration limit,0.812,0.72,floor/pen_cap
+15,12,4,-0.1631101369857788,0,0,hold criteria,0.46,0.37,
+16,16,0,-0.1304396539926529,1,0,placement criteria,0.238,2.24,
+16,16,1,-0.1684940904378891,0,1,verified,0.4,3.99,
+16,16,2,-0.15386034548282623,0,0,penetration limit,0.557,5.07,pen_geom/destination
+16,16,3,-0.19965974986553192,0,0,penetration limit,0.673,2.51,pen_cap/destination
+16,16,4,-0.16638687252998352,0,0,placement criteria,0.125,2.26,
+17,22,0,-0.11640961468219757,1,0,penetration limit,0.634,1.87,pen_cap/destination
+17,22,1,-0.15411530435085297,0,0,penetration limit,0.58,2.73,pen_geom/destination
+17,22,2,-0.14090363681316376,0,0,hold criteria,0.462,10.67,
+17,22,3,-0.18282946944236755,0,0,penetration limit,0.619,3.52,pen_geom/destination
+17,22,4,-0.1514478176832199,0,0,penetration limit,0.61,1.74,pen_cap/destination
+18,12,0,-0.12978492677211761,1,0,hold criteria,0.34,9.6,
+18,12,1,-0.16762392222881317,0,0,penetration limit,0.522,4.84,pen_geom/destination
+18,12,2,-0.15228338539600372,0,0,penetration limit,0.696,2.29,pen_geom/destination
+18,12,3,-0.19731274247169495,0,0,hold criteria,0.309,6.5,
+18,12,4,-0.16446051001548767,0,0,hold criteria,0.174,9.24,
+19,16,0,-0.12207373976707458,1,0,penetration limit,0.658,1.98,pen_geom/destination
+19,16,1,-0.15470381081104279,0,1,verified,0.42,4.04,
+19,16,2,-0.1413036584854126,0,1,verified,0.473,4.48,
+19,16,3,-0.1832837015390396,0,1,verified,0.484,3.03,
+19,16,4,-0.15104679763317108,0,0,placement criteria,0.472,1.32,
+20,22,0,-0.10556577146053314,1,0,penetration limit,0.669,0.28,pen_geom/destination
+20,22,1,-0.14939920604228973,0,0,hold criteria,0.498,0.08,
+20,22,2,-0.13386477530002594,0,0,penetration limit,0.718,0.08,pen_geom/destination
+20,22,3,-0.178676575422287,0,0,penetration limit,0.634,0.74,pen_geom/destination
+20,22,4,-0.14509613811969757,0,0,hold criteria,0.377,0.13,
+21,12,0,-0.15564219653606415,1,0,hold criteria,0.396,6.27,
+21,12,1,-0.17670662701129913,0,0,penetration limit,0.584,9.23,pen_geom/destination
+21,12,2,-0.1646401286125183,0,0,hold criteria,0.386,5.53,
+21,12,3,-0.2015083134174347,0,0,penetration limit,0.546,8.68,pen_geom/destination
+21,12,4,-0.17524127662181854,0,1,verified,0.464,5.97,
+22,16,0,-0.07858861982822418,1,0,hold criteria,0.268,4.04,
+22,16,1,-0.10685418546199799,0,1,verified,0.424,3.56,
+22,16,2,-0.09456406533718109,0,1,verified,0.413,4.29,
+22,16,3,-0.1249377429485321,0,0,penetration limit,0.827,3.13,pen_geom/destination
+22,16,4,-0.10096456110477448,0,0,hold criteria,0.431,1.99,
+23,22,0,-0.1628628522157669,1,0,hold criteria,0.453,0.69,
+23,22,1,-0.19156065583229065,0,0,hold criteria,0.429,0.49,
+23,22,2,-0.17741575837135315,0,0,penetration limit,0.535,3.09,pen_geom/destination
+23,22,3,-0.22350546717643738,0,0,penetration limit,0.544,0.93,pen_cap/destination
+23,22,4,-0.19143711030483246,0,0,penetration limit,0.525,0.63,pen_cap/destination
+24,12,0,-0.1458791047334671,1,0,hold criteria,0.397,0.16,
+24,12,1,-0.16781868040561676,0,0,penetration limit,0.589,0.08,floor/pen_geom
+24,12,2,-0.15601900219917297,0,0,penetration limit,0.785,0.11,floor/pen_grip
+24,12,3,-0.1923755258321762,0,0,hold criteria,0.267,0.36,
+24,12,4,-0.16502481698989868,0,0,penetration limit,0.545,0.12,pen_geom/destination
+25,16,0,-0.12808237969875336,1,0,penetration limit,0.582,7.54,pen_geom/destination
+25,16,1,-0.14769436419010162,0,0,hold criteria,0.423,6.61,
+25,16,2,-0.13638247549533844,0,0,hold criteria,0.221,5.57,
+25,16,3,-0.16950061917304993,0,0,penetration limit,0.597,8.37,pen_geom/destination
+25,16,4,-0.1445503681898117,0,0,penetration limit,0.523,7.39,pen_geom/destination
+26,22,0,-0.11240310966968536,1,1,verified,0.39,3.46,
+26,22,1,-0.1499650627374649,0,1,verified,0.385,3.31,
+26,22,2,-0.1367829144001007,0,0,penetration limit,0.558,3.58,pen_geom/destination
+26,22,3,-0.17665418982505798,0,0,hold criteria,0.458,5.46,
+26,22,4,-0.14725294709205627,0,0,penetration limit,0.558,3.05,pen_geom/destination
+27,12,0,-0.09528407454490662,1,0,penetration limit,0.675,0.19,pen_geom/destination
+27,12,1,-0.14504921436309814,0,0,penetration limit,0.541,0.22,pen_cap/destination
+27,12,2,-0.12884871661663055,0,0,penetration limit,0.696,0.05,pen_geom/destination
+27,12,3,-0.1756727248430252,0,0,hold criteria,0.442,0.78,
+27,12,4,-0.14019569754600525,0,0,penetration limit,0.575,0.13,pen_geom/destination
+28,16,0,-0.15463359653949738,1,0,penetration limit,0.595,2.21,pen_geom/destination
+28,16,1,-0.1725548952817917,0,0,hold criteria,0.471,3.15,
+28,16,2,-0.16178835928440094,0,0,hold criteria,0.428,12.14,
+28,16,3,-0.19797927141189575,0,0,penetration limit,0.546,3.8,pen_cap/destination
+28,16,4,-0.1708756387233734,0,0,penetration limit,0.516,2.4,pen_cap/destination
+29,22,0,-0.11339344084262848,1,0,penetration limit,0.656,2.95,floor/pen_clip
+29,22,1,-0.15431952476501465,0,0,penetration limit,0.614,1.38,floor/pen_geom
+29,22,2,-0.13924066722393036,0,0,penetration limit,1.178,0.81,floor/pen_geom
+29,22,3,-0.18612231314182281,0,0,penetration limit,0.563,3.09,floor/pen_geom
+29,22,4,-0.15043841302394867,0,0,penetration limit,0.812,2.83,floor/pen_geom
+30,12,0,-0.10799241065979004,1,1,verified,0.48,3.41,
+30,12,1,-0.13667543232440948,0,0,penetration limit,0.541,3.99,pen_geom/destination
+30,12,2,-0.1244720071554184,0,0,penetration limit,0.547,5.04,pen_geom/destination
+30,12,3,-0.1600768119096756,0,0,penetration limit,0.755,3.27,pen_geom/destination
+30,12,4,-0.13253019750118256,0,0,penetration limit,0.548,3.52,pen_geom/destination
+31,16,0,-0.18800297379493713,1,0,penetration limit,0.523,7.36,pen_geom/destination
+31,16,1,-0.20918619632720947,0,0,hold criteria,0.413,13.51,
+31,16,2,-0.19704969227313995,0,0,penetration limit,0.613,16.83,pen_geom/destination
+31,16,3,-0.24152407050132751,0,0,penetration limit,0.728,24.11,pen_geom/destination
+31,16,4,-0.20826828479766846,0,0,hold criteria,0.456,7.22,
+32,22,0,-0.12700678408145905,1,0,penetration limit,0.582,3.08,pen_geom/destination
+32,22,1,-0.16201022267341614,0,0,penetration limit,0.571,2.37,pen_geom/destination
+32,22,2,-0.149376779794693,0,0,penetration limit,0.532,17.02,pen_geom/destination
+32,22,3,-0.19031035900115967,0,0,hold criteria,0.408,9.85,
+32,22,4,-0.15978437662124634,0,0,penetration limit,0.605,2.82,pen_geom/destination
+33,12,0,-0.12611322104930878,1,0,penetration limit,0.738,0.53,floor/pen_geom
+33,12,1,-0.14746101200580597,0,0,penetration limit,0.573,0.2,floor/pen_clip
+33,12,2,-0.13652902841567993,0,0,penetration limit,0.913,0.86,floor/pen_geom
+33,12,3,-0.17248065769672394,0,0,penetration limit,0.806,0.77,floor/pen_cap
+33,12,4,-0.14463327825069427,0,0,penetration limit,0.873,0.44,floor/pen_geom
+34,16,0,-0.14620129764080048,1,1,verified,0.467,2.92,
+34,16,1,-0.17530383169651031,0,0,penetration limit,0.51,5.05,pen_geom/destination
+34,16,2,-0.16177166998386383,0,0,penetration limit,0.528,3.76,pen_geom/destination
+34,16,3,-0.20512768626213074,0,0,penetration limit,0.524,4.99,pen_cap/destination
+34,16,4,-0.1736224740743637,0,1,verified,0.376,2.49,
+35,22,0,-0.10233540832996368,1,0,penetration limit,0.534,1.4,pen_geom/destination
+35,22,1,-0.13043998181819916,0,0,penetration limit,0.558,2.44,pen_geom/destination
+35,22,2,-0.11810161173343658,0,0,penetration limit,0.529,5.09,pen_geom/destination
+35,22,3,-0.15389160811901093,0,1,verified,0.487,1.54,
+35,22,4,-0.1256324201822281,0,0,penetration limit,0.5,1.57,pen_cap/destination
+36,12,0,-0.11983993649482727,1,0,penetration limit,0.515,1.85,pen_geom/destination
+36,12,1,-0.14363764226436615,0,1,verified,0.206,4.36,
+36,12,2,-0.13123789429664612,0,1,verified,0.318,5.81,
+36,12,3,-0.16812048852443695,0,0,penetration limit,0.502,1.4,pen_geom/destination
+36,12,4,-0.13985824584960938,0,1,verified,0.493,2.04,
+37,16,0,-0.08878368139266968,1,1,verified,0.398,3.5,
+37,16,1,-0.12447254359722137,0,0,penetration limit,0.591,3.76,pen_geom/destination
+37,16,2,-0.1110270768404007,0,0,penetration limit,0.545,3.92,pen_geom/destination
+37,16,3,-0.14798296988010406,0,0,penetration limit,0.613,3.04,pen_geom/destination
+37,16,4,-0.11890712380409241,0,1,verified,0.42,3.56,
+38,22,0,-0.1626380831003189,1,0,penetration limit,0.564,1.84,pen_cap/destination
+38,22,1,-0.1939987689256668,0,1,verified,0.499,2.84,
+38,22,2,-0.18016338348388672,0,0,hold criteria,0.402,18.6,
+38,22,3,-0.22864294052124023,0,0,penetration limit,0.857,15.36,pen_geom/destination
+38,22,4,-0.19285891950130463,0,0,penetration limit,0.628,1.77,pen_geom/destination
+39,12,0,-0.15756873786449432,1,0,hold criteria,0.376,2.5,
+39,12,1,-0.19561700522899628,0,0,penetration limit,0.523,1.23,pen_cap/destination
+39,12,2,-0.18059901893138885,0,0,hold criteria,0.372,19.98,
+39,12,3,-0.2299838662147522,0,0,penetration limit,0.588,6.39,pen_geom/destination
+39,12,4,-0.1942116618156433,0,0,penetration limit,0.502,2.42,pen_cap/destination
+40,16,0,-0.13428163528442383,1,0,penetration limit,0.512,7.31,floor/pen_cap
+40,16,1,-0.1567452847957611,0,0,penetration limit,0.527,20.27,floor/pen_clip
+40,16,2,-0.14484979212284088,0,0,hold criteria,0.405,20.37,
+40,16,3,-0.18094314634799957,0,0,penetration limit,0.734,19.51,floor/pen_geom
+40,16,4,-0.15324093401432037,0,0,hold criteria,0.449,7.42,
+41,22,0,-0.11362142860889435,1,1,verified,0.476,5.05,
+41,22,1,-0.14774848520755768,0,0,penetration limit,0.535,2.64,pen_geom/destination
+41,22,2,-0.13539597392082214,0,0,hold criteria,0.303,8.89,
+41,22,3,-0.17226701974868774,0,0,penetration limit,0.878,2.1,pen_geom/destination
+41,22,4,-0.14388270676136017,0,0,penetration limit,0.707,4.36,pen_geom/destination
+42,12,0,-0.15750733017921448,1,0,penetration limit,0.557,2.59,pen_geom/destination
+42,12,1,-0.1813286691904068,0,0,penetration limit,0.514,1.53,destination/pen_clip
+42,12,2,-0.16937151551246643,0,0,penetration limit,0.577,16.69,pen_geom/destination
+42,12,3,-0.211698979139328,0,0,penetration limit,0.53,9.87,pen_geom/destination
+42,12,4,-0.18010930716991425,0,0,hold criteria,0.401,8.55,
+43,16,0,-0.08804653584957123,1,0,penetration limit,0.723,0.0,floor/pen_cap
+43,16,1,-0.12374366819858551,0,0,penetration limit,0.657,0.12,floor/pen_clip
+43,16,2,-0.11028437316417694,0,0,hold criteria,0.461,0.12,
+43,16,3,-0.14522843062877655,0,0,penetration limit,0.759,0.31,floor/pen_clip
+43,16,4,-0.11816224455833435,0,0,penetration limit,0.503,0.0,floor/pen_geom
+44,22,0,-0.11226917803287506,1,1,verified,0.38,5.82,
+44,22,1,-0.1441226452589035,0,1,verified,0.319,5.3,
+44,22,2,-0.13123665750026703,0,0,penetration limit,0.636,4.68,pen_geom/destination
+44,22,3,-0.17373870313167572,0,0,hold criteria,0.272,6.75,
+44,22,4,-0.1404438018798828,0,0,penetration limit,0.544,5.49,pen_geom/destination
+45,12,0,-0.1420629620552063,1,0,penetration limit,0.72,0.3,floor/pen_clip
+45,12,1,-0.16528986394405365,0,0,penetration limit,0.862,0.29,floor/pen_geom
+45,12,2,-0.15234819054603577,0,0,penetration limit,0.584,0.51,floor/pen_grip
+45,12,3,-0.19280345737934113,0,0,penetration limit,0.696,0.83,floor/pen_cap
+45,12,4,-0.16266755759716034,0,0,penetration limit,0.802,0.14,floor/pen_grip
+46,16,0,-0.15281350910663605,1,0,penetration limit,0.634,0.53,floor/pen_cap
+46,16,1,-0.1758744865655899,0,0,penetration limit,0.545,0.04,floor/pen_grip
+46,16,2,-0.16372229158878326,0,0,penetration limit,0.704,0.06,floor/pen_cap
+46,16,3,-0.20338322222232819,0,0,penetration limit,0.557,0.7,floor/pen_geom
+46,16,4,-0.1736280918121338,0,0,hold criteria,0.481,0.26,
+47,22,0,-0.15561817586421967,1,0,penetration limit,0.743,0.0,floor/pen_cap
+47,22,1,-0.1772664487361908,0,0,hold criteria,0.177,0.0,
+47,22,2,-0.16549573838710785,0,0,penetration limit,0.647,0.0,floor/pen_cap
+47,22,3,-0.2073415219783783,0,0,penetration limit,0.631,0.0,floor/pen_geom
+47,22,4,-0.17565061151981354,0,0,placement criteria,0.274,4.35,

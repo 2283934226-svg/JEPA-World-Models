@@ -1,0 +1,7 @@
+SIDE #1 wide_cylinder P1 penetration limit
+SIDE TURN #1 wide_cylinder P2 verified
+REVERSE #1 wide_cylinder P3 penetration limit
+TILT TURN #1 wide_cylinder P4 verified
+SIDE TURN #48 wide_cylinder P2 penetration limit
+V6 PICK #48 wide_cylinder P4 verified
+V6 PICK #19 medium_cylinder P0 penetration limit

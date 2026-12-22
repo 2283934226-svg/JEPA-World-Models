@@ -1,0 +1,14 @@
+None 120 feasible 92
+V5 Counter({'verified': 67, 'penetration limit': 24, 'hold criteria': 15, 'placement criteria': 14})
+V4 Counter({'verified': 68, 'penetration limit': 28, 'hold criteria': 15, 'placement criteria': 9})
+fixed Counter({'verified': 78, 'penetration limit': 21, 'hold criteria': 12, 'placement criteria': 9})
+expert Counter({'verified': 70, 'penetration limit': 29, 'hold criteria': 12, 'placement criteria': 9})
+V4 ->V5 Counter({(True, True): 58, (False, False): 43, (True, False): 10, (False, True): 9})
+fixed ->V5 Counter({(True, True): 67, (False, False): 42, (True, False): 11})
+wide_cylinder 15 feasible 7
+V5 Counter({'penetration limit': 10, 'verified': 4, 'hold criteria': 1})
+V4 Counter({'penetration limit': 11, 'hold criteria': 4})
+fixed Counter({'penetration limit': 10, 'verified': 5})
+expert Counter({'penetration limit': 13, 'hold criteria': 2})
+V4 ->V5 Counter({(False, False): 11, (False, True): 4})
+fixed ->V5 Counter({(False, False): 10, (True, True): 4, (True, False): 1})

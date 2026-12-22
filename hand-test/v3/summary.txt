@@ -1,0 +1,16 @@
+原版 60 Counter({'penetration limit': 36, 'hold criteria': 11, 'verified': 11, 'placement criteria': 2})
+通过中位时间 5585
+重量 [(12, 3), (16, 2), (22, 6)]
+训练最佳固定 60 Counter({'penetration limit': 41, 'hold criteria': 11, 'verified': 7, 'placement criteria': 1})
+通过中位时间 5655
+重量 [(12, 2), (16, 1), (22, 4)]
+策略 60 Counter({'penetration limit': 35, 'hold criteria': 14, 'verified': 10, 'placement criteria': 1})
+通过中位时间 5605.0
+重量 [(12, 3), (16, 2), (22, 5)]
+在线 60 Counter({'penetration limit': 35, 'hold criteria': 14, 'verified': 10, 'placement criteria': 1})
+通过中位时间 5605.0
+重量 [(12, 3), (16, 2), (22, 5)]
+配对 Counter({(False, False): 47, (True, True): 8, (True, False): 3, (False, True): 2})
+超限来源 Counter({'pen_geom/destination': 23, 'floor/pen_geom': 4, 'floor/pen_cap': 2, 'floor/pen_clip': 2, 'pen_cap/destination': 2, 'pen_clip/R_pinky_pip_link': 1, 'floor/pen_grip': 1})
+至少一种成功 17
+在线推理中位毫秒 3.5468275000312133

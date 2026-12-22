@@ -1,0 +1,64 @@
+SAMPLE #1 wide_cylinder P2 penetration limit
+SAMPLE #1 wide_cylinder P3 verified
+SAMPLE #1 wide_cylinder P1 penetration limit
+SAMPLE #3 wide_cylinder P5 verified
+SAMPLE #2 cylinder P4 verified
+SAMPLE #4 medium_cylinder P0 verified
+SAMPLE #6 wide_cylinder P2 verified
+SAMPLE #6 wide_cylinder P3 verified
+VALID E12 #6 wide_cylinder P0 verified
+SAMPLE #8 wide_cylinder P5 verified
+TEST E24 #7 cylinder P3 verified
+SAMPLE #9 medium_cylinder P0 hold criteria
+TEST E24 #11 wide_cylinder P4 verified
+SAMPLE #11 wide_cylinder P3 verified
+TEST E24 #11 wide_cylinder P4 verified
+SAMPLE #13 wide_cylinder P5 verified
+TEST E24 #12 cylinder P5 verified
+SAMPLE #14 medium_cylinder P0 hold criteria
+TEST E24 #16 wide_cylinder P1 verified
+SAMPLE #16 wide_cylinder P3 verified
+TEST E24 #16 wide_cylinder P1 verified
+SAMPLE #18 wide_cylinder P5 verified
+TEST E24 #17 cylinder P1 verified
+SAMPLE #19 medium_cylinder P0 penetration limit
+TEST E24 #21 wide_cylinder P0 verified
+SAMPLE #21 wide_cylinder P3 verified
+TEST E24 #21 wide_cylinder P0 verified
+SAMPLE #23 wide_cylinder P5 verified
+TEST E24 #22 cylinder P4 verified
+SAMPLE #24 medium_cylinder P0 placement criteria
+TEST E24 #26 wide_cylinder P2 verified
+SAMPLE #26 wide_cylinder P3 verified
+TEST E24 #26 wide_cylinder P2 verified
+SAMPLE #28 wide_cylinder P5 verified
+TEST E24 #27 cylinder P3 verified
+SAMPLE #29 medium_cylinder P0 verified
+TEST E24 #31 wide_cylinder P0 verified
+SAMPLE #31 wide_cylinder P3 verified
+TEST E24 #31 wide_cylinder P0 verified
+SAMPLE #33 wide_cylinder P5 verified
+TEST E24 #32 cylinder P5 verified
+SAMPLE #34 medium_cylinder P0 penetration limit
+TEST E24 #36 wide_cylinder P0 verified
+SAMPLE #36 wide_cylinder P3 verified
+TEST E24 #36 wide_cylinder P0 verified
+SAMPLE #38 wide_cylinder P5 verified
+TEST E24 #37 cylinder P5 verified
+SAMPLE #39 medium_cylinder P0 penetration limit
+TEST E24 #41 wide_cylinder P5 verified
+SAMPLE #41 wide_cylinder P3 verified
+TEST E24 #41 wide_cylinder P5 verified
+SAMPLE #43 wide_cylinder P5 verified
+TEST E24 #42 cylinder P1 verified
+SAMPLE #44 medium_cylinder P0 verified
+TEST E24 #46 wide_cylinder P5 verified
+SAMPLE #46 wide_cylinder P3 verified
+TEST E24 #46 wide_cylinder P5 verified
+SAMPLE #48 wide_cylinder P5 penetration limit
+TEST E24 #47 cylinder P5 verified
+SAMPLE #49 medium_cylinder P0 verified
+TEST E24 #1 wide_cylinder P0 verified
+SAMPLE #1 wide_cylinder P3 penetration limit
+TEST E24 #1 wide_cylinder P0 verified
+SAMPLE #3 wide_cylinder P5 verified

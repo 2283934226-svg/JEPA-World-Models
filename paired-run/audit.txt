@@ -1,0 +1,11 @@
+ppo base Counter({'penetration limit': 15, 'hold criteria': 14, 'verified': 8, 'placement criteria': 3}) Counter({(False, False): 32, (True, True): 8}) Counter({None: 40})
+changes []
+ppo with_JEPA Counter({'penetration limit': 14, 'hold criteria': 14, 'verified': 10, 'placement criteria': 2}) Counter({(False, False): 30, (True, True): 8, (False, True): 2}) Counter({2: 23, None: 9, 1: 8})
+changes [(1, 'cylinder', True), (13, 'cylinder', True)]
+ppo independent_JEPA Counter({'placement criteria': 11, 'penetration limit': 11, 'hold criteria': 11, 'verified': 7}) Counter({(False, False): 26, (True, False): 7, (False, True): 6, (True, True): 1}) Counter({0: 16, 3: 12, 4: 10, 5: 2})
+changes [(2, 'box', True), (5, 'rectangular_block', False), (7, 'cylinder', False), (8, 'box', True), (11, 'rectangular_block', False), (19, 'cylinder', True), (20, 'box', False), (25, 'cylinder', True), (26, 'box', False), (29, 'rectangular_block', False), (32, 'short_block', True), (36, 'short_block', True), (37, 'wide_cylinder', False)]
+heavy base Counter({'verified': 130, 'penetration limit': 38, 'hold criteria': 9, 'placement criteria': 2, 'rim risk': 1}) Counter({(True, True): 130, (False, False): 50}) Counter({None: 180})
+changes []
+heavy with_JEPA Counter({'verified': 129, 'penetration limit': 35, 'hold criteria': 13, 'placement criteria': 2, 'rim risk': 1}) Counter({(True, True): 124, (False, False): 45, (True, False): 6, (False, True): 5}) Counter({1: 94, 2: 78, 0: 8})
+changes [(169, 'pen', False), (172, 'pen', False), (173, 'pen', True), (94, 'pen', True), (96, 'pen', False), (177, 'pen', True), (98, 'pen', True), (178, 'pen', False), (99, 'pen', False), (155, 'pen', False), (156, 'pen', True)]
+[['ppo', 'cylinder', 5, 1, 3, 2], ['ppo', 'box', 5, 2, 2, 2], ['ppo', 'sphere', 5, 0, 0, 0], ['ppo', 'tall_cylinder', 5, 1, 1, 1], ['ppo', 'rectangular_block', 5, 3, 3, 0], ['ppo', 'ellipsoid', 5, 0, 0, 0], ['ppo', 'wide_cylinder', 5, 1, 1, 0], ['ppo', 'short_block', 5, 0, 0, 2], ['heavy', 'teacup', 80, 79, 79], ['heavy', 'pen', 60, 11, 10], ['heavy', 'asymmetric', 40, 40, 40]]

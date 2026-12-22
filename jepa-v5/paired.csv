@@ -1,0 +1,481 @@
+method,index,shape,plan,passed,reason,max_overlap_mm,max_relative_slip_mm,placement_error_mm
+V5,1,cylinder,3,False,placement criteria,0.268,1.98,55.81
+V5,2,box,0,False,placement criteria,0.26,2.57,37.68
+V5,3,sphere,3,True,verified,0.34,4.98,30.13
+V5,4,tall_cylinder,4,True,verified,0.114,3.89,5.9
+V5,5,rectangular_block,0,True,verified,0.41,2.85,13.27
+V5,6,ellipsoid,3,False,penetration limit,0.571,4.11,
+V5,7,wide_cylinder,3,False,penetration limit,0.721,3.78,
+V5,8,short_block,0,True,verified,0.242,4.08,11.51
+V5,9,cylinder,3,False,placement criteria,0.198,1.76,33.02
+V5,10,box,1,False,hold criteria,0.189,16.34,33.45
+V5,11,sphere,3,True,verified,0.139,4.65,27.0
+V5,12,tall_cylinder,4,False,placement criteria,0.108,3.82,10.67
+V5,13,rectangular_block,3,False,penetration limit,0.692,2.05,
+V5,14,ellipsoid,1,False,penetration limit,0.582,3.82,
+V5,15,wide_cylinder,3,False,penetration limit,0.672,4.14,
+V5,16,short_block,1,True,verified,0.483,4.22,12.88
+V5,17,cylinder,3,True,verified,0.256,1.67,28.32
+V5,18,box,1,False,hold criteria,0.346,10.55,83.88
+V5,19,sphere,3,True,verified,0.425,4.8,28.01
+V5,20,tall_cylinder,4,True,verified,0.189,4.82,5.42
+V5,21,rectangular_block,3,False,penetration limit,0.527,0.0,
+V5,22,ellipsoid,1,False,penetration limit,0.516,2.98,
+V5,23,wide_cylinder,3,False,penetration limit,0.669,3.97,
+V5,24,short_block,1,False,hold criteria,0.204,6.37,9.46
+V5,25,cylinder,1,False,hold criteria,0.123,9.33,43.14
+V5,26,box,2,False,placement criteria,0.303,4.33,49.71
+V5,27,sphere,3,True,verified,0.436,4.75,28.74
+V5,28,tall_cylinder,2,True,verified,0.115,3.44,8.75
+V5,29,rectangular_block,0,True,verified,0.286,0.92,16.13
+V5,30,ellipsoid,2,False,hold criteria,0.357,6.54,53.18
+V5,31,wide_cylinder,3,False,penetration limit,0.559,3.81,
+V5,32,short_block,0,True,verified,0.208,3.75,14.04
+V5,33,cylinder,0,False,placement criteria,0.228,1.56,38.86
+V5,34,box,0,False,hold criteria,0.313,10.84,26.48
+V5,35,sphere,0,True,verified,0.386,4.37,28.05
+V5,36,tall_cylinder,4,True,verified,0.094,3.96,5.58
+V5,37,rectangular_block,0,True,verified,0.45,0.96,14.26
+V5,38,ellipsoid,2,False,hold criteria,0.407,6.64,53.28
+V5,39,wide_cylinder,3,False,penetration limit,0.526,3.76,
+V5,40,short_block,0,True,verified,0.254,3.9,14.8
+V5,41,cylinder,3,False,penetration limit,0.531,1.48,
+V5,42,box,1,False,placement criteria,0.23,5.52,52.62
+V5,43,sphere,4,True,verified,0.309,2.82,28.91
+V5,44,tall_cylinder,4,True,verified,0.133,3.95,25.33
+V5,45,rectangular_block,0,True,verified,0.211,1.22,13.86
+V5,46,ellipsoid,1,True,verified,0.446,5.45,24.43
+V5,47,wide_cylinder,3,False,penetration limit,0.54,3.87,
+V5,48,short_block,1,True,verified,0.215,4.42,10.01
+V5,49,cylinder,3,False,placement criteria,0.42,1.86,56.01
+V5,50,box,1,False,hold criteria,0.189,10.0,28.1
+V5,51,sphere,4,True,verified,0.315,3.36,28.33
+V5,52,tall_cylinder,2,False,placement criteria,0.139,3.92,16.35
+V5,53,rectangular_block,3,False,penetration limit,0.5,1.9,
+V5,54,ellipsoid,3,False,hold criteria,0.395,0.0,988.89
+V5,55,wide_cylinder,4,False,penetration limit,0.537,7.9,
+V5,56,short_block,0,True,verified,0.23,4.64,13.82
+V5,57,cylinder,0,True,verified,0.11,3.89,14.06
+V5,58,box,2,True,verified,0.227,3.99,27.22
+V5,59,sphere,4,True,verified,0.281,3.02,27.56
+V5,60,tall_cylinder,4,True,verified,0.1,4.93,7.05
+V5,61,rectangular_block,0,True,verified,0.275,1.89,24.82
+V5,62,ellipsoid,1,False,hold criteria,0.437,0.0,888.52
+V5,63,wide_cylinder,3,False,penetration limit,0.616,5.07,
+V5,64,short_block,0,False,hold criteria,0.165,5.49,12.95
+V5,65,cylinder,3,False,placement criteria,0.384,1.68,59.37
+V5,66,box,0,False,placement criteria,0.32,5.66,34.88
+V5,67,sphere,0,True,verified,0.449,3.88,28.51
+V5,68,tall_cylinder,2,True,verified,0.199,3.19,31.1
+V5,69,rectangular_block,0,True,verified,0.304,1.5,13.14
+V5,70,ellipsoid,3,False,penetration limit,0.693,0.0,
+V5,71,wide_cylinder,0,False,hold criteria,0.498,6.93,25.76
+V5,72,short_block,1,True,verified,0.242,4.23,11.89
+V5,73,cylinder,3,False,penetration limit,0.512,1.66,
+V5,74,box,1,False,placement criteria,0.454,5.1,76.97
+V5,75,sphere,0,True,verified,0.48,4.05,28.34
+V5,76,tall_cylinder,2,True,verified,0.226,3.42,8.0
+V5,77,rectangular_block,3,True,verified,0.197,0.95,16.45
+V5,78,ellipsoid,1,True,verified,0.415,3.63,22.89
+V5,79,wide_cylinder,3,True,verified,0.446,3.86,24.41
+V5,80,short_block,0,True,verified,0.287,4.11,11.97
+V5,81,cylinder,3,True,verified,0.163,1.13,28.81
+V5,82,box,1,True,verified,0.37,1.43,32.69
+V5,83,sphere,4,True,verified,0.322,2.99,29.25
+V5,84,tall_cylinder,1,True,verified,0.26,3.67,30.02
+V5,85,rectangular_block,0,True,verified,0.41,0.98,14.3
+V5,86,ellipsoid,3,False,penetration limit,0.857,0.0,
+V5,87,wide_cylinder,3,False,penetration limit,0.593,4.18,
+V5,88,short_block,0,True,verified,0.294,4.61,10.98
+V5,89,cylinder,3,False,placement criteria,0.457,3.86,50.84
+V5,90,box,0,True,verified,0.176,1.09,27.51
+V5,91,sphere,4,False,penetration limit,0.506,3.21,
+V5,92,tall_cylinder,4,True,verified,0.159,3.95,5.61
+V5,93,rectangular_block,3,True,verified,0.418,0.98,15.73
+V5,94,ellipsoid,1,False,hold criteria,0.44,8.15,11.58
+V5,95,wide_cylinder,0,False,penetration limit,0.6,6.09,
+V5,96,short_block,1,False,hold criteria,0.135,7.59,27.03
+V5,97,cylinder,3,False,placement criteria,0.277,2.8,44.48
+V5,98,box,1,True,verified,0.098,1.18,10.47
+V5,99,sphere,3,True,verified,0.41,4.97,28.9
+V5,100,tall_cylinder,4,True,verified,0.107,4.29,6.13
+V5,101,rectangular_block,3,False,penetration limit,0.664,0.0,
+V5,102,ellipsoid,3,True,verified,0.371,5.07,23.76
+V5,103,wide_cylinder,3,True,verified,0.373,3.77,24.46
+V5,104,short_block,1,True,verified,0.251,3.93,13.17
+V5,105,cylinder,0,True,verified,0.204,3.86,13.34
+V5,106,box,0,True,verified,0.12,2.72,32.94
+V5,107,sphere,0,True,verified,0.287,4.3,27.98
+V5,108,tall_cylinder,2,True,verified,0.126,3.02,7.85
+V5,109,rectangular_block,0,True,verified,0.25,0.94,15.18
+V5,110,ellipsoid,0,False,penetration limit,0.536,6.58,
+V5,111,wide_cylinder,3,True,verified,0.422,3.54,23.46
+V5,112,short_block,1,False,hold criteria,0.115,3.74,12.83
+V5,113,cylinder,3,True,verified,0.108,1.52,23.14
+V5,114,box,1,True,verified,0.181,5.31,32.06
+V5,115,sphere,3,True,verified,0.264,4.79,31.88
+V5,116,tall_cylinder,2,True,verified,0.1,3.19,10.52
+V5,117,rectangular_block,3,True,verified,0.227,1.11,14.64
+V5,118,ellipsoid,3,False,penetration limit,0.736,0.0,
+V5,119,wide_cylinder,3,True,verified,0.388,3.83,25.28
+V5,120,short_block,1,True,verified,0.282,5.23,11.13
+V4,1,cylinder,4,True,verified,0.365,1.62,14.36
+V4,2,box,1,False,placement criteria,0.145,2.57,44.76
+V4,3,sphere,3,True,verified,0.34,4.98,30.13
+V4,4,tall_cylinder,2,True,verified,0.137,4.48,8.87
+V4,5,rectangular_block,0,True,verified,0.41,2.85,13.27
+V4,6,ellipsoid,0,False,penetration limit,0.574,3.29,
+V4,7,wide_cylinder,1,False,penetration limit,0.692,6.09,
+V4,8,short_block,4,True,verified,0.155,4.26,11.38
+V4,9,cylinder,1,True,verified,0.111,3.63,18.45
+V4,10,box,0,False,penetration limit,0.529,16.24,
+V4,11,sphere,3,True,verified,0.139,4.65,27.0
+V4,12,tall_cylinder,2,True,verified,0.133,4.6,8.71
+V4,13,rectangular_block,3,False,penetration limit,0.692,2.05,
+V4,14,ellipsoid,1,False,penetration limit,0.582,3.82,
+V4,15,wide_cylinder,2,False,penetration limit,0.597,5.84,
+V4,16,short_block,4,False,penetration limit,0.57,3.63,
+V4,17,cylinder,4,False,penetration limit,0.694,0.0,
+V4,18,box,4,True,verified,0.2,4.91,12.14
+V4,19,sphere,3,True,verified,0.425,4.8,28.01
+V4,20,tall_cylinder,0,True,verified,0.14,4.49,6.41
+V4,21,rectangular_block,2,False,penetration limit,0.792,0.0,
+V4,22,ellipsoid,3,True,verified,0.347,4.21,23.2
+V4,23,wide_cylinder,4,False,hold criteria,0.299,7.91,28.55
+V4,24,short_block,1,False,hold criteria,0.204,6.37,9.46
+V4,25,cylinder,4,True,verified,0.105,2.97,20.73
+V4,26,box,2,False,placement criteria,0.303,4.33,49.71
+V4,27,sphere,3,True,verified,0.436,4.75,28.74
+V4,28,tall_cylinder,1,True,verified,0.177,3.44,30.4
+V4,29,rectangular_block,3,True,verified,0.326,1.31,23.18
+V4,30,ellipsoid,1,False,hold criteria,0.467,6.54,36.5
+V4,31,wide_cylinder,0,False,penetration limit,0.642,6.26,
+V4,32,short_block,1,True,verified,0.179,3.74,11.33
+V4,33,cylinder,1,False,placement criteria,0.191,1.56,38.99
+V4,34,box,4,False,hold criteria,0.384,9.63,34.82
+V4,35,sphere,4,True,verified,0.367,3.51,26.99
+V4,36,tall_cylinder,4,True,verified,0.094,3.96,5.58
+V4,37,rectangular_block,0,True,verified,0.45,0.96,14.26
+V4,38,ellipsoid,5,False,hold criteria,0.16,6.62,39.63
+V4,39,wide_cylinder,1,False,penetration limit,0.537,6.15,
+V4,40,short_block,4,True,verified,0.259,3.99,12.65
+V4,41,cylinder,0,True,verified,0.159,2.27,19.96
+V4,42,box,0,False,placement criteria,0.24,5.52,46.57
+V4,43,sphere,4,True,verified,0.309,2.82,28.91
+V4,44,tall_cylinder,1,True,verified,0.118,4.06,7.86
+V4,45,rectangular_block,0,True,verified,0.211,1.22,13.86
+V4,46,ellipsoid,1,True,verified,0.446,5.45,24.43
+V4,47,wide_cylinder,1,False,penetration limit,0.628,6.03,
+V4,48,short_block,4,True,verified,0.179,4.11,11.31
+V4,49,cylinder,1,False,placement criteria,0.212,4.49,35.83
+V4,50,box,1,False,hold criteria,0.189,10.0,28.1
+V4,51,sphere,4,True,verified,0.315,3.36,28.33
+V4,52,tall_cylinder,2,False,placement criteria,0.139,3.92,16.35
+V4,53,rectangular_block,3,False,penetration limit,0.5,1.9,
+V4,54,ellipsoid,1,False,penetration limit,0.773,0.0,
+V4,55,wide_cylinder,4,False,penetration limit,0.537,7.9,
+V4,56,short_block,1,True,verified,0.224,4.64,12.57
+V4,57,cylinder,0,True,verified,0.11,3.89,14.06
+V4,58,box,2,True,verified,0.227,3.99,27.22
+V4,59,sphere,4,True,verified,0.281,3.02,27.56
+V4,60,tall_cylinder,5,True,verified,0.096,4.47,5.88
+V4,61,rectangular_block,3,True,verified,0.123,1.78,20.65
+V4,62,ellipsoid,1,False,hold criteria,0.437,0.0,888.52
+V4,63,wide_cylinder,0,False,penetration limit,0.803,5.86,
+V4,64,short_block,1,False,hold criteria,0.222,5.49,13.94
+V4,65,cylinder,4,False,penetration limit,0.635,0.0,
+V4,66,box,1,False,placement criteria,0.322,5.66,42.2
+V4,67,sphere,4,True,verified,0.432,3.1,28.59
+V4,68,tall_cylinder,1,True,verified,0.101,3.19,8.23
+V4,69,rectangular_block,0,True,verified,0.304,1.5,13.14
+V4,70,ellipsoid,3,False,penetration limit,0.693,0.0,
+V4,71,wide_cylinder,0,False,hold criteria,0.498,6.93,25.76
+V4,72,short_block,0,True,verified,0.216,4.23,9.89
+V4,73,cylinder,2,True,verified,0.261,1.24,8.93
+V4,74,box,4,True,verified,0.353,1.73,25.16
+V4,75,sphere,3,True,verified,0.249,4.72,32.46
+V4,76,tall_cylinder,1,True,verified,0.133,3.42,8.15
+V4,77,rectangular_block,3,True,verified,0.197,0.95,16.45
+V4,78,ellipsoid,1,True,verified,0.415,3.63,22.89
+V4,79,wide_cylinder,4,False,hold criteria,0.496,7.47,23.21
+V4,80,short_block,0,True,verified,0.287,4.11,11.97
+V4,81,cylinder,4,False,penetration limit,0.629,0.0,
+V4,82,box,0,True,verified,0.371,1.43,26.93
+V4,83,sphere,4,True,verified,0.322,2.99,29.25
+V4,84,tall_cylinder,1,True,verified,0.26,3.67,30.02
+V4,85,rectangular_block,3,True,verified,0.32,2.78,25.24
+V4,86,ellipsoid,1,False,penetration limit,0.799,8.1,
+V4,87,wide_cylinder,1,False,penetration limit,0.609,19.04,
+V4,88,short_block,1,True,verified,0.223,4.62,11.29
+V4,89,cylinder,2,False,placement criteria,0.207,2.6,42.85
+V4,90,box,1,True,verified,0.179,1.09,28.48
+V4,91,sphere,4,False,penetration limit,0.506,3.21,
+V4,92,tall_cylinder,2,True,verified,0.081,4.21,8.05
+V4,93,rectangular_block,3,True,verified,0.418,0.98,15.73
+V4,94,ellipsoid,1,False,hold criteria,0.44,8.15,11.58
+V4,95,wide_cylinder,0,False,penetration limit,0.6,6.09,
+V4,96,short_block,1,False,hold criteria,0.135,7.59,27.03
+V4,97,cylinder,0,True,verified,0.118,2.46,19.0
+V4,98,box,0,True,verified,0.31,1.18,9.6
+V4,99,sphere,3,True,verified,0.41,4.97,28.9
+V4,100,tall_cylinder,2,True,verified,0.074,4.17,9.08
+V4,101,rectangular_block,3,False,penetration limit,0.664,0.0,
+V4,102,ellipsoid,0,False,penetration limit,0.566,3.06,
+V4,103,wide_cylinder,1,False,penetration limit,0.512,6.14,
+V4,104,short_block,0,True,verified,0.176,3.93,12.3
+V4,105,cylinder,1,True,verified,0.157,3.86,13.99
+V4,106,box,1,False,placement criteria,0.32,2.72,34.08
+V4,107,sphere,3,True,verified,0.281,4.93,31.02
+V4,108,tall_cylinder,1,True,verified,0.109,3.02,8.6
+V4,109,rectangular_block,0,True,verified,0.25,0.94,15.18
+V4,110,ellipsoid,1,False,hold criteria,0.275,6.58,26.52
+V4,111,wide_cylinder,1,False,penetration limit,0.557,6.2,
+V4,112,short_block,1,False,hold criteria,0.115,3.74,12.83
+V4,113,cylinder,3,True,verified,0.108,1.52,23.14
+V4,114,box,2,True,verified,0.326,5.31,23.1
+V4,115,sphere,3,True,verified,0.264,4.79,31.88
+V4,116,tall_cylinder,2,True,verified,0.1,3.19,10.52
+V4,117,rectangular_block,0,True,verified,0.32,2.52,13.86
+V4,118,ellipsoid,3,False,penetration limit,0.736,0.0,
+V4,119,wide_cylinder,1,False,hold criteria,0.318,7.18,24.24
+V4,120,short_block,4,True,verified,0.25,4.26,11.88
+fixed,1,cylinder,0,False,placement criteria,0.449,1.66,36.78
+fixed,2,box,0,False,placement criteria,0.26,2.57,37.68
+fixed,3,sphere,0,True,verified,0.257,4.32,27.5
+fixed,4,tall_cylinder,0,True,verified,0.137,4.48,4.67
+fixed,5,rectangular_block,3,True,verified,0.265,0.86,17.76
+fixed,6,ellipsoid,3,False,penetration limit,0.571,4.11,
+fixed,7,wide_cylinder,3,False,penetration limit,0.721,3.78,
+fixed,8,short_block,5,True,verified,0.294,4.08,13.59
+fixed,9,cylinder,0,True,verified,0.111,3.63,17.7
+fixed,10,box,0,False,penetration limit,0.529,16.24,
+fixed,11,sphere,0,True,verified,0.264,3.86,28.13
+fixed,12,tall_cylinder,0,True,verified,0.137,4.6,6.3
+fixed,13,rectangular_block,3,False,penetration limit,0.692,2.05,
+fixed,14,ellipsoid,3,True,verified,0.239,5.26,25.02
+fixed,15,wide_cylinder,3,False,penetration limit,0.672,4.14,
+fixed,16,short_block,5,True,verified,0.253,4.22,12.64
+fixed,17,cylinder,0,True,verified,0.237,4.12,15.24
+fixed,18,box,0,False,hold criteria,0.324,10.55,85.42
+fixed,19,sphere,0,True,verified,0.358,4.11,28.57
+fixed,20,tall_cylinder,0,True,verified,0.14,4.49,6.41
+fixed,21,rectangular_block,3,False,penetration limit,0.527,0.0,
+fixed,22,ellipsoid,3,True,verified,0.347,4.21,23.2
+fixed,23,wide_cylinder,3,False,penetration limit,0.669,3.97,
+fixed,24,short_block,5,False,hold criteria,0.194,6.27,10.94
+fixed,25,cylinder,0,False,hold criteria,0.267,9.33,44.86
+fixed,26,box,0,False,placement criteria,0.346,4.32,62.67
+fixed,27,sphere,0,True,verified,0.397,4.01,28.23
+fixed,28,tall_cylinder,0,True,verified,0.07,3.44,5.11
+fixed,29,rectangular_block,3,True,verified,0.326,1.31,23.18
+fixed,30,ellipsoid,3,False,penetration limit,0.543,6.74,
+fixed,31,wide_cylinder,3,False,penetration limit,0.559,3.81,
+fixed,32,short_block,5,True,verified,0.177,3.74,13.76
+fixed,33,cylinder,0,False,placement criteria,0.228,1.56,38.86
+fixed,34,box,0,False,hold criteria,0.313,10.84,26.48
+fixed,35,sphere,0,True,verified,0.386,4.37,28.05
+fixed,36,tall_cylinder,0,True,verified,0.207,4.26,8.16
+fixed,37,rectangular_block,3,True,verified,0.361,1.32,29.12
+fixed,38,ellipsoid,3,False,hold criteria,0.274,6.82,26.92
+fixed,39,wide_cylinder,3,False,penetration limit,0.526,3.76,
+fixed,40,short_block,5,True,verified,0.358,3.9,13.68
+fixed,41,cylinder,0,True,verified,0.159,2.27,19.96
+fixed,42,box,0,False,placement criteria,0.24,5.52,46.57
+fixed,43,sphere,0,True,verified,0.363,3.59,28.44
+fixed,44,tall_cylinder,0,True,verified,0.156,4.06,6.22
+fixed,45,rectangular_block,3,True,verified,0.354,2.13,26.7
+fixed,46,ellipsoid,3,True,verified,0.171,5.78,25.76
+fixed,47,wide_cylinder,3,False,penetration limit,0.54,3.87,
+fixed,48,short_block,5,True,verified,0.266,4.42,13.56
+fixed,49,cylinder,0,False,placement criteria,0.39,4.49,35.33
+fixed,50,box,0,False,hold criteria,0.18,9.99,29.5
+fixed,51,sphere,0,True,verified,0.443,4.21,28.61
+fixed,52,tall_cylinder,0,True,verified,0.139,3.92,10.85
+fixed,53,rectangular_block,3,False,penetration limit,0.5,1.9,
+fixed,54,ellipsoid,3,False,hold criteria,0.395,0.0,988.89
+fixed,55,wide_cylinder,3,True,verified,0.41,4.76,24.79
+fixed,56,short_block,5,True,verified,0.222,4.64,14.73
+fixed,57,cylinder,0,True,verified,0.11,3.89,14.06
+fixed,58,box,0,True,verified,0.187,4.01,30.22
+fixed,59,sphere,0,True,verified,0.233,3.79,28.42
+fixed,60,tall_cylinder,0,True,verified,0.142,4.47,4.45
+fixed,61,rectangular_block,3,True,verified,0.123,1.78,20.65
+fixed,62,ellipsoid,3,False,hold criteria,0.437,0.0,888.52
+fixed,63,wide_cylinder,3,False,penetration limit,0.616,5.07,
+fixed,64,short_block,5,False,hold criteria,0.195,5.48,12.31
+fixed,65,cylinder,0,True,verified,0.338,5.65,32.98
+fixed,66,box,0,False,placement criteria,0.32,5.66,34.88
+fixed,67,sphere,0,True,verified,0.449,3.88,28.51
+fixed,68,tall_cylinder,0,True,verified,0.073,3.19,4.97
+fixed,69,rectangular_block,3,True,verified,0.249,1.05,25.42
+fixed,70,ellipsoid,3,False,penetration limit,0.693,0.0,
+fixed,71,wide_cylinder,3,False,penetration limit,0.521,4.32,
+fixed,72,short_block,5,True,verified,0.233,4.23,12.76
+fixed,73,cylinder,0,True,verified,0.319,1.24,20.96
+fixed,74,box,0,False,placement criteria,0.399,5.1,86.93
+fixed,75,sphere,0,True,verified,0.48,4.05,28.34
+fixed,76,tall_cylinder,0,True,verified,0.133,3.42,7.26
+fixed,77,rectangular_block,3,True,verified,0.197,0.95,16.45
+fixed,78,ellipsoid,3,True,verified,0.205,5.27,23.77
+fixed,79,wide_cylinder,3,True,verified,0.446,3.86,24.41
+fixed,80,short_block,5,True,verified,0.296,4.11,11.33
+fixed,81,cylinder,0,True,verified,0.131,3.97,12.03
+fixed,82,box,0,True,verified,0.371,1.43,26.93
+fixed,83,sphere,0,True,verified,0.47,3.82,28.54
+fixed,84,tall_cylinder,0,True,verified,0.216,3.68,25.36
+fixed,85,rectangular_block,3,True,verified,0.32,2.78,25.24
+fixed,86,ellipsoid,3,False,penetration limit,0.857,0.0,
+fixed,87,wide_cylinder,3,False,penetration limit,0.593,4.18,
+fixed,88,short_block,5,True,verified,0.174,4.61,14.21
+fixed,89,cylinder,0,False,placement criteria,0.099,2.6,43.8
+fixed,90,box,0,True,verified,0.176,1.09,27.51
+fixed,91,sphere,0,True,verified,0.255,4.03,28.96
+fixed,92,tall_cylinder,0,True,verified,0.177,4.21,5.33
+fixed,93,rectangular_block,3,True,verified,0.418,0.98,15.73
+fixed,94,ellipsoid,3,False,penetration limit,0.52,0.0,
+fixed,95,wide_cylinder,3,False,penetration limit,0.719,3.74,
+fixed,96,short_block,5,False,hold criteria,0.219,7.34,10.0
+fixed,97,cylinder,0,True,verified,0.118,2.46,19.0
+fixed,98,box,0,True,verified,0.31,1.18,9.6
+fixed,99,sphere,0,True,verified,0.219,4.31,28.4
+fixed,100,tall_cylinder,0,True,verified,0.16,4.17,24.31
+fixed,101,rectangular_block,3,False,penetration limit,0.664,0.0,
+fixed,102,ellipsoid,3,True,verified,0.371,5.07,23.76
+fixed,103,wide_cylinder,3,True,verified,0.373,3.77,24.46
+fixed,104,short_block,5,True,verified,0.249,3.93,9.17
+fixed,105,cylinder,0,True,verified,0.204,3.86,13.34
+fixed,106,box,0,True,verified,0.12,2.72,32.94
+fixed,107,sphere,0,True,verified,0.287,4.3,27.98
+fixed,108,tall_cylinder,0,True,verified,0.109,3.02,5.6
+fixed,109,rectangular_block,3,True,verified,0.219,2.14,22.25
+fixed,110,ellipsoid,3,False,hold criteria,0.345,6.68,26.94
+fixed,111,wide_cylinder,3,True,verified,0.422,3.54,23.46
+fixed,112,short_block,5,False,hold criteria,0.182,3.74,11.98
+fixed,113,cylinder,0,True,verified,0.348,1.79,16.79
+fixed,114,box,0,True,verified,0.177,5.02,32.4
+fixed,115,sphere,0,True,verified,0.44,4.07,28.96
+fixed,116,tall_cylinder,0,True,verified,0.19,3.19,7.1
+fixed,117,rectangular_block,3,True,verified,0.227,1.11,14.64
+fixed,118,ellipsoid,3,False,penetration limit,0.736,0.0,
+fixed,119,wide_cylinder,3,True,verified,0.388,3.83,25.28
+fixed,120,short_block,5,True,verified,0.278,5.23,11.57
+expert,1,cylinder,0,False,placement criteria,0.449,1.66,36.78
+expert,2,box,0,False,placement criteria,0.26,2.57,37.68
+expert,3,sphere,0,True,verified,0.257,4.32,27.5
+expert,4,tall_cylinder,0,True,verified,0.137,4.48,4.67
+expert,5,rectangular_block,0,True,verified,0.41,2.85,13.27
+expert,6,ellipsoid,0,False,penetration limit,0.574,3.29,
+expert,7,wide_cylinder,0,False,penetration limit,0.692,6.09,
+expert,8,short_block,0,True,verified,0.242,4.08,11.51
+expert,9,cylinder,0,True,verified,0.111,3.63,17.7
+expert,10,box,0,False,penetration limit,0.529,16.24,
+expert,11,sphere,0,True,verified,0.264,3.86,28.13
+expert,12,tall_cylinder,0,True,verified,0.137,4.6,6.3
+expert,13,rectangular_block,0,False,penetration limit,0.55,1.16,
+expert,14,ellipsoid,0,True,verified,0.327,3.82,15.95
+expert,15,wide_cylinder,0,False,penetration limit,0.845,5.84,
+expert,16,short_block,0,True,verified,0.21,4.22,13.65
+expert,17,cylinder,0,True,verified,0.237,4.12,15.24
+expert,18,box,0,False,hold criteria,0.324,10.55,85.42
+expert,19,sphere,0,True,verified,0.358,4.11,28.57
+expert,20,tall_cylinder,0,True,verified,0.14,4.49,6.41
+expert,21,rectangular_block,0,False,penetration limit,0.792,0.0,
+expert,22,ellipsoid,0,False,penetration limit,0.617,2.98,
+expert,23,wide_cylinder,0,False,penetration limit,0.527,6.26,
+expert,24,short_block,0,False,hold criteria,0.479,6.29,14.02
+expert,25,cylinder,0,False,hold criteria,0.267,9.33,44.86
+expert,26,box,0,False,placement criteria,0.346,4.32,62.67
+expert,27,sphere,0,True,verified,0.397,4.01,28.23
+expert,28,tall_cylinder,0,True,verified,0.07,3.44,5.11
+expert,29,rectangular_block,0,True,verified,0.286,0.92,16.13
+expert,30,ellipsoid,0,False,hold criteria,0.314,6.54,24.31
+expert,31,wide_cylinder,0,False,penetration limit,0.642,6.26,
+expert,32,short_block,0,True,verified,0.208,3.75,14.04
+expert,33,cylinder,0,False,placement criteria,0.228,1.56,38.86
+expert,34,box,0,False,hold criteria,0.313,10.84,26.48
+expert,35,sphere,0,True,verified,0.386,4.37,28.05
+expert,36,tall_cylinder,0,True,verified,0.207,4.26,8.16
+expert,37,rectangular_block,0,True,verified,0.45,0.96,14.26
+expert,38,ellipsoid,0,False,penetration limit,0.535,6.62,
+expert,39,wide_cylinder,0,False,penetration limit,0.536,6.15,
+expert,40,short_block,0,True,verified,0.254,3.9,14.8
+expert,41,cylinder,0,True,verified,0.159,2.27,19.96
+expert,42,box,0,False,placement criteria,0.24,5.52,46.57
+expert,43,sphere,0,True,verified,0.363,3.59,28.44
+expert,44,tall_cylinder,0,True,verified,0.156,4.06,6.22
+expert,45,rectangular_block,0,True,verified,0.211,1.22,13.86
+expert,46,ellipsoid,0,False,penetration limit,0.547,5.45,
+expert,47,wide_cylinder,0,False,penetration limit,0.509,6.03,
+expert,48,short_block,0,True,verified,0.29,4.42,10.89
+expert,49,cylinder,0,False,placement criteria,0.39,4.49,35.33
+expert,50,box,0,False,hold criteria,0.18,9.99,29.5
+expert,51,sphere,0,True,verified,0.443,4.21,28.61
+expert,52,tall_cylinder,0,True,verified,0.139,3.92,10.85
+expert,53,rectangular_block,0,True,verified,0.384,0.91,16.17
+expert,54,ellipsoid,0,False,penetration limit,0.773,0.0,
+expert,55,wide_cylinder,0,False,penetration limit,0.607,5.87,
+expert,56,short_block,0,True,verified,0.23,4.64,13.82
+expert,57,cylinder,0,True,verified,0.11,3.89,14.06
+expert,58,box,0,True,verified,0.187,4.01,30.22
+expert,59,sphere,0,True,verified,0.233,3.79,28.42
+expert,60,tall_cylinder,0,True,verified,0.142,4.47,4.45
+expert,61,rectangular_block,0,True,verified,0.275,1.89,24.82
+expert,62,ellipsoid,0,False,hold criteria,0.437,0.0,888.52
+expert,63,wide_cylinder,0,False,penetration limit,0.803,5.86,
+expert,64,short_block,0,False,hold criteria,0.165,5.49,12.95
+expert,65,cylinder,0,True,verified,0.338,5.65,32.98
+expert,66,box,0,False,placement criteria,0.32,5.66,34.88
+expert,67,sphere,0,True,verified,0.449,3.88,28.51
+expert,68,tall_cylinder,0,True,verified,0.073,3.19,4.97
+expert,69,rectangular_block,0,True,verified,0.304,1.5,13.14
+expert,70,ellipsoid,0,False,penetration limit,0.614,10.61,
+expert,71,wide_cylinder,0,False,hold criteria,0.498,6.93,25.76
+expert,72,short_block,0,True,verified,0.216,4.23,9.89
+expert,73,cylinder,0,True,verified,0.319,1.24,20.96
+expert,74,box,0,False,placement criteria,0.399,5.1,86.93
+expert,75,sphere,0,True,verified,0.48,4.05,28.34
+expert,76,tall_cylinder,0,True,verified,0.133,3.42,7.26
+expert,77,rectangular_block,0,True,verified,0.278,3.66,9.83
+expert,78,ellipsoid,0,False,penetration limit,0.552,3.63,
+expert,79,wide_cylinder,0,False,hold criteria,0.368,6.23,24.24
+expert,80,short_block,0,True,verified,0.287,4.11,11.97
+expert,81,cylinder,0,True,verified,0.131,3.97,12.03
+expert,82,box,0,True,verified,0.371,1.43,26.93
+expert,83,sphere,0,True,verified,0.47,3.82,28.54
+expert,84,tall_cylinder,0,True,verified,0.216,3.68,25.36
+expert,85,rectangular_block,0,True,verified,0.41,0.98,14.3
+expert,86,ellipsoid,0,False,penetration limit,0.639,8.09,
+expert,87,wide_cylinder,0,False,penetration limit,0.564,19.04,
+expert,88,short_block,0,True,verified,0.294,4.61,10.98
+expert,89,cylinder,0,False,placement criteria,0.099,2.6,43.8
+expert,90,box,0,True,verified,0.176,1.09,27.51
+expert,91,sphere,0,True,verified,0.255,4.03,28.96
+expert,92,tall_cylinder,0,True,verified,0.177,4.21,5.33
+expert,93,rectangular_block,0,True,verified,0.384,1.81,14.58
+expert,94,ellipsoid,0,False,penetration limit,0.644,8.15,
+expert,95,wide_cylinder,0,False,penetration limit,0.6,6.09,
+expert,96,short_block,0,False,hold criteria,0.262,7.5,12.19
+expert,97,cylinder,0,True,verified,0.118,2.46,19.0
+expert,98,box,0,True,verified,0.31,1.18,9.6
+expert,99,sphere,0,True,verified,0.219,4.31,28.4
+expert,100,tall_cylinder,0,True,verified,0.16,4.17,24.31
+expert,101,rectangular_block,0,False,penetration limit,0.644,0.0,
+expert,102,ellipsoid,0,False,penetration limit,0.566,3.06,
+expert,103,wide_cylinder,0,False,penetration limit,0.512,6.14,
+expert,104,short_block,0,True,verified,0.176,3.93,12.3
+expert,105,cylinder,0,True,verified,0.204,3.86,13.34
+expert,106,box,0,True,verified,0.12,2.72,32.94
+expert,107,sphere,0,True,verified,0.287,4.3,27.98
+expert,108,tall_cylinder,0,True,verified,0.109,3.02,5.6
+expert,109,rectangular_block,0,True,verified,0.25,0.94,15.18
+expert,110,ellipsoid,0,False,penetration limit,0.536,6.58,
+expert,111,wide_cylinder,0,False,penetration limit,0.557,6.2,
+expert,112,short_block,0,False,hold criteria,0.283,3.74,14.77
+expert,113,cylinder,0,True,verified,0.348,1.79,16.79
+expert,114,box,0,True,verified,0.177,5.02,32.4
+expert,115,sphere,0,True,verified,0.44,4.07,28.96
+expert,116,tall_cylinder,0,True,verified,0.19,3.19,7.1
+expert,117,rectangular_block,0,True,verified,0.32,2.52,13.86
+expert,118,ellipsoid,0,False,penetration limit,0.736,0.0,
+expert,119,wide_cylinder,0,False,penetration limit,0.561,7.18,
+expert,120,short_block,0,True,verified,0.451,5.23,14.89

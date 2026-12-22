@@ -1,0 +1,1 @@
+V7 test: 65/72   |   best training plan P6: 63/72    |   Q closes viewer

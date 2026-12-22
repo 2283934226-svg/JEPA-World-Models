@@ -1,0 +1,189 @@
+﻿组别,场景,质量_g,方案,基线通过,模型通过,有可行候选,模型原因,重叠_mm,滑移_mm,基线原因,最深接触,基线仿真_ms,模型仿真_ms
+V1,48,12,1,0,0,0,penetration limit,0.552,0.16,penetration limit,,,
+V1,49,16,5,1,0,1,penetration limit,0.564,3.64,verified,,,
+V1,50,22,5,1,1,1,verified,0.49,3.35,verified,,,
+V1,51,12,1,0,0,0,penetration limit,0.537,3.43,hold criteria,,,
+V1,52,16,2,0,0,0,penetration limit,0.629,8.18,penetration limit,,,
+V1,53,22,1,0,0,0,penetration limit,0.527,0.33,hold criteria,,,
+V1,54,12,1,0,0,0,penetration limit,0.578,3.05,penetration limit,,,
+V1,55,16,4,0,0,0,penetration limit,0.517,6.93,penetration limit,,,
+V1,56,22,5,0,0,0,penetration limit,0.606,0.17,penetration limit,,,
+V1,57,12,1,0,0,0,hold criteria,0.411,0.23,penetration limit,,,
+V1,58,16,1,0,0,0,penetration limit,0.794,0.24,penetration limit,,,
+V1,59,22,5,0,0,0,hold criteria,0.456,0.35,penetration limit,,,
+V1,60,12,5,1,0,1,penetration limit,0.618,3.55,verified,,,
+V1,61,16,1,0,0,0,penetration limit,0.502,0.29,penetration limit,,,
+V1,62,22,5,0,0,0,penetration limit,0.541,2.38,penetration limit,,,
+V1,63,12,1,0,0,0,hold criteria,0.445,0.88,penetration limit,,,
+V1,64,16,0,0,0,0,penetration limit,0.783,0.2,penetration limit,,,
+V1,65,22,0,0,0,0,penetration limit,0.582,1.3,penetration limit,,,
+V1,66,12,4,0,0,0,penetration limit,0.528,9.85,hold criteria,,,
+V1,67,16,0,0,0,0,hold criteria,0.404,0.5,hold criteria,,,
+V2A,0,12,0,0,0,0,penetration limit,0.618,0.35,penetration limit,floor/pen_cap,,
+V2A,1,16,0,0,0,0,hold criteria,0.468,0.15,hold criteria,,,
+V2A,2,22,0,0,0,0,penetration limit,0.604,0.4,penetration limit,pen_geom/destination,,
+V2A,3,12,0,0,0,1,penetration limit,0.561,1.82,penetration limit,pen_geom/destination,,
+V2A,4,16,0,0,0,1,penetration limit,0.519,3.98,penetration limit,pen_geom/destination,,
+V2A,5,22,0,0,0,0,hold criteria,0.438,19.31,hold criteria,,,
+V2A,6,12,0,0,0,0,penetration limit,1.008,0.25,penetration limit,floor/pen_geom,,
+V2A,7,16,0,0,0,0,penetration limit,0.638,0.17,penetration limit,pen_geom/destination,,
+V2A,8,22,0,0,0,0,penetration limit,0.511,0.75,penetration limit,floor/pen_cap,,
+V2A,9,12,0,1,1,1,verified,0.296,3.72,verified,,,
+V2A,10,16,0,0,0,0,penetration limit,0.595,0.16,penetration limit,pen_geom/destination,,
+V2A,11,22,0,0,0,1,penetration limit,0.772,2.62,penetration limit,floor/pen_geom,,
+V2A,12,12,0,0,0,0,penetration limit,0.734,9.9,penetration limit,pen_geom/destination,,
+V2A,13,16,0,0,0,0,penetration limit,0.636,0.25,penetration limit,floor/pen_grip,,
+V2A,14,22,0,0,0,0,penetration limit,0.501,0.25,penetration limit,pen_geom/destination,,
+V2A,15,12,0,0,0,0,penetration limit,0.836,0.46,penetration limit,floor/pen_cap,,
+V2A,16,16,0,0,0,1,placement criteria,0.238,2.24,placement criteria,,,
+V2A,17,22,0,0,0,0,penetration limit,0.634,1.87,penetration limit,pen_cap/destination,,
+V2A,18,12,0,0,0,0,hold criteria,0.34,9.6,hold criteria,,,
+V2A,19,16,0,0,0,1,penetration limit,0.658,1.98,penetration limit,pen_geom/destination,,
+V2A,20,22,0,0,0,0,penetration limit,0.669,0.28,penetration limit,pen_geom/destination,,
+V2A,21,12,0,0,0,1,hold criteria,0.396,6.27,hold criteria,,,
+V2A,22,16,0,0,0,1,hold criteria,0.268,4.04,hold criteria,,,
+V2A,23,22,0,0,0,0,hold criteria,0.453,0.69,hold criteria,,,
+V2A,24,12,0,0,0,0,hold criteria,0.397,0.16,hold criteria,,,
+V2A,25,16,0,0,0,0,penetration limit,0.582,7.54,penetration limit,pen_geom/destination,,
+V2A,26,22,0,1,1,1,verified,0.39,3.46,verified,,,
+V2A,27,12,0,0,0,0,penetration limit,0.675,0.19,penetration limit,pen_geom/destination,,
+V2A,28,16,0,0,0,0,penetration limit,0.595,2.21,penetration limit,pen_geom/destination,,
+V2A,29,22,0,0,0,0,penetration limit,0.656,2.95,penetration limit,floor/pen_clip,,
+V2A,30,12,0,1,1,1,verified,0.48,3.41,verified,,,
+V2A,31,16,0,0,0,0,penetration limit,0.523,7.36,penetration limit,pen_geom/destination,,
+V2A,32,22,0,0,0,0,penetration limit,0.582,3.08,penetration limit,pen_geom/destination,,
+V2A,33,12,0,0,0,0,penetration limit,0.738,0.53,penetration limit,floor/pen_geom,,
+V2A,34,16,0,1,1,1,verified,0.467,2.92,verified,,,
+V2A,35,22,0,0,0,1,penetration limit,0.534,1.4,penetration limit,pen_geom/destination,,
+V2A,36,12,0,0,0,1,penetration limit,0.515,1.85,penetration limit,pen_geom/destination,,
+V2A,37,16,0,1,1,1,verified,0.398,3.5,verified,,,
+V2A,38,22,0,0,0,1,penetration limit,0.564,1.84,penetration limit,pen_cap/destination,,
+V2A,39,12,0,0,0,0,hold criteria,0.376,2.5,hold criteria,,,
+V2A,40,16,0,0,0,0,penetration limit,0.512,7.31,penetration limit,floor/pen_cap,,
+V2A,41,22,0,1,1,1,verified,0.476,5.05,verified,,,
+V2A,42,12,0,0,0,0,penetration limit,0.557,2.59,penetration limit,pen_geom/destination,,
+V2A,43,16,0,0,0,0,penetration limit,0.723,0.0,penetration limit,floor/pen_cap,,
+V2A,44,22,0,1,1,1,verified,0.38,5.82,verified,,,
+V2A,45,12,0,0,0,0,penetration limit,0.72,0.3,penetration limit,floor/pen_clip,,
+V2A,46,16,0,0,0,0,penetration limit,0.634,0.53,penetration limit,floor/pen_cap,,
+V2A,47,22,0,0,0,0,penetration limit,0.743,0.0,penetration limit,floor/pen_cap,,
+V2B,0,12,0,0,0,0,penetration limit,0.505,7.62,penetration limit,pen_geom/destination,,
+V2B,1,16,0,1,1,1,verified,0.255,2.53,verified,,,
+V2B,2,22,0,1,1,1,verified,0.361,5.49,verified,,,
+V2B,3,12,0,0,0,0,penetration limit,0.559,9.75,penetration limit,pen_geom/destination,,
+V2B,4,16,0,0,0,0,penetration limit,0.507,19.09,penetration limit,pen_clip/R_pinky_pip_link,,
+V2B,5,22,0,0,0,0,penetration limit,0.637,1.84,penetration limit,pen_geom/destination,,
+V2B,6,12,2,0,0,0,hold criteria,0.461,0.09,penetration limit,,,
+V2B,7,16,0,1,1,1,verified,0.432,4.23,verified,,,
+V2B,8,22,0,1,1,1,verified,0.322,3.62,verified,,,
+V2B,9,12,2,0,0,1,placement criteria,0.34,1.12,hold criteria,,,
+V2B,10,16,2,1,0,1,penetration limit,0.571,5.77,verified,pen_geom/destination,,
+V2B,11,22,0,0,0,0,penetration limit,0.55,0.86,penetration limit,pen_geom/destination,,
+V2B,12,12,2,0,0,0,penetration limit,0.646,0.26,penetration limit,floor/pen_cap,,
+V2B,13,16,0,1,1,1,verified,0.497,3.83,verified,,,
+V2B,14,22,0,0,0,0,penetration limit,0.583,0.0,penetration limit,floor/pen_cap,,
+V2B,15,12,2,1,1,1,verified,0.287,5.89,verified,,,
+V2B,16,16,0,0,0,0,hold criteria,0.403,0.15,hold criteria,,,
+V2B,17,22,2,0,0,1,penetration limit,0.606,4.71,penetration limit,pen_geom/destination,,
+V2B,18,12,2,1,1,1,verified,0.399,5.33,verified,,,
+V2B,19,16,0,0,0,1,placement criteria,0.431,1.3,placement criteria,,,
+V2B,20,22,0,0,0,0,placement criteria,0.145,5.05,placement criteria,,,
+V2B,21,12,0,1,1,1,verified,0.402,5.53,verified,,,
+V2B,22,16,2,0,0,0,penetration limit,0.705,0.57,penetration limit,floor/pen_cap,,
+V2B,23,22,2,0,0,0,hold criteria,0.476,1.01,penetration limit,,,
+V2B,24,12,0,0,0,1,hold criteria,0.496,6.78,hold criteria,,,
+V2B,25,16,0,0,0,0,penetration limit,0.592,0.53,penetration limit,floor/pen_cap,,
+V2B,26,22,2,0,0,0,hold criteria,0.387,0.03,penetration limit,,,
+V2B,27,12,0,0,0,0,hold criteria,0.38,7.65,hold criteria,,,
+V2B,28,16,0,0,0,0,hold criteria,0.336,0.14,hold criteria,,,
+V2B,29,22,2,1,1,1,verified,0.383,1.65,verified,,,
+V2B,30,12,0,1,1,1,verified,0.328,5.43,verified,,,
+V2B,31,16,0,0,0,1,hold criteria,0.364,7.36,hold criteria,,,
+V2B,32,22,0,0,0,1,penetration limit,0.598,3.71,penetration limit,pen_geom/destination,,
+V2B,33,12,2,1,1,1,verified,0.235,5.26,verified,,,
+V2B,34,16,0,0,0,0,penetration limit,0.515,0.15,penetration limit,pen_geom/destination,,
+V2B,35,22,0,0,0,0,penetration limit,0.803,2.62,penetration limit,floor/pen_geom,,
+V2B,36,12,0,0,0,0,penetration limit,0.509,0.15,penetration limit,pen_geom/destination,,
+V2B,37,16,2,0,0,0,penetration limit,0.59,0.37,penetration limit,pen_geom/destination,,
+V2B,38,22,2,0,0,0,penetration limit,0.763,0.22,penetration limit,floor/pen_cap,,
+V2B,39,12,2,1,0,1,hold criteria,0.266,8.64,verified,,,
+V2B,40,16,2,0,0,0,penetration limit,0.548,1.02,penetration limit,floor/pen_clip,,
+V2B,41,22,0,0,0,1,penetration limit,0.602,5.93,penetration limit,pen_geom/destination,,
+V2B,42,12,2,0,1,1,verified,0.423,5.73,penetration limit,,,
+V2B,43,16,0,1,1,1,verified,0.44,3.59,verified,,,
+V2B,44,22,0,0,0,0,penetration limit,0.52,0.41,penetration limit,floor/pen_cap,,
+V2B,45,12,0,0,0,0,penetration limit,0.604,0.46,penetration limit,floor/pen_geom,,
+V2B,46,16,2,1,0,1,penetration limit,0.627,2.09,verified,pen_geom/destination,,
+V2B,47,22,2,1,0,1,penetration limit,0.644,4.75,verified,pen_geom/destination,,
+V2B,48,12,2,0,0,0,penetration limit,0.547,0.05,penetration limit,pen_geom/destination,,
+V2B,49,16,0,1,1,1,verified,0.465,3.99,verified,,,
+V2B,50,22,2,0,0,1,penetration limit,0.589,4.32,penetration limit,pen_geom/destination,,
+V2B,51,12,2,0,0,1,penetration limit,0.56,3.24,hold criteria,pen_geom/destination,,
+V2B,52,16,2,0,0,0,hold criteria,0.309,5.8,hold criteria,,,
+V2B,53,22,2,1,0,1,penetration limit,0.527,3.57,verified,pen_geom/destination,,
+V2B,54,12,0,0,0,0,penetration limit,0.525,0.17,penetration limit,floor/pen_clip,,
+V2B,55,16,0,0,0,0,penetration limit,0.583,0.5,penetration limit,pen_geom/destination,,
+V2B,56,22,0,1,1,1,verified,0.391,3.54,verified,,,
+V2B,57,12,0,1,1,1,verified,0.255,4.35,verified,,,
+V2B,58,16,2,1,0,1,penetration limit,0.591,0.91,verified,pen_geom/destination,,
+V2B,59,22,2,0,0,0,penetration limit,0.645,0.58,penetration limit,floor/pen_cap,,
+V3,0,12,0,0,0,0,hold criteria,0.396,9.44,hold criteria,,5585,5585
+V3,1,16,1,0,0,0,penetration limit,0.512,7.46,penetration limit,pen_geom/destination,4988,4921
+V3,2,22,2,0,0,0,hold criteria,0.475,0.44,penetration limit,,5068,5655
+V3,3,12,2,0,0,0,penetration limit,0.563,9.32,penetration limit,pen_clip/R_pinky_pip_link,2961,2960
+V3,4,16,1,0,0,1,placement criteria,0.214,3.25,placement criteria,,5585,5555
+V3,5,22,1,1,1,1,verified,0.496,4.8,verified,,5585,5555
+V3,6,12,2,0,0,0,penetration limit,0.664,3.19,penetration limit,pen_geom/destination,5040,5079
+V3,7,16,2,0,0,0,penetration limit,0.589,0.26,penetration limit,pen_geom/destination,4944,5093
+V3,8,22,2,0,0,1,penetration limit,0.682,1.04,penetration limit,pen_geom/destination,4594,4679
+V3,9,12,2,1,1,1,verified,0.389,3.42,verified,,5585,5655
+V3,10,16,2,0,0,0,penetration limit,0.548,19.01,penetration limit,floor/pen_cap,5141,5117
+V3,11,22,1,1,1,1,verified,0.429,5.75,verified,,5585,5555
+V3,12,12,2,1,1,1,verified,0.365,2.22,verified,,5585,5655
+V3,13,16,2,0,0,0,penetration limit,0.735,3.43,penetration limit,pen_geom/destination,5036,5069
+V3,14,22,2,0,0,1,penetration limit,0.628,1.01,penetration limit,pen_geom/destination,4637,4677
+V3,15,12,2,0,0,0,hold criteria,0.449,0.28,hold criteria,,5585,5655
+V3,16,16,2,0,0,0,penetration limit,0.602,0.8,penetration limit,pen_geom/destination,4953,5105
+V3,17,22,2,0,0,0,penetration limit,0.533,2.02,penetration limit,pen_geom/destination,4954,5097
+V3,18,12,2,0,0,0,hold criteria,0.344,0.88,hold criteria,,5585,5655
+V3,19,16,2,0,0,0,penetration limit,0.557,0.32,penetration limit,pen_geom/destination,4968,5094
+V3,20,22,2,1,1,1,verified,0.336,1.28,verified,,5585,5655
+V3,21,12,2,0,0,0,penetration limit,0.588,19.1,penetration limit,pen_geom/destination,5105,5096
+V3,22,16,1,0,0,0,penetration limit,0.576,2.52,penetration limit,pen_geom/destination,4653,4659
+V3,23,22,2,0,0,0,hold criteria,0.439,2.56,penetration limit,,5085,5655
+V3,24,12,2,0,0,0,penetration limit,0.612,0.25,penetration limit,floor/pen_geom,5147,5140
+V3,25,16,1,0,1,1,verified,0.39,3.7,penetration limit,,5100,5555
+V3,26,22,1,0,0,0,hold criteria,0.329,6.02,penetration limit,,5071,5555
+V3,27,12,0,0,0,0,hold criteria,0.322,8.27,hold criteria,,5585,5585
+V3,28,16,2,0,0,1,penetration limit,0.69,1.11,penetration limit,pen_geom/destination,4591,4659
+V3,29,22,2,0,0,0,penetration limit,0.737,0.29,penetration limit,floor/pen_geom,5113,5145
+V3,30,12,1,0,0,0,hold criteria,0.447,9.63,hold criteria,,5585,5555
+V3,31,16,2,0,0,0,hold criteria,0.419,0.35,penetration limit,,5070,5655
+V3,32,22,2,1,0,1,penetration limit,0.554,5.14,verified,pen_geom/destination,5585,4641
+V3,33,12,2,0,0,0,penetration limit,0.676,0.17,penetration limit,floor/pen_clip,5008,5120
+V3,34,16,2,0,0,0,hold criteria,0.485,0.54,penetration limit,,5082,5655
+V3,35,22,2,1,1,1,verified,0.204,4.83,verified,,5585,5655
+V3,36,12,2,0,0,0,penetration limit,0.585,2.77,penetration limit,floor/pen_clip,5145,5129
+V3,37,16,2,0,0,0,penetration limit,0.557,20.14,hold criteria,pen_geom/destination,5585,5094
+V3,38,22,2,0,0,0,penetration limit,0.566,0.47,hold criteria,pen_geom/destination,5585,5086
+V3,39,12,1,0,0,0,hold criteria,0.483,9.98,penetration limit,,3234,5555
+V3,40,16,2,1,0,1,penetration limit,0.507,1.38,verified,pen_geom/destination,5585,4839
+V3,41,22,2,0,0,0,penetration limit,0.672,0.36,penetration limit,floor/pen_geom,5112,5193
+V3,42,12,2,0,0,0,hold criteria,0.49,0.32,penetration limit,,4939,5655
+V3,43,16,1,0,0,0,penetration limit,0.674,7.21,penetration limit,pen_cap/destination,4749,4678
+V3,44,22,2,0,0,0,penetration limit,0.524,0.0,penetration limit,floor/pen_cap,1941,1941
+V3,45,12,1,1,1,1,verified,0.43,3.02,verified,,5585,5555
+V3,46,16,2,0,0,0,penetration limit,0.506,7.4,penetration limit,pen_geom/destination,5162,5086
+V3,47,22,2,0,0,0,penetration limit,0.57,0.25,penetration limit,pen_geom/destination,4974,5083
+V3,48,12,2,0,0,0,penetration limit,0.628,0.89,hold criteria,pen_geom/destination,5585,5092
+V3,49,16,1,0,1,1,verified,0.427,3.74,placement criteria,,5585,5555
+V3,50,22,2,1,1,1,verified,0.432,2.17,verified,,5585,5655
+V3,51,12,2,0,0,0,hold criteria,0.454,0.26,penetration limit,,5139,5655
+V3,52,16,2,0,0,0,penetration limit,0.541,0.39,hold criteria,pen_cap/destination,5585,5086
+V3,53,22,2,0,0,0,penetration limit,0.569,0.25,penetration limit,pen_geom/destination,5106,5086
+V3,54,12,2,0,0,0,penetration limit,0.648,0.19,hold criteria,pen_geom/destination,5585,5106
+V3,55,16,2,0,0,0,hold criteria,0.47,19.35,penetration limit,,5139,5655
+V3,56,22,2,0,0,0,penetration limit,0.596,0.41,penetration limit,floor/pen_grip,5080,5158
+V3,57,12,2,0,0,0,penetration limit,0.649,0.4,penetration limit,floor/pen_geom,5130,5126
+V3,58,16,2,1,0,1,penetration limit,0.728,2.13,verified,pen_geom/destination,5585,4642
+V3,59,22,2,0,0,0,penetration limit,0.519,0.15,hold criteria,pen_geom/destination,5585,5092

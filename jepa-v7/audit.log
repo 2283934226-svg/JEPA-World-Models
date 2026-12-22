@@ -1,0 +1,6 @@
+train coverage 72
+valid coverage 36
+test coverage 72
+plans Counter({6: 52, 0: 11, 7: 8, 4: 1}) outcomes Counter({'verified': 65, 'penetration limit': 6, 'placement criteria': 1})
+diameter MAE 0.8773161438475072
+moving 72

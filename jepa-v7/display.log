@@ -1,0 +1,17 @@
+SAMPLE #45 P4 (62, 75, 0.8) verified
+SAMPLE #57 P2 (68, 35, 0.8) verified
+SAMPLE #7 P6 (50, 75, 0.45) verified
+SAMPLE #22 P7 (56, 35, 0.8) verified
+SAMPLE #50 P8 (62, 125, 0.45) hold criteria
+SAMPLE #62 P9 (68, 75, 0.45) penetration limit
+SAMPLE #12 P4 (50, 75, 1.15) penetration limit
+SAMPLE #27 P2 (56, 75, 0.8) hold criteria
+SAMPLE #37 P6 (62, 35, 0.45) verified
+SAMPLE #67 P7 (68, 125, 0.45) penetration limit
+SAMPLE #17 P8 (50, 125, 1.15) verified
+SAMPLE #32 P9 (56, 125, 0.45) penetration limit
+SAMPLE #42 P4 (62, 35, 1.15) verified
+SAMPLE #72 P2 (68, 125, 1.15) penetration limit
+SAMPLE #4 P6 (50, 35, 0.8) verified
+VALID E26 #10 P6 (56, 35, 0.45) verified
+VALID E40 #20 P0 (62, 35, 0.8) verified

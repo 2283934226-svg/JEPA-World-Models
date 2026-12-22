@@ -1,0 +1,18 @@
+PPO baseline | case 1 | cylinder placement criteria
+PPO + Fast-JEPA | case 1 | cylinder verified
+PPO baseline | case 2 | box penetration limit
+PPO + Fast-JEPA | case 2 | box penetration limit
+Optimized baseline | case 28 | teacup 169 g verified
+Optimized + Fast-JEPA | case 28 | teacup 169 g verified
+Optimized baseline | case 71 | pen 12 g verified
+Optimized + Fast-JEPA | case 71 | pen 12 g verified
+Optimized baseline | case 103 | asymmetric 90 g verified
+Optimized + Fast-JEPA | case 103 | asymmetric 90 g verified
+PPO baseline | case 33 | wide_cylinder hold criteria
+PPO + Fast-JEPA | case 33 | wide_cylinder penetration limit
+Optimized baseline | case 152 | pen 16 g hold criteria
+Optimized + Fast-JEPA | case 152 | pen 16 g hold criteria
+Optimized baseline | case 90 | pen 16 g penetration limit
+Optimized + Fast-JEPA | case 90 | pen 16 g penetration limit
+Optimized baseline | case 108 | asymmetric 120 g verified
+Optimized + Fast-JEPA | case 108 | asymmetric 120 g verified
