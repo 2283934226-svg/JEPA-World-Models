@@ -1,0 +1,21 @@
+[2026-12-23 22:02:25.103822] [I] [source=1] [SerialDevice] [serial port: /dev/ttyACM0] init [ok]
+close  8/80 peak=112 pip=0.402
+close 16/80 peak=91 pip=0.495
+close 24/80 peak=82 pip=0.582
+close 32/80 peak=67 pip=0.674
+close 40/80 peak=67 pip=0.760
+close 48/80 peak=104 pip=0.842
+close 56/80 peak=73 pip=0.978
+close 64/80 peak=62 pip=1.071
+close 72/80 peak=130 pip=1.160
+close 80/80 peak=68 pip=1.258
+未到阈值，闭合到满
+保持 3.0s ...
+  +0.5s peak=67 tactile=[0, 0, 0, 0, 0, 145, 0]
+  +1.0s peak=70 tactile=[0, 0, 0, 0, 0, 144, 0]
+  +1.5s peak=70 tactile=[0, 0, 0, 0, 0, 151, 0]
+  +2.0s peak=47 tactile=[0, 0, 0, 0, 0, 152, 0]
+  +2.5s peak=62 tactile=[0, 0, 0, 0, 0, 177, 0]
+  +3.0s peak=62 tactile=[0, 0, 0, 0, 0, 185, 0]
+慢速张开...
+放下完成

@@ -1,0 +1,18 @@
+[2026-12-23 22:00:53.672067] [I] [source=1] [SerialDevice] [serial port: /dev/ttyACM0] init [ok]
+OPEN ok
+pos OPEN : [3989, 606, 4096, 0, 3130, 3130, 4096, 3130, 4096, 3130]
+pos CLOSED: [0, 2639, 1239, 0, 598, 598, 4096, 598, 4096, 598]
+ 1/60 peak=92 pip=0.340 tactile=[0, 0, 0, 0, 0, 28, 0]
+ 2/60 peak=92 pip=0.340 tactile=[0, 0, 0, 0, 0, 30, 0]
+ 3/60 peak=92 pip=0.340 tactile=[0, 0, 0, 0, 0, 30, 0]
+[2026-12-23 22:00:58.439535] [E] [source=1] [SerialDevice] Serial receive [resource unavailable]: IO Exception (5): Input/output error, file /workspace/cpp/third_party/serial-1.2.1/src/impl/unix.cc, line 499.
+[2026-12-23 22:00:58.515590] [E] [source=1] [OmniHand2025SerialImpl] GetAllAxisCurrent: [/dev/ttyACM0][WriteRawInternal] (0/8 bytes)[PortNotOpenedException Serial::write failed.][TX:ee aa 01 00 01 0a 9e 83]
+[2026-12-23 22:00:58.515614] [E] [source=1] [OmniHand2025SerialImpl] GetAllAxisPos: [/dev/ttyACM0][WriteRawInternal] (0/8 bytes)[PortNotOpenedException Serial::write failed.][TX:ee aa 01 00 01 09 fd b3]
+[2026-12-23 22:00:58.515615] [E] [source=1] [OmniHand2025Solver] ActuatorInput2ActiveJointPos: Invalid input size. Got 0, expected 10
+Traceback (most recent call last):
+  File "/home/user/桌面/jepa+omnihand3/omnihand-vla/grasp_tight_mix.py", line 67, in <module>
+    main()
+  File "/home/user/桌面/jepa+omnihand3/omnihand-vla/grasp_tight_mix.py", line 46, in main
+    tactile = [int(np.sum(s.data)) for s in hand.get_all_tactile_sensor_data()]
+RuntimeError: [/dev/ttyACM0][WriteRawInternal] (0/8 bytes)[PortNotOpenedException Serial::write failed.][TX:ee aa 01 00 01 12 a7 10]
+[2026-12-23 22:00:58.517905] [W] [source=1] [SerialDevice] Serial port already closed in destructor

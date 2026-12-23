@@ -1,0 +1,20 @@
+--- scene 0 trace ---
+   RECEIVED {'plan': 'decompose task -> subgoals'}
+   APPROACH {'candidates': 3}
+   FINE_CONTACT {'action': 'middle', 'reason': 'penetration limit', 'carried': False, 'placed': False, 'pred_carry': 0.77, 'pred_placed': 0.93, 'pred_penetration': 0.06, 'safety': 'penetration'}
+   FIRST_MISS {'action': 'middle', 'reason': 'penetration limit', 'remaining': 2}
+   FINE_CONTACT {'action': 'front', 'reason': 'penetration limit', 'carried': False, 'placed': False, 'pred_carry': 0.41, 'pred_placed': 0.94, 'pred_penetration': 0.01, 'safety': 'penetration'}
+   FIRST_MISS {'action': 'front', 'reason': 'penetration limit', 'remaining': 1}
+   FINE_CONTACT {'action': 'near', 'reason': 'penetration limit', 'carried': False, 'placed': False, 'pred_carry': 0.06, 'pred_placed': 0.0, 'pred_penetration': 0.95, 'safety': 'penetration'}
+   FIRST_MISS {'action': 'near', 'reason': 'penetration limit', 'remaining': 0}
+   REPLAN {'strategy': 'front'}
+   FINE_CONTACT {'action': 'middle', 'reason': 'penetration limit', 'carried': False, 'placed': False, 'pred_carry': 0.77, 'pred_placed': 0.93, 'pred_penetration': 0.06, 'safety': 'penetration'}
+   FIRST_MISS {'action': 'middle', 'reason': 'penetration limit', 'remaining': 2}
+   FINE_CONTACT {'action': 'front', 'reason': 'penetration limit', 'carried': False, 'placed': False, 'pred_carry': 0.41, 'pred_placed': 0.94, 'pred_penetration': 0.01, 'safety': 'penetration'}
+   FIRST_MISS {'action': 'front', 'reason': 'penetration limit', 'remaining': 1}
+   FINE_CONTACT {'action': 'near', 'reason': 'penetration limit', 'carried': False, 'placed': False, 'pred_carry': 0.06, 'pred_placed': 0.0, 'pred_penetration': 0.95, 'safety': 'penetration'}
+   FIRST_MISS {'action': 'near', 'reason': 'penetration limit', 'remaining': 0}
+   REPLAN {'strategy': 'middle'}
+
+双专家协调器: 成功(搬运并放置) 7/15 (47%)  平均尝试 10.9
+JEPA top-1 单次命中: 3/15

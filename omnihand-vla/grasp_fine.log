@@ -1,0 +1,24 @@
+[2026-12-23 22:03:28.479766] [I] [source=1] [SerialDevice] [serial port: /dev/ttyACM0] init [ok]
+OPEN ok
+ 10/160 peak=64 pip=0.399 tactile=[0, 0, 0, 0, 0, 216, 0]
+ 20/160 peak=69 pip=0.452 tactile=[0, 0, 0, 0, 0, 215, 0]
+ 30/160 peak=71 pip=0.518 tactile=[0, 0, 0, 0, 0, 225, 0]
+ 40/160 peak=133 pip=0.554 tactile=[0, 0, 0, 0, 0, 227, 0]
+ 50/160 peak=72 pip=0.631 tactile=[0, 0, 0, 0, 0, 220, 0]
+ 60/160 peak=68 pip=0.678 tactile=[0, 0, 0, 0, 0, 224, 0]
+ 70/160 peak=61 pip=0.740 tactile=[0, 0, 0, 0, 0, 227, 0]
+ 80/160 peak=91 pip=0.801 tactile=[0, 0, 0, 0, 0, 254, 0]
+ 89/160 peak=210 pip=0.848 tactile=[0, 0, 0, 0, 0, 219, 0]
+ 90/160 peak=210 pip=0.848 tactile=[0, 0, 0, 0, 0, 193, 0]
+ 91/160 peak=210 pip=0.848 tactile=[0, 0, 0, 0, 0, 185, 0]
+ 92/160 peak=334 pip=0.859 tactile=[0, 0, 0, 0, 0, 189, 0]
+STOP step 92 peak=334 pip=0.859
+保持 3.0s ...
+  +0.5s peak=328 tactile=[0, 0, 0, 0, 0, 189, 0]
+  +1.0s peak=316 tactile=[0, 0, 0, 0, 0, 186, 0]
+  +1.5s peak=316 tactile=[0, 0, 0, 0, 0, 210, 0]
+  +2.0s peak=310 tactile=[0, 0, 0, 0, 0, 208, 0]
+  +2.5s peak=283 tactile=[0, 0, 0, 0, 0, 188, 0]
+  +3.0s peak=213 tactile=[0, 0, 0, 0, 0, 190, 0]
+慢速张开...
+放下完成

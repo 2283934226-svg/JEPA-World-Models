@@ -1,0 +1,46 @@
+load extensions from /home/user/mujoco/OmniHand/.venv/lib/python3.10/site-packages/pyorbbecsdk/extensions
+[2026-12-23 22:09:43.798846] [I] [source=1] [SerialDevice] [serial port: /dev/ttyACM0] init [ok]
+OPEN ok
+基线: cx=955.5 cy=367.5 z=695
+ 10/300 peak=104 box cy=367.5 (dy=+0.0) z=695 (dz=+0) score=0.83
+ 20/300 peak=108 box cy=367.5 (dy=+0.0) z=695 (dz=+0) score=0.83
+ 30/300 peak=97 box cy=367.5 (dy=+0.0) z=695 (dz=+0) score=0.82
+ 40/300 peak=111 box cy=367.5 (dy=+0.0) z=696 (dz=-1) score=0.81
+ 50/300 peak=75 box cy=367.5 (dy=+0.0) z=695 (dz=+0) score=0.81
+ 60/300 peak=98 box cy=367.5 (dy=+0.0) z=694 (dz=+1) score=0.77
+ 70/300 peak=72 box cy=367.5 (dy=+0.0) z=693 (dz=+2) score=0.73
+ 80/300 peak=59 box cy=367.5 (dy=+0.0) z=693 (dz=+2) score=0.76
+ 90/300 peak=68 box cy=367.5 (dy=+0.0) z=693 (dz=+2) score=0.73
+100/300 peak=82 box cy=366.5 (dy=+1.0) z=681 (dz=+14) score=0.61
+110/300 peak=90 box cy=367.5 (dy=+0.0) z=692 (dz=+3) score=0.67
+120/300 peak=71 box cy=367.5 (dy=+0.0) z=692 (dz=+3) score=0.67
+130/300 peak=74 box cy=366.5 (dy=+1.0) z=696 (dz=-1) score=0.69
+135/300 peak=103 box cy=367.5 (dy=+0.0) z=674 (dz=+21) score=0.56
+137/300 peak=103 box cy=367.5 (dy=+0.0) z=674 (dz=+21) score=0.55
+140/300 peak=76 box cy=367.5 (dy=+0.0) z=674 (dz=+21) score=0.57
+145/300 peak=99 box cy=367.5 (dy=+0.0) z=674 (dz=+21) score=0.56
+150/300 peak=124 box cy=447.5 (dy=-80.0) z=704 (dz=-9) score=0.54
+160/300 peak=184 box cy=447.5 (dy=-80.0) z=704 (dz=-9) score=0.55
+170/300 peak=380 box cy=447.5 (dy=-80.0) z=704 (dz=-9) score=0.54
+180/300 peak=437 box cy=447.5 (dy=-80.0) z=704 (dz=-9) score=0.54
+190/300 peak=481 box cy=447.5 (dy=-80.0) z=704 (dz=-9) score=0.54
+200/300 peak=636 box cy=447.5 (dy=-80.0) z=705 (dz=-10) score=0.54
+210/300 peak=742 box cy=447.5 (dy=-80.0) z=705 (dz=-10) score=0.54
+220/300 peak=797 box cy=447.5 (dy=-80.0) z=705 (dz=-10) score=0.54
+230/300 peak=797 box cy=447.5 (dy=-80.0) z=705 (dz=-10) score=0.54
+240/300 peak=801 box cy=447.5 (dy=-80.0) z=705 (dz=-10) score=0.54
+250/300 peak=801 box cy=447.5 (dy=-80.0) z=705 (dz=-10) score=0.55
+260/300 peak=795 box cy=447.5 (dy=-80.0) z=705 (dz=-10) score=0.54
+270/300 peak=802 box cy=447.5 (dy=-80.0) z=705 (dz=-10) score=0.54
+280/300 peak=809 box cy=447.5 (dy=-80.0) z=705 (dz=-10) score=0.54
+290/300 peak=803 box cy=447.5 (dy=-80.0) z=705 (dz=-10) score=0.54
+300/300 peak=801 box cy=447.5 (dy=-80.0) z=705 (dz=-10) score=0.54
+保持 3.0s ...
+  +0.5s peak=802
+  +1.0s peak=235
+  +1.5s peak=240
+  +2.0s peak=233
+  +2.5s peak=233
+  +3.0s peak=231
+慢速张开...
+完成

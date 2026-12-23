@@ -1,0 +1,62 @@
+[2026-12-23 22:01:54.004384] [I] [source=1] [SerialDevice] [serial port: /dev/ttyACM0] init [ok]
+保护电流阈值已设 600mA
+OPEN ok
+ 1/80 tactile=[0, 0, 0, 0, 0, 237, 0] cur_peak=97 pip=0.340
+ 2/80 tactile=[0, 0, 0, 0, 0, 232, 0] cur_peak=97 pip=0.340
+ 3/80 tactile=[0, 0, 0, 0, 0, 242, 0] cur_peak=97 pip=0.340
+ 4/80 tactile=[0, 0, 0, 0, 0, 248, 0] cur_peak=75 pip=0.376
+ 5/80 tactile=[0, 0, 0, 0, 0, 252, 0] cur_peak=75 pip=0.376
+ 6/80 tactile=[0, 0, 0, 0, 0, 254, 0] cur_peak=75 pip=0.376
+ 7/80 tactile=[0, 0, 0, 0, 0, 251, 0] cur_peak=75 pip=0.376
+ 8/80 tactile=[0, 0, 0, 0, 0, 252, 0] cur_peak=80 pip=0.421
+ 9/80 tactile=[0, 0, 0, 0, 0, 252, 0] cur_peak=80 pip=0.421
+10/80 tactile=[0, 0, 0, 0, 0, 255, 0] cur_peak=80 pip=0.421
+11/80 tactile=[0, 0, 0, 0, 0, 256, 0] cur_peak=80 pip=0.421
+12/80 tactile=[0, 0, 0, 0, 0, 261, 0] cur_peak=110 pip=0.463
+13/80 tactile=[0, 0, 0, 0, 0, 253, 0] cur_peak=110 pip=0.463
+14/80 tactile=[0, 0, 0, 0, 0, 261, 0] cur_peak=110 pip=0.463
+15/80 tactile=[0, 0, 0, 0, 0, 260, 0] cur_peak=68 pip=0.511
+16/80 tactile=[0, 0, 0, 0, 0, 259, 0] cur_peak=68 pip=0.511
+17/80 tactile=[0, 0, 0, 0, 0, 260, 0] cur_peak=68 pip=0.511
+18/80 tactile=[0, 0, 0, 0, 0, 259, 0] cur_peak=68 pip=0.511
+19/80 tactile=[0, 0, 0, 0, 0, 260, 0] cur_peak=62 pip=0.558
+20/80 tactile=[0, 0, 0, 0, 0, 261, 0] cur_peak=62 pip=0.558
+21/80 tactile=[0, 0, 0, 0, 0, 254, 0] cur_peak=62 pip=0.558
+22/80 tactile=[0, 0, 0, 0, 0, 253, 0] cur_peak=62 pip=0.558
+23/80 tactile=[0, 0, 0, 0, 0, 252, 0] cur_peak=108 pip=0.597
+24/80 tactile=[0, 0, 0, 0, 0, 249, 0] cur_peak=108 pip=0.597
+25/80 tactile=[0, 0, 0, 0, 0, 253, 0] cur_peak=108 pip=0.597
+26/80 tactile=[0, 0, 0, 0, 0, 254, 0] cur_peak=108 pip=0.597
+27/80 tactile=[0, 0, 0, 0, 0, 253, 0] cur_peak=81 pip=0.638
+28/80 tactile=[0, 0, 0, 0, 0, 252, 0] cur_peak=81 pip=0.638
+29/80 tactile=[0, 0, 0, 0, 0, 247, 0] cur_peak=81 pip=0.638
+30/80 tactile=[0, 0, 0, 0, 0, 261, 0] cur_peak=68 pip=0.683
+31/80 tactile=[0, 0, 0, 0, 0, 266, 0] cur_peak=68 pip=0.683
+32/80 tactile=[0, 0, 0, 0, 0, 263, 0] cur_peak=68 pip=0.683
+33/80 tactile=[0, 0, 0, 0, 0, 258, 0] cur_peak=68 pip=0.683
+34/80 tactile=[0, 0, 0, 0, 0, 262, 0] cur_peak=66 pip=0.728
+35/80 tactile=[0, 0, 0, 0, 0, 262, 0] cur_peak=66 pip=0.728
+36/80 tactile=[0, 0, 0, 0, 0, 258, 0] cur_peak=66 pip=0.728
+37/80 tactile=[0, 0, 0, 0, 0, 259, 0] cur_peak=66 pip=0.728
+38/80 tactile=[0, 0, 0, 0, 0, 254, 0] cur_peak=82 pip=0.770
+39/80 tactile=[0, 0, 0, 0, 0, 257, 0] cur_peak=82 pip=0.770
+40/80 tactile=[0, 0, 0, 0, 0, 259, 0] cur_peak=82 pip=0.770
+41/80 tactile=[0, 0, 0, 0, 0, 260, 0] cur_peak=82 pip=0.770
+42/80 tactile=[0, 0, 0, 0, 0, 234, 0] cur_peak=212 pip=0.805
+43/80 tactile=[0, 0, 0, 0, 0, 234, 0] cur_peak=212 pip=0.805
+44/80 tactile=[0, 0, 0, 0, 0, 237, 0] cur_peak=212 pip=0.805
+45/80 tactile=[0, 0, 0, 0, 0, 239, 0] cur_peak=222 pip=0.805
+46/80 tactile=[0, 0, 0, 0, 0, 242, 0] cur_peak=321 pip=0.846
+47/80 tactile=[0, 0, 0, 0, 0, 237, 0] cur_peak=321 pip=0.846
+48/80 tactile=[0, 0, 0, 0, 0, 239, 0] cur_peak=321 pip=0.846
+49/80 tactile=[0, 0, 0, 0, 0, 240, 0] cur_peak=482 pip=0.877
+STOP step 49 peak=482 tactile_sum=0
+保持 3.0s ...
+[2026-12-23 22:02:06.042883] [E] [source=1] [SerialDevice] Serial receive [resource unavailable]: IO Exception (5): Input/output error, file /workspace/cpp/third_party/serial-1.2.1/src/impl/unix.cc, line 499.
+[2026-12-23 22:02:06.256196] [E] [source=1] [OmniHand2025SerialImpl] GetAllAxisCurrent: [/dev/ttyACM0][WriteRawInternal] (0/8 bytes)[PortNotOpenedException Serial::write failed.][TX:ee aa 01 00 01 0a 9e 83]
+  +0.5s EXC RuntimeError: [/dev/ttyACM0][WriteRawInternal] (0/8 bytes)[PortNotOpenedException Serial::write failed.][TX:ee aa 01 00 01 12 a7 10]
+慢速张开...
+[2026-12-23 22:02:06.256430] [E] [source=1] [OmniHand2025SerialImpl] GetAllAxisPos: [/dev/ttyACM0][WriteRawInternal] (0/8 bytes)[PortNotOpenedException Serial::write failed.][TX:ee aa 01 00 01 09 fd b3]
+[2026-12-23 22:02:06.256435] [E] [source=1] [OmniHand2025Solver] ActuatorInput2ActiveJointPos: Invalid input size. Got 0, expected 10
+张开 EXC: ValueError operands could not be broadcast together with shapes (10,) (0,) 
+[2026-12-23 22:02:06.256510] [W] [source=1] [SerialDevice] Serial port already closed in destructor

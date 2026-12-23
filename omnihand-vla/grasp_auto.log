@@ -1,0 +1,8 @@
+load extensions from /home/user/mujoco/OmniHand/.venv/lib/python3.10/site-packages/pyorbbecsdk/extensions
+盒子: 63x88mm 深度 701mm 相对位置 (+358.8,+4.0)mm → d=63
+Fast-JEPA 排序: [0.8, 0.52, 0.64, 0.43, 0.37, -0.53, 0.29, 0.62, 0.31, -0.32]
+选中抓法 #0  目标闭合: [0.567, -1.64, 0.585, 0.0, 0.731, 0.731, 0.0, 0.731, 0.0, 0.731]
+[2026-12-23 22:14:37.390572] [I] [source=1] [SerialDevice] [serial port: /dev/ttyACM0] init [ok]
+盒子移动/被提起 at step 176 (dy=-81 dz=-2 score=0.54) → 停止加力
+保持 3s ... (moved=True)
+放下完成
