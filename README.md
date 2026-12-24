@@ -1,11 +1,11 @@
-# OmniHand 3 + Fast-JEPA 抓放研究（2026-12-11 → 12-23）
+# OmniHand 3 + Fast-JEPA 抓放研究（2026-12-11 → 12-24）
 
 灵巧手（OmniHand 3 / O10）在 MuJoCo 与真机上的抓取-搬运-放置研究。
 目标：让右手能**安全、快速地抓取并放置未知物体**（形状/重量/位置变化）。
 
 > 中文主记录（做了什么 / 困难 / 解决 / 进展）：
-> [`docs/2026-12-23/ARCHIVE_NOTES_20261211-20261223.md`](docs/2026-12-23/ARCHIVE_NOTES_20261211-20261223.md)
-> 当日日报 PDF：`docs/2026-12-23/OmniHand3-JEPA-20261223.pdf`；更早：`docs/2026-12-21/`、`docs/2026-12-22/`。
+> [`docs/2026-12-23/ARCHIVE_NOTES_20261211-20261223.md`](docs/2026-12-23/ARCHIVE_NOTES_20261211-20261223.md)（12-11→12-23）
+> 日报 PDF：`docs/2026-12-23/`（12-23）、`report-20261224/OmniHand3-JEPA-20261224.pdf`（12-24）。
 
 ## 提交与标签
 
@@ -14,6 +14,7 @@
 | `2026-12-21` | 12-21 | MuJoCo 仿真基线：PPO + 严格判据 + 多物体/侧抓/选角/负载 | 配对 180 组 113/180 → **130/180 (72.2%)** |
 | `2026-12-22` | 12-22 | Fast-JEPA 对照 V1–V4 + 双筷专项 V9 | V4 完整 59/120；**结论：不替换现有控制器** |
 | `2026-12-23` | 12-23 | 双专家 VLA + 未见物体泛化 + 335L/OmniHand 3 真机联调 | 双筷 V11 严格 3/15；未见直径 top-1 9/16；**首次真机抓-提-放** |
+| `2026-12-24` | 12-24 | 多物体泛化 + per-object 候选搜索 + 几何生成器 | 13 物体 top-1 **33%→84–92%**；候选覆盖是关键杠杆 |
 
 ## 目录结构
 
@@ -25,9 +26,10 @@ jepa-v4 … jepa-v9/    12-22 Fast-JEPA 实验（V1–V9）与数据/结果
 hand-test/            V1–V3 抓笔实验（代码、数据、权重）
 paired-run/           12-21/22 配对复测与对照
 jepa-v10/ jepa-v11/   12-23 双筷判据修正 / 落地修正实验
-omnihand-vla/         12-23 双专家结构、Fast-JEPA 预测器、335L、真手控制与测试
+omnihand-vla/         12-23/24 双专家结构、Fast-JEPA、多物体泛化、335L、真手控制与测试
 report-20261222/      12-22 报告生成脚本与数据
 report-20261223/      12-23 报告生成脚本；归档脚本
+report-20261224/      12-24 报告生成脚本；归档脚本
 output/               GPT-Ada/Voyager 讨论稿 PDF
 Voyager/              Voyager 申请草稿（未提交）
 ```
@@ -44,6 +46,10 @@ Voyager/              Voyager 申请草稿（未提交）
 - **OmniHand 3 真机**：RS485 `/dev/ttyACM0` 460800；10 路关节与仿真一致；OPEN↔CLOSED 偏差 ≤0.023rad；
   **21:58 完成第一次完整抓-提-放**（200mA 停止、峰值 224mA、PIP 0.847、保持 3s、提起放回）；
   22:34 最后测试（435mA 停止、保持 3s、慢速张开、无掉线）。
+- **多物体泛化**（12-24）：13 物体，全局 10 库动作 top-1 33%（穿透率 52%）
+  → per-object 候选（每物体 K=4）top-1 **84–92%**（穿透率 12%）。模型没变大、没加数据、纯 CPU。
+- **几何候选生成器**（12-24）：13 物体训的小 MLP 留一法 0/3（泛化不动）；最近邻复用 **87%**（强基线）；
+  ellipsoid/capsule 等滑、圆物体仍难（换 seed 连 oracle 都 0/3、2/3）。
 
 ## 已知问题 / 限制
 
@@ -68,7 +74,8 @@ Voyager/              Voyager 申请草稿（未提交）
 - `*.webm` 视频（约 170MB）、`*.zip`（厂商 SDK、sim 包、归档）
 - `mujoco/sim_mujoco-x86-v1.0.0-20260522/`（X2 MuJoCo 仿真包，约 257MB）
 - `hand-test/env`、`omnihand-vla/agilink_omnihand_sdk-main`、`node_modules` 等环境目录
-- 完整归档：`/home/user/mujoco/archives/2026-12-23/OmniHand3-JEPA-20261223.zip`
+- 完整归档：`/home/user/mujoco/archives/2026-12-23/OmniHand3-JEPA-20261223.zip`、
+  `/home/user/mujoco/archives/2026-12-24/OmniHand3-JEPA-20261224.zip`
 
 ## 推送到自己的远程仓库
 
