@@ -16,10 +16,19 @@ name = out / 'OmniHand3-JEPA-20261223.zip'
 
 SKIP_PARTS = {'.git', 'env', '__pycache__', 'Log', 'agilink_omnihand_sdk-main', '.venv'}
 SKIP_SUFFIX = {'.zip', '.pyc', '.webm', '.mp4'}
+# 12-24 才加入的文件：12-23 归档不含它们（保持 12-23 快照的原始内容）
+SKIP_NAMES = {
+    'collect_multi.log', 'collect_multi.py', 'collect_multi2.log', 'collect_multi2.py',
+    'geo_gen.pt', 'geo_gen.py', 'geom.py', 'multi.jsonl', 'multi.py', 'multi2.jsonl',
+    'multi2_jepa.pt', 'multi_jepa.pt', 'multi_library.npy', 'search_multi.log',
+    'search_multi.py', 'test_geo_gen.log', 'test_geo_gen.py', 'train_geo_gen.py',
+    'train_multi.py', 'train_multi2.py', 'watch_gen2.log', 'watch_multi.log',
+    'watch_multi.py', 'watch_multi2.log', 'watch_multi2.py',
+}
 
 README = '''OmniHand 3 + Fast-JEPA 抓放实验归档   2026-12-23
 ====================================================
-先读 ARCHIVE_NOTES_20261211-20261223.md（12-11 → 12-23 全周期中文主记录：
+先读 ARCHIVE_NOTES_20261221-20261223.md（12-21 → 12-23 全周期中文主记录：
 做了什么 / 困难 / 怎么解决 / 进展），再看 ARCHIVE_NOTES_20261223.md（12-23 当日版），
 再读 report-20261223/OmniHand3-JEPA-20261223.pdf（5 页日报）。
 可读版：ARCHIVE_INDEX.md（文件索引）、ARCHIVE_TEXT.md（纯文本合集）。
@@ -64,7 +73,7 @@ with ZipFile(name, 'w', compression=ZIP_DEFLATED, compresslevel=5) as z:
     add('README.txt', README.encode('utf-8'))
 
     # 可读版主记录与索引（从 extracted 目录一并收进 zip）
-    for extra in ['ARCHIVE_NOTES_20261211-20261223.md', 'ARCHIVE_NOTES_20261223.md', 'ARCHIVE_INDEX.md', 'ARCHIVE_TEXT.md']:
+    for extra in ['ARCHIVE_NOTES_20261221-20261223.md', 'ARCHIVE_NOTES_20261223.md', 'ARCHIVE_INDEX.md', 'ARCHIVE_TEXT.md']:
         fp = out / 'extracted' / extra
         if fp.exists():
             add(extra, fp.read_bytes())
@@ -81,7 +90,7 @@ with ZipFile(name, 'w', compression=ZIP_DEFLATED, compresslevel=5) as z:
             rel = p.relative_to(base)
             if set(rel.parts) & SKIP_PARTS:
                 continue
-            if p.suffix.lower() in SKIP_SUFFIX:
+            if p.suffix.lower() in SKIP_SUFFIX or p.name in SKIP_NAMES:
                 continue
             add(f'{prefix}/{rel.as_posix()}', p.read_bytes())
 

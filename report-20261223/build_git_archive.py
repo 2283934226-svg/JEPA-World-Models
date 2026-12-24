@@ -1,4 +1,4 @@
-"""Build a git repository archive of the OmniHand 3 + Fast-JEPA project (12-11 -> 12-23).
+"""Build a git repository archive of the OmniHand 3 + Fast-JEPA project (12-21 -> 12-23).
 
 Outputs:
   /home/user/mujoco/archives/2026-12-23/git/OmniHand3-JEPA/       (working repo, 3 commits + tags)
@@ -68,13 +68,13 @@ def tag(name, msg, date):
         raise SystemExit('tag failed')
 
 
-README = '''# OmniHand 3 + Fast-JEPA 抓放研究（2026-12-11 → 12-23）
+README = '''# OmniHand 3 + Fast-JEPA 抓放研究（2026-12-21 → 12-23）
 
 灵巧手（OmniHand 3 / O10）在 MuJoCo 与真机上的抓取-搬运-放置研究。
 目标：让右手能**安全、快速地抓取并放置未知物体**（形状/重量/位置变化）。
 
 > 中文主记录（做了什么 / 困难 / 解决 / 进展）：
-> [`docs/2026-12-23/ARCHIVE_NOTES_20261211-20261223.md`](docs/2026-12-23/ARCHIVE_NOTES_20261211-20261223.md)
+> [`docs/2026-12-23/ARCHIVE_NOTES_20261221-20261223.md`](docs/2026-12-23/ARCHIVE_NOTES_20261221-20261223.md)
 > 当日日报 PDF：`docs/2026-12-23/OmniHand3-JEPA-20261223.pdf`；更早：`docs/2026-12-21/`、`docs/2026-12-22/`。
 
 ## 提交与标签
@@ -187,7 +187,7 @@ tmp/
 
 README_V1 = '''# OmniHand 3 + Fast-JEPA 抓放研究
 
-灵巧手抓取-搬运-放置研究仓库（2026-12-11 → 12-23）。
+灵巧手抓取-搬运-放置研究仓库（2026-12-21 → 12-23）。
 本提交为 12-21 仿真基线快照；完整说明见 `docs/` 与后续提交的 README。
 '''
 
@@ -254,7 +254,7 @@ for f in ['OmniHand3-JEPA-抓放研究路线.png', 'X2-Ultra-OmniHand3-抓放路
 d23 = REPO / 'docs' / '2026-12-23'
 d23.mkdir(parents=True, exist_ok=True)
 ext = ARCH / 'extracted'
-for f in ['ARCHIVE_NOTES_20261211-20261223.md', 'ARCHIVE_NOTES_20261223.md', 'ARCHIVE_INDEX.md']:
+for f in ['ARCHIVE_NOTES_20261221-20261223.md', 'ARCHIVE_NOTES_20261223.md', 'ARCHIVE_INDEX.md']:
     src = ext / f
     if src.exists():
         shutil.copy2(src, d23 / f)
