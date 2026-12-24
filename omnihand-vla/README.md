@@ -1,7 +1,8 @@
 # omnihand-vla · 双专家 VLA 结构（MuJoCo 版）
 
 依据《2026 具身大模型进展技术报告》第 20 页「通用模型、JEPA 预测器与近场 VLA 的协同机制」，
-在 MuJoCo 里搭建的可运行双专家结构。**与 jepa-v5~v11 的实验轮次完全分开**，本目录只放 VLA 框架。
+在 MuJoCo 里搭建的可运行双专家结构。**与 jepa-v5~v11 的实验轮次完全分开**，本目录放 VLA 框架
+及「未见物体泛化」实验（12-23/12-24）。
 
 ## 结构（对应第 20 页）
 
@@ -28,48 +29,74 @@
 |---|---|---|---|
 | `general_model.py` | 通用模型（规划专家） | 脚本化规划器（front/middle/near 轮换） | π1 / GPT-Ada |
 | `fast_jepa_predictor.py` | JEPA 预测器（评价器） | **FastWorldModel（Fast-JEPA，torch）**：世界模型损失 + 风险头 | 视觉编码器/V-JEPA |
-| `near_field_vla.py` | 近场 VLA（执行专家） | 现有动作库 + 控制器执行整段（多物体 d=1/2） | π1 近场 / GR00T N1.7 |
+| `near_field_vla.py` | 近场 VLA（执行专家） | 现有动作库 + 控制器执行整段 | π1 近场 / GR00T N1.7 |
 | `controller.py` | 控制器（安全层） | 安全判据集中 + 违规检查 | — |
-| `coordinator.py` | 协调状态机（第 20 页五状态） | RECEIVED/APPROACH/FINE_CONTACT/FIRST_MISS/REPLAN | — |
-| `sim.py` | MuJoCo 环境封装 | 复用 jepa-v11 的 Wrist/Trial/场景（多物体） | — |
+| `coordinator.py` | 协调状态机（五状态） | RECEIVED/APPROACH/FINE_CONTACT/FIRST_MISS/REPLAN | — |
+| `sim.py` | MuJoCo 环境封装 | 复用 jepa-v11 的 Wrist/Trial/场景 | — |
 | `train_fast_jepa.py` + `collect_data.py` | 训练管线 | 采集带 trace 数据 + 训练 FastWorldModel | — |
-| `watch.py` | 实时可视化 | Fast-JEPA 选动作 + 近场 VLA 执行 + 接触点 | — |
+| `watch.py` / `watch_gen.py` / `watch_multi.py` / `watch_multi2.py` | 实时可视化 | Fast-JEPA 选动作 + 执行 + 接触点 | — |
+| `multi.py` / `collect_multi.py` / `train_multi.py` | 多物体泛化（13 物体） | 全局 10 库动作 → 训练 + 评估 top-1 | — |
+| `search_multi.py` → `multi_library.npy` | per-object 候选搜索 | 每物体随机搜索 + 贪心选 K=4 | 抓取提议器（AnyGrasp/大 VLA） |
+| `collect_multi2.py` / `train_multi2.py` | per-object 候选上重训 | K=4 候选 → top-1 | — |
+| `geom.py` / `geo_gen.py` / `test_geo_gen.py` | 几何条件化候选生成器 | 小 MLP（留一法评估） | 点云级提议网络 |
+
+## 实验结果
+
+### 12-23：未见直径泛化（圆柱）
+
+`collect_gen.py` → `gen.jsonl`（400 条 = 5 直径 × 8 场景 × 10 动作），`train_gen.py` → `gen_jepa.pt`。
+训练直径 {50,62,72}，测试未见 {56,68}：**未见直径 top-1 9/16 = 56.3%**（随机 10%；训练 17/24 = 71%）。
+
+### 12-24：多物体泛化（13 种物体）
+
+`collect_multi.py` → `multi.jsonl`（780 条），`train_multi.py`。
+
+| 方案 | 训练 top-1 | 未见 top-1 | 穿透率 | 通过率 |
+|---|---|---|---|---|
+| 全局 10 库动作 | 15/42 = 35.7% | 12/36 = 33.3% | 52% | 27% |
+| **per-object 4 候选**（`search_multi.py`） | **35/42 = 83.3%** | **33/36 = 91.7%** | **12%** | **42%** |
+
+未见物体：capsule 5/6、small_cube 6/6、flat_oval 6/6、medium_cylinder 6/6、new_cube 4/6、new_cylinder 6/6。
+per-object 随机基线 25%。**关键结论：瓶颈是「候选动作覆盖」，不是算力/模型大小。**
+
+### 12-24：几何条件化候选生成器（留一法）
+
+`geom.py`（几何特征）→ `geo_gen.py`（MLP 生成器）→ `test_geo_gen.py`（每次留一个物体当「新物体」，
+全新 seed × 3 场景）：
+
+| 方法 | 场景覆盖 |
+|---|---|
+| 几何→动作 MLP 生成器 | **0/3 × 全部 13 物体（完全失败）** |
+| 最近邻复用（抄最像物体的候选） | **≈87%**（11/13 物体 3/3；capsule 2/3；ellipsoid 0/3） |
+| oracle（该物体自己搜的候选） | ≈87% |
+
+结论：13 物体训的小 MLP 泛化不动；**最近邻复用是零训练强基线**；ellipsoid/capsule 等滑、圆物体才是真难点。
+真正应对复杂新物体：**视觉/点云 → 抓取提议器（分析式 AnyGrasp/GraspNet 或大 VLA π0/π1/GPT-Ada）
+→ Fast-JEPA 打分 → 近场执行 + 安全**——这一步才需要 GPU 与真实数据。
 
 ## 运行
 
 ```bash
-# 1. 采集带 trace 的数据（多物体 d=1/2，用 mujoco venv）
-/home/user/mujoco/OmniHand/.venv/bin/python collect_data.py
+# 多物体泛化：采集 + 训练
+/home/user/mujoco/OmniHand/.venv/bin/python collect_multi.py          # 全局 10 动作 → multi.jsonl
+/home/user/桌面/jepa+omnihand3/hand-test/env/bin/python train_multi.py
 
-# 2. 训练 FastWorldModel（Fast-JEPA，用 hand-test/env 的 torch）
-/home/user/桌面/jepa+omnihand3/hand-test/env/bin/python train_fast_jepa.py
+# per-object 候选：搜索 + 重采 + 重训
+/home/user/mujoco/OmniHand/.venv/bin/python search_multi.py            # → multi_library.npy
+/home/user/mujoco/OmniHand/.venv/bin/python collect_multi2.py          # → multi2.jsonl
+/home/user/桌面/jepa+omnihand3/hand-test/env/bin/python train_multi2.py
 
-# 3. 端到端 demo（双专家协调器，多物体）
-cd /home/user/桌面/jepa+omnihand3/omnihand-vla
-/home/user/桌面/jepa+omnihand3/hand-test/env/bin/python run.py --scenes 12
+# 几何生成器：训练 + 留一法评估
+/home/user/桌面/jepa+omnihand3/hand-test/env/bin/python train_geo_gen.py
+/home/user/桌面/jepa+omnihand3/hand-test/env/bin/python test_geo_gen.py
 
-# 4. 实时观看（Fast-JEPA 选动作 + 近场 VLA 执行 + 接触点）
-export DISPLAY=:0; /home/user/桌面/jepa+omnihand3/hand-test/env/bin/python watch.py
+# 实时观看（per-object 候选）
+export DISPLAY=:0; /home/user/桌面/jepa+omnihand3/hand-test/env/bin/python watch_multi2.py
 ```
-
-`run.py` 输出：**JEPA top-1 单次命中** vs **协调器（含局部重试/重规划）成功率**，
-用于证明「Fast-JEPA 评价 + 近场 VLA 执行 + 通用模型重规划」的协同价值。
-
-## 当前 Demo 结果（seed 94600，多物体）
-
-| 物体 | 协调器成功 | JEPA top-1 单次 |
-|---|---|---|
-| 双筷 two chopsticks | 5/12 (42%) | 3/12 |
-| 单筷 single chopstick | 0/12 | 0/12 |
-
-结论与待改进：
-1. 双筷上协调器通过「失败 → 重试 → 换候选」多挽回 2 个场景（3→5）。
-2. **单筷 0/12**：front/middle/near 候选动作是为「双筷包夹」优化的，对单筷不适用——
-   「更多物体」需要按物体单独搜索候选动作（下一轮）。
-3. Fast-JEPA 的排序目前偏「动作主导」（对场景 spawn/target 不够敏感），需更多样化的场景/动作数据。
 
 ## 待接入（真机实验前）
 
 1. `near_field_vla.propose()` 换成真实 VLA（RGB-D + 本体 → 动作块）。
-2. `jepa_predictor` 换成 Fast-JEPA 世界模型（现在只用小 MLP 验证链路）。
-3. `general_model` 换 π1 / GPT-Ada（输出同样 Subgoal 结构即可）。
+2. `general_model` 换 π1 / GPT-Ada（输出同样 Subgoal 结构即可）。
+3. **候选来源**从「搜索好的库 / 最近邻」换成**几何/点云驱动的抓取提议器**（AnyGrasp/GraspNet 或大 VLA）。
+4. 真实数据 + GPU 上做大模型训练（见 README 根目录「环境与复现」）。
