@@ -66,3 +66,31 @@ nn_grasp.py, test_nn.py, watch_nn.py,
 collect_nnjepa.py, nnjepa_train.jsonl, train_nnjepa.py, nnjepa.pt,
 test_nnjepa_order.py, watch_nnjepa.py,
 日志：search_lib.log, collect_nnjepa.log, train_nnjepa.log, test_nn.log, test_nnjepa_order.log, watch_nnjepa.log
+
+## 六、库外新物体验证（真正没见过的新几何）
+
+`novel_objects.py`（8 种**插值尺寸**，不在 32 物体库内）：
+cyl43 / cyl55 / cyl67（圆柱 43/55/67mm）、cube18 / cube24、sphere24、oval_c、cap_m。
+
+`eval_novel.py`：NN（几何最近邻）vs Fast-JEPA 排序 vs oracle（为库外物体单独搜的 4 候选），
+全新 seed 82000+obj × 3 场景 = 24 场景：
+
+| 对象 | NN 最近邻 | nn_top1 | nn4 | JEPA 排序(top1/2/all) | oracle |
+|---|---|---|---|---|---|
+| cyl43 | cyl46 | 3 | 3 | 3/3/3 | 3/3 |
+| cyl55 | cyl58 | 3 | 3 | 3/3/3 | 3/3 |
+| cyl67 | cyl64 | 3 | 3 | 3/3/3 | 3/3 |
+| cube18 | cube16 | 3 | 3 | 3/3/3 | 3/3 |
+| cube24 | box | 3 | 3 | 3/3/3 | 3/3 |
+| sphere24 | sphere | 3 | 3 | 3/3/3 | 3/3 |
+| oval_c | oval_a | 0 | 0 | 0/0/0 | 1/1 |
+| cap_m | capsule | 1 | 1 | 1/1/1 | 1/1 |
+| **合计** | | **19/24 = 79.2%** | **19/24 = 79.2%** | **19/24 = 79.2%** | **20/24 = 83.3%** |
+
+**结论**：
+- 对**库外插值尺寸**，NN 几何最近邻复用候选 = **19/24 = 79.2%**，只比 oracle（自搜）20/24 = 83.3% 少 1 个场景。
+- 唯一差距：oval_c 的最近邻是 oval_a（库内坏邻居，覆盖 0）→ NN 0/3 vs oracle 1/3。
+- 圆柱/立方体/球类插值尺寸全部 3/3；胶囊 cap_m 1/1。
+- JEPA 排序对库外物体没有额外提升（top1 = top2 = all = 19/24，候选 1 次即过）。
+
+产出：`novel_objects.py`、`eval_novel.py`、`eval_novel.log`。

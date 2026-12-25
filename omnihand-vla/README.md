@@ -42,6 +42,7 @@
 | `lib_objects.py` / `search_lib.py` → `lib_library.npy` | 32 物体库 + 候选搜索 | 原 13 + 新 19 = 32 种；新物体随机搜索 + 贪心覆盖 | 真实几何（点云/尺寸估计） |
 | `nn_grasp.py` / `test_nn.py` / `watch_nn.py` | **最近邻抓法模块**（正式） | 9 维几何特征 → 最近邻复用候选；留一法 84.4% | 用真实几何查询 |
 | `collect_nnjepa.py` / `train_nnjepa.py` / `watch_nnjepa.py` | NN→Fast-JEPA 打分 | 768 条训练；JEPA 选 1 个 66.7%、排序试前 2 个 84.4% | 大 VLA 打分 |
+| `novel_objects.py` / `eval_novel.py` | 库外新物体验证 | 8 种插值尺寸；NN 19/24 = 79.2% vs oracle 20/24 = 83.3% | — |
 
 ## 实验结果
 
@@ -91,6 +92,20 @@ per-object 随机基线 25%。**关键结论：瓶颈是「候选动作覆盖」
 结论：几何最近邻复用候选与 oracle 持平（84.4%），纯 CPU、无需训练；JEPA 单次打分未超过 NN 排序
 （768 条数据学的是"哪个候选通常好"的先验），但「JEPA 排序 + 试前 2 个」即达上限。
 难例：ellipsoid / oval_a / oval_b = 0/3，capsule / cap_s / cap_l = 1–2/3。
+
+### 12-25：库外新物体验证（真正没见过的新几何）
+
+`novel_objects.py` 定义 8 种**插值尺寸**（不在 32 物体库内）：cyl43/55/67、cube18/24、sphere24、oval_c、cap_m。
+`eval_novel.py` 在全新 seed × 3 场景 = 24 场景上比较：
+
+| 方法 | 覆盖 |
+|---|---|
+| NN 几何最近邻复用候选 | **19/24 = 79.2%** |
+| oracle（为库外物体单独搜的 4 候选） | **20/24 = 83.3%** |
+| JEPA 排序（top1/top2/all） | 19/24 = 79.2% |
+
+唯一差距：oval_c 的最近邻是 oval_a（库内坏邻居，覆盖 0）→ NN 0/3 vs oracle 1/3；
+圆柱/立方体/球类插值尺寸全部 3/3。JEPA 排序对库外物体没有额外提升（候选 1 次即过）。
 
 ## 运行
 
