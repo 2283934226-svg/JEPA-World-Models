@@ -1,0 +1,201 @@
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+box              NN=new_cube       jepa_top1=1 cov_top1=1 same_order=3/3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+sphere           NN=sphere30       jepa_top1=0 cov_top1=0 same_order=0/3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+tall_cylinder    NN=medium_cylinder jepa_top1=2 cov_top1=2 same_order=3/3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+rectangular_block NN=box            jepa_top1=1 cov_top1=1 same_order=3/3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+ellipsoid        NN=oval_a         jepa_top1=0 cov_top1=0 same_order=1/3
+wide_cylinder    NN=new_cylinder   jepa_top1=3 cov_top1=3 same_order=3/3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+short_block      NN=small_cube     jepa_top1=3 cov_top1=3 same_order=3/3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+capsule          NN=cap_s          jepa_top1=2 cov_top1=2 same_order=0/3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+small_cube       NN=new_cube       jepa_top1=1 cov_top1=1 same_order=3/3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+flat_oval        NN=oval_b         jepa_top1=2 cov_top1=3 same_order=1/3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+medium_cylinder  NN=cyl58          jepa_top1=3 cov_top1=3 same_order=3/3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+new_cube         NN=small_cube     jepa_top1=3 cov_top1=3 same_order=3/3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+new_cylinder     NN=wide_cylinder  jepa_top1=3 cov_top1=3 same_order=3/3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+cyl36            NN=cyl40          jepa_top1=3 cov_top1=3 same_order=3/3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+cyl40            NN=cyl36          jepa_top1=3 cov_top1=3 same_order=3/3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+cyl46            NN=cyl40          jepa_top1=3 cov_top1=3 same_order=3/3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+cyl52            NN=medium_cylinder jepa_top1=3 cov_top1=3 same_order=3/3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+cyl58            NN=new_cylinder   jepa_top1=3 cov_top1=3 same_order=3/3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+cyl64            NN=wide_cylinder  jepa_top1=3 cov_top1=3 same_order=3/3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+cyl70            NN=cyl64          jepa_top1=3 cov_top1=3 same_order=3/3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+cube16           NN=small_cube     jepa_top1=3 cov_top1=3 same_order=3/3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+cube26           NN=box            jepa_top1=2 cov_top1=2 same_order=3/3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+rect_thin        NN=short_block    jepa_top1=2 cov_top1=2 same_order=3/3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+rect_tall        NN=box            jepa_top1=0 cov_top1=0 same_order=3/3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+box_flat         NN=short_block    jepa_top1=2 cov_top1=2 same_order=3/3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+sphere18         NN=sphere22       jepa_top1=2 cov_top1=2 same_order=0/3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+sphere22         NN=sphere         jepa_top1=3 cov_top1=3 same_order=0/3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+sphere30         NN=sphere         jepa_top1=3 cov_top1=3 same_order=0/3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+oval_a           NN=ellipsoid      jepa_top1=0 cov_top1=0 same_order=1/3
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+oval_b           NN=flat_oval      jepa_top1=0 cov_top1=0 same_order=1/3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+cap_s            NN=capsule        jepa_top1=1 cov_top1=1 same_order=0/3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+cap_l            NN=capsule        jepa_top1=1 cov_top1=1 same_order=0/3
+
+TOTAL (96 scenes):
+  jepa_top1  64/96 = 66.7%
+  jepa_top2  81/96 = 84.4%
+  jepa_all   81/96 = 84.4%
+  cov_top1   65/96 = 67.7%
+  cov_top2   81/96 = 84.4%
+  cov_all    81/96 = 84.4%

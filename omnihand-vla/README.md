@@ -39,6 +39,9 @@
 | `search_multi.py` → `multi_library.npy` | per-object 候选搜索 | 每物体随机搜索 + 贪心选 K=4 | 抓取提议器（AnyGrasp/大 VLA） |
 | `collect_multi2.py` / `train_multi2.py` | per-object 候选上重训 | K=4 候选 → top-1 | — |
 | `geom.py` / `geo_gen.py` / `test_geo_gen.py` | 几何条件化候选生成器 | 小 MLP（留一法评估） | 点云级提议网络 |
+| `lib_objects.py` / `search_lib.py` → `lib_library.npy` | 32 物体库 + 候选搜索 | 原 13 + 新 19 = 32 种；新物体随机搜索 + 贪心覆盖 | 真实几何（点云/尺寸估计） |
+| `nn_grasp.py` / `test_nn.py` / `watch_nn.py` | **最近邻抓法模块**（正式） | 9 维几何特征 → 最近邻复用候选；留一法 84.4% | 用真实几何查询 |
+| `collect_nnjepa.py` / `train_nnjepa.py` / `watch_nnjepa.py` | NN→Fast-JEPA 打分 | 768 条训练；JEPA 选 1 个 66.7%、排序试前 2 个 84.4% | 大 VLA 打分 |
 
 ## 实验结果
 
@@ -74,6 +77,21 @@ per-object 随机基线 25%。**关键结论：瓶颈是「候选动作覆盖」
 真正应对复杂新物体：**视觉/点云 → 抓取提议器（分析式 AnyGrasp/GraspNet 或大 VLA π0/π1/GPT-Ada）
 → Fast-JEPA 打分 → 近场执行 + 安全**——这一步才需要 GPU 与真实数据。
 
+### 12-25：32 物体库 + 最近邻抓法模块 + NN→Fast-JEPA
+
+`lib_objects.py` 扩到 32 种物体（原 13 + 新 19）；`search_lib.py` 给新物体搜候选 → `lib_library.npy [32,4,21]`。
+
+| 方法（96 个全新场景，留一法） | 覆盖 |
+|---|---|
+| 最近邻 4 个候选（`nn_grasp.py`） | **81/96 = 84.4%**（= oracle） |
+| 最近邻单个最佳候选 | 65/96 = 67.7% |
+| JEPA 单次选 1 个 | 64/96 = 66.7% |
+| JEPA 排序试前 2 个 | **81/96 = 84.4%**（上限） |
+
+结论：几何最近邻复用候选与 oracle 持平（84.4%），纯 CPU、无需训练；JEPA 单次打分未超过 NN 排序
+（768 条数据学的是"哪个候选通常好"的先验），但「JEPA 排序 + 试前 2 个」即达上限。
+难例：ellipsoid / oval_a / oval_b = 0/3，capsule / cap_s / cap_l = 1–2/3。
+
 ## 运行
 
 ```bash
@@ -89,6 +107,19 @@ per-object 随机基线 25%。**关键结论：瓶颈是「候选动作覆盖」
 # 几何生成器：训练 + 留一法评估
 /home/user/桌面/jepa+omnihand3/hand-test/env/bin/python train_geo_gen.py
 /home/user/桌面/jepa+omnihand3/hand-test/env/bin/python test_geo_gen.py
+
+# 12-25：建 32 物体库 + 候选搜索
+/home/user/mujoco/OmniHand/.venv/bin/python search_lib.py
+
+# 最近邻模块评估 + 实时观看
+/home/user/mujoco/OmniHand/.venv/bin/python test_nn.py
+export DISPLAY=:0; /home/user/mujoco/OmniHand/.venv/bin/python watch_nn.py
+
+# NN→Fast-JEPA：采集 + 训练 + 评估 + 观看（手输）
+/home/user/mujoco/OmniHand/.venv/bin/python collect_nnjepa.py
+/home/user/桌面/jepa+omnihand3/hand-test/env/bin/python train_nnjepa.py
+/home/user/桌面/jepa+omnihand3/hand-test/env/bin/python test_nnjepa_order.py
+export DISPLAY=:0; /home/user/桌面/jepa+omnihand3/hand-test/env/bin/python watch_nnjepa.py
 
 # 实时观看（per-object 候选）
 export DISPLAY=:0; /home/user/桌面/jepa+omnihand3/hand-test/env/bin/python watch_multi2.py

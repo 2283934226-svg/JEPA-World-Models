@@ -1,0 +1,339 @@
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+box              NN=new_cube       top1=1 nn4=3 k2=3 oracle=3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+sphere           NN=sphere30       top1=0 nn4=3 k2=3 oracle=3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+tall_cylinder    NN=medium_cylinder top1=2 nn4=3 k2=3 oracle=3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+rectangular_block NN=box            top1=1 nn4=3 k2=3 oracle=3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+ellipsoid        NN=oval_a         top1=0 nn4=0 k2=0 oracle=0
+wide_cylinder    NN=new_cylinder   top1=3 nn4=3 k2=3 oracle=3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+short_block      NN=small_cube     top1=3 nn4=3 k2=3 oracle=3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+capsule          NN=cap_s          top1=2 nn4=2 k2=2 oracle=2
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+small_cube       NN=new_cube       top1=1 nn4=3 k2=3 oracle=3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+flat_oval        NN=oval_b         top1=3 nn4=3 k2=3 oracle=3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+medium_cylinder  NN=cyl58          top1=3 nn4=3 k2=3 oracle=3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+new_cube         NN=small_cube     top1=3 nn4=3 k2=3 oracle=3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+new_cylinder     NN=wide_cylinder  top1=3 nn4=3 k2=3 oracle=3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+cyl36            NN=cyl40          top1=3 nn4=3 k2=3 oracle=3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+cyl40            NN=cyl36          top1=3 nn4=3 k2=3 oracle=3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+cyl46            NN=cyl40          top1=3 nn4=3 k2=3 oracle=3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+cyl52            NN=medium_cylinder top1=3 nn4=3 k2=3 oracle=3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+cyl58            NN=new_cylinder   top1=3 nn4=3 k2=3 oracle=3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+cyl64            NN=wide_cylinder  top1=3 nn4=3 k2=3 oracle=3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+cyl70            NN=cyl64          top1=3 nn4=3 k2=3 oracle=3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+cube16           NN=small_cube     top1=3 nn4=3 k2=3 oracle=3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+cube26           NN=box            top1=2 nn4=3 k2=3 oracle=3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+rect_thin        NN=short_block    top1=2 nn4=3 k2=3 oracle=3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+rect_tall        NN=box            top1=0 nn4=3 k2=3 oracle=3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+box_flat         NN=short_block    top1=2 nn4=3 k2=3 oracle=2
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+sphere18         NN=sphere22       top1=2 nn4=2 k2=2 oracle=2
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+sphere22         NN=sphere         top1=3 nn4=3 k2=3 oracle=3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+sphere30         NN=sphere         top1=3 nn4=3 k2=3 oracle=3
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+oval_a           NN=ellipsoid      top1=0 nn4=0 k2=0 oracle=0
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+oval_b           NN=flat_oval      top1=0 nn4=0 k2=0 oracle=0
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+cap_s            NN=capsule        top1=1 nn4=1 k2=1 oracle=1
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.850
+note: contact friction 1.000 vs mu 0.500
+note: contact friction 1.000 vs mu 0.850
+cap_l            NN=capsule        top1=1 nn4=1 k2=1 oracle=2
+
+TOTAL (32 objects, 96 scenes): top1=65/96 nn4=81/96 k2=81/96 oracle=81/96

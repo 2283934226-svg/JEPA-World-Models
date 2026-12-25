@@ -1,4 +1,4 @@
-# OmniHand 3 + Fast-JEPA 抓放研究（2026-12-21 → 12-24）
+# OmniHand 3 + Fast-JEPA 抓放研究（2026-12-21 → 12-25）
 
 灵巧手（OmniHand 3 / O10）在 MuJoCo 与真机上的抓取-搬运-放置研究。
 目标：让右手能**安全、快速地抓取并放置未知物体**（形状/重量/位置变化）。
@@ -6,6 +6,7 @@
 > 中文主记录（做了什么 / 困难 / 解决 / 进展）：
 > [`docs/2026-12-23/ARCHIVE_NOTES_20261221-20261223.md`](docs/2026-12-23/ARCHIVE_NOTES_20261221-20261223.md)（12-21→12-23）
 > 日报 PDF：`docs/2026-12-23/`（12-23）、`report-20261224/OmniHand3-JEPA-20261224.pdf`（12-24）。
+> 最新（12-25）：`docs/2026-12-25/`、`report-20261225/OmniHand3-JEPA-20261225.pdf`。
 
 ## 提交与标签
 
@@ -15,21 +16,23 @@
 | `2026-12-22` | 12-22 | Fast-JEPA 对照 V1–V4 + 双筷专项 V9 | V4 完整 59/120；**结论：不替换现有控制器** |
 | `2026-12-23` | 12-23 | 双专家 VLA + 未见物体泛化 + 335L/OmniHand 3 真机联调 | 双筷 V11 严格 3/15；未见直径 top-1 9/16；**首次真机抓-提-放** |
 | `2026-12-24` | 12-24 | 多物体泛化 + per-object 候选搜索 + 几何生成器 | 13 物体 top-1 **33%→84–92%**；候选覆盖是关键杠杆 |
+| `2026-12-25` | 12-25 | 32 物体库 + 最近邻抓法模块 + NN→Fast-JEPA 打分 | 最近邻 4 候选 **84.4%**（= oracle）；JEPA 单次 66.7%，排序试前 2 个 84.4% |
 
 ## 目录结构
 
 ```
-docs/                 报告与中文主记录（2026-12-21 / 22 / 23）
+docs/                 报告与中文主记录（2026-12-21 / 22 / 23 / 24 / 25）
 mujoco/OmniHand/      12-21 的 MuJoCo 仿真工程（代码、assets、training、reports）
 Fast-JEPA/            上游 Fast-JEPA 源码（FastWorldModel；来自公开仓库，含 LICENSE）
 jepa-v4 … jepa-v9/    12-22 Fast-JEPA 实验（V1–V9）与数据/结果
 hand-test/            V1–V3 抓笔实验（代码、数据、权重）
 paired-run/           12-21/22 配对复测与对照
 jepa-v10/ jepa-v11/   12-23 双筷判据修正 / 落地修正实验
-omnihand-vla/         12-23/24 双专家结构、Fast-JEPA、多物体泛化、335L、真手控制与测试
+omnihand-vla/         12-23/24/25 双专家结构、Fast-JEPA、多物体泛化、最近邻抓法、335L、真手控制与测试
 report-20261222/      12-22 报告生成脚本与数据
 report-20261223/      12-23 报告生成脚本；归档脚本
 report-20261224/      12-24 报告生成脚本；归档脚本
+report-20261225/      12-25 报告生成脚本；归档脚本
 output/               GPT-Ada/Voyager 讨论稿 PDF
 Voyager/              Voyager 申请草稿（未提交）
 ```
@@ -50,6 +53,11 @@ Voyager/              Voyager 申请草稿（未提交）
   → per-object 候选（每物体 K=4）top-1 **84–92%**（穿透率 12%）。模型没变大、没加数据、纯 CPU。
 - **几何候选生成器**（12-24）：13 物体训的小 MLP 留一法 0/3（泛化不动）；最近邻复用 **87%**（强基线）；
   ellipsoid/capsule 等滑、圆物体仍难（换 seed 连 oracle 都 0/3、2/3）。
+- **最近邻抓法模块**（12-25）：32 物体库（原 13 + 新 19），9 维几何特征 → 几何最近邻复用候选。
+  留一法覆盖 **81/96 = 84.4%**，与 oracle（该物体自己搜的 4 个候选）持平；单取 1 个 67.7%；纯 CPU、无需训练。
+- **NN→Fast-JEPA**（12-25）：几何条件化 Fast-JEPA（768 条训练）。JEPA 单次选 1 个 **64/96 = 66.7%**
+  （≈NN 排序），没学会按场景挑；但 **「JEPA 排序 + 试前 2 个」= 81/96 = 84.4%**（上限）。
+  难例：ellipsoid/oval_a/oval_b = 0/3，胶囊 1–2/3。
 
 ## 已知问题 / 限制
 
@@ -75,7 +83,8 @@ Voyager/              Voyager 申请草稿（未提交）
 - `mujoco/sim_mujoco-x86-v1.0.0-20260522/`（X2 MuJoCo 仿真包，约 257MB）
 - `hand-test/env`、`omnihand-vla/agilink_omnihand_sdk-main`、`node_modules` 等环境目录
 - 完整归档：`/home/user/mujoco/archives/2026-12-23/OmniHand3-JEPA-20261223.zip`、
-  `/home/user/mujoco/archives/2026-12-24/OmniHand3-JEPA-20261224.zip`
+  `/home/user/mujoco/archives/2026-12-24/OmniHand3-JEPA-20261224.zip`、
+  `/home/user/mujoco/archives/2026-12-25/OmniHand3-JEPA-20261225.zip`
 
 ## 推送到自己的远程仓库
 
