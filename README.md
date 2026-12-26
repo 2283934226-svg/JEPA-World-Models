@@ -8,6 +8,12 @@
 > 日报 PDF：`docs/2026-12-23/`（12-23）、`report-20261224/OmniHand3-JEPA-20261224.pdf`（12-24）。
 > 历史（12-25）：`docs/2026-12-25/`、`report-20261225/OmniHand3-JEPA-20261225.pdf`。
 
+## 12 月 26 日晚 · 视觉 Fast-JEPA 配对实验
+
+[中文 PDF](visual_compare/report/OmniHand3-Visual-Fast-JEPA-20261226.pdf) · [研究发现](visual_compare/report/FINDINGS.md) · [五组配对视频](visual_compare/matched.webm) · [指标表](visual_compare/summary.csv) · [复现方法](visual_compare/) · [前期消融](comparability/)
+
+72 场中，视觉 Fast-JEPA 通过 17 场，几何最近邻、PPO 和 MLP 各通过 48 场。视觉模型 67 场选同一固定抓法。单独关闭腕部附加调节后，四选一核验发现 18 场无成功候选，另有 37 场 JEPA 错过可行抓法。仅一个训练种子和已知类别中的新尺寸，结果限于本次 MuJoCo 适配。
+
 ## 12 月 26 日复核与专项训练
 
 [中文报告](docs/2026-12-26/OmniHand3-JEPA-20261226.pdf) · [历史勘误](docs/2026-12-26/ARCHIVE_NOTES_20261226.md) · [V12](jepa-v12/) · [V13](jepa-v13/) · [接触点回放](jepa-v13/V13-contacts.webm)
@@ -26,6 +32,7 @@ V13 在已训练几何的新位置成功 24/36，固定首选 25/36。保留固�
 | `2026-12-24` | 12-24 | 多物体泛化 + per-object 候选搜索 + 几何生成器 | 13 物体 top-1 **33%→84–92%**；候选覆盖是关键杠杆 |
 | `2026-12-25` | 12-25 | 32 物体库与插值尺寸 | 旧参数下 NN 19/24，自搜数据不独立 |
 | `2026-12-26` | 12-26 | 双筷复核、V12 与 V13 | V12 44/72，V13 专项 24/36，测试集不同 |
+| `2026-12-26-visual` | 12-26 晚 | 视觉模型与八组配对实验 | 576 次主测试，288 次四候选核验 |
 
 ## 目录结构
 

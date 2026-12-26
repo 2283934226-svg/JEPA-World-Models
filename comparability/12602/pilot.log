@@ -1,0 +1,8 @@
+MLP params 61218 epoch 4 valid (38, -16) seconds 1.71
+no_trace params 60128 epoch 8 valid (36, -16) seconds 7.6
+V12 params 60128 epoch 8 valid (38, -16) seconds 7.83
+V12 replicated False
+NN 49 14 (60, 1.36) (58, 10.945) None
+MLP 44 16 (57, 1.08) (56, 12.81) (72, 0.26)
+no_trace 44 16 (57, 1.08) (56, 12.81) (72, 1.937)
+V12 44 16 (57, 1.08) (56, 12.81) (72, 1.953)
