@@ -145,6 +145,7 @@ def contacts(model, data, object_geom, hand, tray, *, hand_obstacles=(), interna
         other = contact.geom2 if first else contact.geom1
         # A partner stick squeezed into the same bundle is part of the grasp, not
         # external support. Its contact force still helps carry the load.
+        overlap = max(overlap, -contact.dist)
         if other in internal:
             if contact.efc_address >= 0:
                 mj.mj_contactForce(model, data, i, force)
@@ -153,7 +154,6 @@ def contacts(model, data, object_geom, hand, tray, *, hand_obstacles=(), interna
                     frame = contact.frame.reshape(3, 3)
                     upward += float((sign * (frame.T @ force[:3]))[2])
             continue
-        overlap = max(overlap, -contact.dist)
         if contact.efc_address < 0:
             continue
         mj.mj_contactForce(model, data, i, force)

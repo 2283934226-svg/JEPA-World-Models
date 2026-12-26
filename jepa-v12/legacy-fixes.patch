@@ -1,0 +1,64 @@
+--- a/omnihand-vla/search_lib.py
++++ b/omnihand-vla/search_lib.py
+@@ -65,7 +65,7 @@
+         a = base.copy()
+         a[:10] += rng.normal(0, 0.25, 10)
+         a[10:13] += rng.normal(0, 12, 3)
+-        a[13:16] += rng.normal(0, 3, 3)
++        a[13:16] += rng.normal(0, 0.003, 3)  # translation is in metres
+         a[17:20] += rng.normal(0, 5, 3)
+         a[20] = float(np.clip(a[20] + rng.normal(0, 0.006), 0.0, 0.04))
+         cov, pen, rw = evaluate(a)
+--- a/omnihand-vla/search_multi.py
++++ b/omnihand-vla/search_multi.py
+@@ -58,7 +58,7 @@
+         a = base.copy()
+         a[:10] += rng.normal(0, 0.25, 10)
+         a[10:13] += rng.normal(0, 12, 3)
+-        a[13:16] += rng.normal(0, 3, 3)
++        a[13:16] += rng.normal(0, 0.003, 3)  # translation is in metres
+         a[17:20] += rng.normal(0, 5, 3)
+         a[20] = float(np.clip(a[20] + rng.normal(0, 0.006), 0.0, 0.04))
+         cov, pen, rw = evaluate(a)
+--- a/omnihand-vla/eval_novel.py
++++ b/omnihand-vla/eval_novel.py
+@@ -33,9 +33,9 @@
+ rng = np.random.default_rng(20261225)
+
+
+-def scenes(obj):
++def scenes(obj, seed=82000):
+     return [(*c, D, [55, 95, 125][k % 3], [0.5, 0.85, 1.1][k % 3])
+-            for k, c in enumerate(cases(82000 + obj, [obj], V))]
++            for k, c in enumerate(cases(seed + obj, [obj], V))]
+
+
+ def zf(obj, spawn, target, mu, mass):
+@@ -60,7 +60,7 @@
+     env.gains = GAINS
+     env.shift = np.zeros(3)
+     env.v = np.zeros(18)
+-    sc = scenes(obj)
++    sc = scenes(obj, seed=187000)
+
+     def evaluate(a):
+         cov, pen, rw = 0, 0, 0.0
+@@ -84,7 +84,7 @@
+         a = base.copy()
+         a[:10] += rng.normal(0, 0.25, 10)
+         a[10:13] += rng.normal(0, 12, 3)
+-        a[13:16] += rng.normal(0, 3, 3)
++        a[13:16] += rng.normal(0, 0.003, 3)  # translation is in metres
+         a[17:20] += rng.normal(0, 5, 3)
+         a[20] = float(np.clip(a[20] + rng.normal(0, 0.006), 0.0, 0.04))
+         cov, pen, rw = evaluate(a)
+--- a/omnihand-vla/multi.py
++++ b/omnihand-vla/multi.py
+@@ -41,6 +41,7 @@
+         body = m.body(name)
+         body.mass[0] = mass / 1000.0
+         body.inertia[:] = self.obj_inertia * (mass / 55.0)
++        m.geom(f"{name}_geom").priority[0] = 1
+         m.geom(f"{name}_geom").friction[0] = mu
+         m.body_quat[tr.wrist] = [0, 1, 0, 0]
+         m.jnt_axis[self.xyz] = np.diag([1, -1, -1])

@@ -41,6 +41,7 @@ class MultiWrist(Wrist):
         body = m.body(name)
         body.mass[0] = mass / 1000.0
         body.inertia[:] = self.obj_inertia * (mass / 55.0)
+        m.geom(f"{name}_geom").priority[0] = 1
         m.geom(f"{name}_geom").friction[0] = mu
         m.body_quat[tr.wrist] = [0, 1, 0, 0]
         m.jnt_axis[self.xyz] = np.diag([1, -1, -1])

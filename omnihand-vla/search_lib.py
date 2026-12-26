@@ -65,7 +65,7 @@ def search_object(obj):
         a = base.copy()
         a[:10] += rng.normal(0, 0.25, 10)
         a[10:13] += rng.normal(0, 12, 3)
-        a[13:16] += rng.normal(0, 3, 3)
+        a[13:16] += rng.normal(0, 0.003, 3)  # translation is in metres
         a[17:20] += rng.normal(0, 5, 3)
         a[20] = float(np.clip(a[20] + rng.normal(0, 0.006), 0.0, 0.04))
         cov, pen, rw = evaluate(a)

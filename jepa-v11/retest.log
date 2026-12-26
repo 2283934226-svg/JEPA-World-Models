@@ -1,0 +1,8 @@
+test 16 / 105 both airborne >350ms: 9
+test 32 / 105 both airborne >350ms: 22
+test 48 / 105 both airborne >350ms: 36
+test 64 / 105 both airborne >350ms: 47
+test 80 / 105 both airborne >350ms: 58
+test 96 / 105 both airborne >350ms: 69
+test 105 / 105 both airborne >350ms: 77
+test complete 105 rows

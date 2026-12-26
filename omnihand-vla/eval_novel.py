@@ -33,9 +33,9 @@ RISK = 3
 rng = np.random.default_rng(20261225)
 
 
-def scenes(obj):
+def scenes(obj, seed=82000):
     return [(*c, D, [55, 95, 125][k % 3], [0.5, 0.85, 1.1][k % 3])
-            for k, c in enumerate(cases(82000 + obj, [obj], V))]
+            for k, c in enumerate(cases(seed + obj, [obj], V))]
 
 
 def zf(obj, spawn, target, mu, mass):
@@ -60,7 +60,7 @@ def search_object(obj):
     env.gains = GAINS
     env.shift = np.zeros(3)
     env.v = np.zeros(18)
-    sc = scenes(obj)
+    sc = scenes(obj, seed=187000)
 
     def evaluate(a):
         cov, pen, rw = 0, 0, 0.0
@@ -84,7 +84,7 @@ def search_object(obj):
         a = base.copy()
         a[:10] += rng.normal(0, 0.25, 10)
         a[10:13] += rng.normal(0, 12, 3)
-        a[13:16] += rng.normal(0, 3, 3)
+        a[13:16] += rng.normal(0, 0.003, 3)  # translation is in metres
         a[17:20] += rng.normal(0, 5, 3)
         a[20] = float(np.clip(a[20] + rng.normal(0, 0.006), 0.0, 0.04))
         cov, pen, rw = evaluate(a)
