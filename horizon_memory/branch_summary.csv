@@ -1,0 +1,9 @@
+mode,N,wins,top3,mixed,auc
+mlp_single,108,19,21,15,0.5024
+jepa_single,108,18,21,15,0.3798
+mlp_memory,108,18,21,15,0.3614
+jepa_memory,108,19,20,15,0.4274
+mlp_multi,108,17,21,15,0.6077
+jepa_multi,108,19,21,15,0.6086
+mlp_both,108,19,21,15,0.5664
+jepa_both,108,20,21,15,0.5869

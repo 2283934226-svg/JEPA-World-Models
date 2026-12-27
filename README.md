@@ -3,6 +3,14 @@
 灵巧手（OmniHand 3 / O10）在 MuJoCo 与真机上的抓取-搬运-放置研究。
 目标：让右手能**安全、快速地抓取并放置未知物体**（形状/重量/位置变化）。
 
+## 12 月 27 日 · 多时间尺度、历史记忆与无手对照
+
+[三页报告](horizon_memory/OmniHand3-Horizon-Memory.pdf) · [实验与复现说明](horizon_memory/) · [接触诊断慢放](horizon_memory/contact_audit.webm) · [新尺寸回放](horizon_memory/new.webm) · [原尺寸胶囊](horizon_memory/old.webm) · [统计表](horizon_memory/results.csv)
+
+三种子主对照共 3888 次。新尺寸组，单步 JEPA 和单步加记忆均为 107/216，多尺度加记忆为 85/216。同权重仅用 80 ms 评分回升至 103/216。另有无手对照发现，18 个新尺寸椭球场景中有 12 个在闭合前自行偏移至少 5 mm，最短轴竖直后为 0 个。
+
+[固定归档 2026-12-27-horizon-memory](https://github.com/2283934226-svg/OmniHand3-JEPA/tree/2026-12-27-horizon-memory/horizon_memory)
+
 ## 12 月 27 日 · 接触前运动预测与腕指控制
 
 [中文报告](precontact/OmniHand3-Precontact.pdf) · [接触点回放](precontact/new.webm) · [逐组结果](precontact/results.csv) · [预测误差](precontact/prediction.csv) · [实验方法与复现](precontact/) · [上一轮闭合调速](motion_jepa/)
