@@ -3,6 +3,12 @@
 灵巧手（OmniHand 3 / O10）在 MuJoCo 与真机上的抓取-搬运-放置研究。
 目标：让右手能**安全、快速地抓取并放置未知物体**（形状/重量/位置变化）。
 
+## 12 月 27 日 · 稳定初态与曲面抓姿校准
+
+[实验与复核](stable_grasp/) · [中文报告](stable_grasp/OmniHand3-Stable-Grasp.pdf) · [接触回放](stable_grasp/new.webm)
+
+椭球 740 ms 内无手漂移达到 5 mm 的场景由 21/36 降至 0/36。校准后固定控制 58/72，单步加记忆 MLP 178/216，JEPA 168/216。配对区间覆盖零。四种规格参与过姿态校准，尚不能证明未见形状泛化。
+
 ## 12 月 27 日 · 多时间尺度、历史记忆与无手对照
 
 [三页报告](horizon_memory/OmniHand3-Horizon-Memory.pdf) · [实验与复现说明](horizon_memory/) · [接触诊断慢放](horizon_memory/contact_audit.webm) · [新尺寸回放](horizon_memory/new.webm) · [原尺寸胶囊](horizon_memory/old.webm) · [统计表](horizon_memory/results.csv)
