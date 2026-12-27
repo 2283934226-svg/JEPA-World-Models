@@ -1,0 +1,51 @@
+1 [ 6.99024519e-02  1.48855123e+02 -1.49727562e-01 -1.52774942e-01]
+Visual Fast-JEPA + MLP  |  epoch 1/25   prediction MSE 0.0699   |   Q close
+2 [ 1.24620503 60.76041764 -0.27997852 -0.28195186]
+Visual Fast-JEPA + MLP  |  epoch 2/25   prediction MSE 1.2462   |   Q close
+3 [ 1.48177673 27.1156729  -0.53130371 -0.49153671]
+Visual Fast-JEPA + MLP  |  epoch 3/25   prediction MSE 1.4818   |   Q close
+4 [ 1.424332   19.33428668 -0.85100367 -0.79947138]
+Visual Fast-JEPA + MLP  |  epoch 4/25   prediction MSE 1.4243   |   Q close
+5 [ 1.25125576 14.92940367 -1.07843545 -1.0381185 ]
+Visual Fast-JEPA + MLP  |  epoch 5/25   prediction MSE 1.2513   |   Q close
+6 [ 1.06099253 14.26211518 -1.21659272 -1.1912154 ]
+Visual Fast-JEPA + MLP  |  epoch 6/25   prediction MSE 1.0610   |   Q close
+7 [ 1.01598622 12.90917634 -1.26261216 -1.2222451 ]
+Visual Fast-JEPA + MLP  |  epoch 7/25   prediction MSE 1.0160   |   Q close
+8 [ 0.96639228 11.87399441 -1.27895529 -1.27440903]
+Visual Fast-JEPA + MLP  |  epoch 8/25   prediction MSE 0.9664   |   Q close
+9 [ 0.88483685 11.71548694 -1.29437813 -1.29018162]
+Visual Fast-JEPA + MLP  |  epoch 9/25   prediction MSE 0.8848   |   Q close
+10 [ 0.79789857 10.66944923 -1.31851001 -1.26646816]
+Visual Fast-JEPA + MLP  |  epoch 10/25   prediction MSE 0.7979   |   Q close
+11 [ 0.7409629  10.57567105 -1.31550022 -1.30463624]
+Visual Fast-JEPA + MLP  |  epoch 11/25   prediction MSE 0.7410   |   Q close
+12 [ 0.7273078  10.70418085 -1.33397695 -1.32686914]
+Visual Fast-JEPA + MLP  |  epoch 12/25   prediction MSE 0.7273   |   Q close
+13 [ 0.70732628 10.4654257  -1.33735804 -1.318987  ]
+Visual Fast-JEPA + MLP  |  epoch 13/25   prediction MSE 0.7073   |   Q close
+14 [ 0.65329013 10.03108126 -1.34447855 -1.32722547]
+Visual Fast-JEPA + MLP  |  epoch 14/25   prediction MSE 0.6533   |   Q close
+15 [ 0.63341177  9.32860954 -1.35267805 -1.33492046]
+Visual Fast-JEPA + MLP  |  epoch 15/25   prediction MSE 0.6334   |   Q close
+16 [ 0.64467763  8.85019275 -1.33950725 -1.31588413]
+Visual Fast-JEPA + MLP  |  epoch 16/25   prediction MSE 0.6447   |   Q close
+17 [ 0.59054152  8.59839562 -1.35550467 -1.34389011]
+Visual Fast-JEPA + MLP  |  epoch 17/25   prediction MSE 0.5905   |   Q close
+18 [ 0.62090553  8.64321386 -1.35868828 -1.34822711]
+Visual Fast-JEPA + MLP  |  epoch 18/25   prediction MSE 0.6209   |   Q close
+19 [ 0.56303103  8.54520499 -1.37193789 -1.35275283]
+Visual Fast-JEPA + MLP  |  epoch 19/25   prediction MSE 0.5630   |   Q close
+20 [ 0.60645673  7.79476437 -1.38182407 -1.36336804]
+Visual Fast-JEPA + MLP  |  epoch 20/25   prediction MSE 0.6065   |   Q close
+21 [ 0.57466426  7.96351084 -1.39916105 -1.3778288 ]
+Visual Fast-JEPA + MLP  |  epoch 21/25   prediction MSE 0.5747   |   Q close
+22 [ 0.58970017  7.84096479 -1.37461328 -1.34885983]
+Visual Fast-JEPA + MLP  |  epoch 22/25   prediction MSE 0.5897   |   Q close
+23 [ 0.54988827  8.51478002 -1.38976979 -1.34663589]
+Visual Fast-JEPA + MLP  |  epoch 23/25   prediction MSE 0.5499   |   Q close
+24 [ 0.53412463  7.75285417 -1.35932496 -1.34558163]
+Visual Fast-JEPA + MLP  |  epoch 24/25   prediction MSE 0.5341   |   Q close
+25 [ 0.52875517  7.85415746 -1.38098222 -1.37216721]
+Visual Fast-JEPA + MLP  |  epoch 25/25   prediction MSE 0.5288   |   Q close
+train seconds 11.128437469000005
