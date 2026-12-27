@@ -1,0 +1,5 @@
+capsule44x60 26 2701 mlp_both penetration limit jepa_both verified
+ellipsoid56x36x50 13 2701 mlp_both penetration limit jepa_both penetration limit
+capsule38x72 1 2701 jepa_single penetration limit jepa_both penetration limit
+ellipsoid38x62x40 31 2703 jepa_multi hold criteria jepa_both penetration limit
+capsule44x60 2 2703 jepa_single penetration limit jepa_both verified
