@@ -3,6 +3,14 @@
 灵巧手（OmniHand 3 / O10）在 MuJoCo 与真机上的抓取-搬运-放置研究。
 目标：让右手能**安全、快速地抓取并放置未知物体**（形状/重量/位置变化）。
 
+## 12 月 27 日 · 接触前运动预测与腕指控制
+
+[中文报告](precontact/OmniHand3-Precontact.pdf) · [接触点回放](precontact/new.webm) · [逐组结果](precontact/results.csv) · [预测误差](precontact/prediction.csv) · [实验方法与复现](precontact/) · [上一轮闭合调速](motion_jepa/)
+
+使用种子 2701、2702、2703 完成 2160 次 MuJoCo 闭环测试。调姿与调速同时启用时，MLP 和 JEPA 各成功 231/432 次。新尺寸组 JEPA 的位移预测误差更小，但抓放成功数为 101/216，MLP 为 107/216。这里使用仿真位姿和状态空间 JEPA，尚未验证实机表现。
+
+[固定版本 2026-12-27-precontact](https://github.com/2283934226-svg/OmniHand3-JEPA/tree/2026-12-27-precontact) · [116 个归档文件的 SHA-256 清单](precontact/SHA256SUMS.txt)
+
 ## 12 月 27 日 · 导师汇报与配对复核
 
 [阶段报告 PDF](report-20261227/OmniHand3-JEPA-20261227.pdf) · [视频及研究数据索引](report-20261227/) · [视觉与编号](robustness_1227/) · [距离与接触反馈](feedback_1227/)
