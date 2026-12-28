@@ -1,0 +1,16 @@
+mode,phase,peak_here,first240,floor_hits_with_peak_here,excess_ms
+hybrid,Lift,337,330,156,4566
+hybrid,Carry,0,0,0,32
+hybrid,Lower,42,0,0,498
+hybrid,Touchdown,6,6,0,42
+hybrid,Release,47,22,0,732
+early,Lift,329,323,154,4437
+early,Carry,0,0,0,42
+early,Lower,37,0,0,480
+early,Touchdown,10,10,0,45
+early,Release,56,26,0,802
+late,Lift,337,330,156,4566
+late,Carry,0,0,0,32
+late,Lower,39,0,0,498
+late,Touchdown,6,6,0,42
+late,Release,50,25,0,737
