@@ -1,0 +1,8 @@
+fixed {'wins': 66, 'hold': 74, 'risk': 57, 'air': 96, 'slip_median': np.float64(1.545), 'slip_over6': 22, 'now': 144} {'wins': 70, 'hold': 78, 'risk': 47, 'air': 101, 'slip_median': np.float64(1.35), 'slip_over6': 23, 'now': 0} {'wins': 72, 'hold': 78, 'risk': 50, 'air': 102, 'slip_median': np.float64(1.5), 'slip_over6': 23, 'now': 0}
+oracle 78
+A minus fixed160 pp -3.935185185185185 [-8.56481481  0.69444444]
+B minus fixed160 pp -3.935185185185185 [-8.33333333  0.69444444]
+C minus fixed160 pp -3.935185185185185 [-8.56481481  0.69444444]
+D minus fixed160 pp -3.7037037037037033 [-7.87037037  0.46296296]
+E minus fixed160 pp -3.7037037037037033 [-7.87037037  0.46296296]
+F minus fixed160 pp -3.7037037037037033 [-7.87037037  0.46296296]
