@@ -1,0 +1,1 @@
+{"id": 79, "obj": "cap36x68", "name": "inward", "pose": 3, "config": [0, 0, 160, 0, 3, [0, 0, -3]], "same": false, "state": "8ad784da1f4ec737e9d89f1412465964cb5206d0b06c5f17f10317caf9159dd4", "hit": "", "ok": 0, "reason": "placement criteria", "slip": 1.37, "peak": 0.495, "error": 24.71, "time": 5.790000000000268, "peakN": 210.37295348232033, "risk": 0, "phase": ""}

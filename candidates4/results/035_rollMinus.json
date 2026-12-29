@@ -1,0 +1,1 @@
+{"id": 35, "obj": "oval60x46x38", "name": "rollMinus", "pose": 19, "config": [0, -5, 200, 0, null, null], "same": true, "state": "fb112b40582cb241ae83998b492f026f53f989bf360314e3c205df0a847b0a30", "hit": "", "ok": 0, "reason": "hold criteria", "slip": 0.0, "peak": 0.318, "error": 1966.29, "time": 5.790000000000268, "peakN": 24.212606082400455, "risk": 0, "phase": ""}

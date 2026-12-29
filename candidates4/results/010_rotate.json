@@ -1,0 +1,1 @@
+{"id": 10, "obj": "oval42x56x36", "name": "rotate", "pose": 3, "config": [0, 0, 160, 0, 3, [3, -3, 0]], "same": false, "state": "05c95acf1ab2b6f0dc89f1fcb4efdff25ea053c9b2a7a657b6804292bb0b84b4", "hit": "", "ok": 1, "reason": "verified", "slip": 0.65, "peak": 0.175, "error": 15.8, "time": 5.790000000000268, "peakN": 36.81516171140689, "risk": 0, "phase": ""}

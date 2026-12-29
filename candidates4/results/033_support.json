@@ -1,0 +1,1 @@
+{"id": 33, "obj": "oval60x46x38", "name": "support", "pose": 19, "config": [80, 0, 180, 0.055, null, null], "same": true, "state": "23dd69364dfaaab8b88f2383d70e9df4b04f7419dd53ef6013ba70f8f54a2d17", "hit": "", "ok": 0, "reason": "hold criteria", "slip": 0.0, "peak": 0.022, "error": 135.86, "time": 5.870000000000295, "peakN": 15.05943214320155, "risk": 0, "phase": ""}

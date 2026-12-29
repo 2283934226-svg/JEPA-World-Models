@@ -1,0 +1,1 @@
+{"id": 80, "obj": "cap36x68", "name": 6, "pose": 7, "config": [0, 0, 320, 0, 7, [0, 0, 0]], "state": "43dac3ba33cb2fd96ba5a2bf476ea7784f6f342bcf35022351f208cb063668ca", "ok": 0, "reason": "hold criteria", "slip": 7.84, "peak": 0.416, "error": 5.9, "time": 5.790000000000268, "peakN": 160.68603501182088, "risk": 0, "phase": "", "peak_phase": "Release", "hit": ""}

@@ -1,0 +1,1 @@
+{"id": 80, "obj": "cap36x68", "name": 0, "pose": 3, "config": [0, 5, 320, 0, 3, [0, 0, -5]], "state": "8fe6d16f9095bede175e0c90ed830c8eac1125b764188f90fe376593757e9646", "ok": 0, "reason": "placement criteria", "slip": 1.89, "peak": 0.43, "error": 13.93, "time": 5.790000000000268, "peakN": 153.48612533882854, "risk": 0, "phase": "", "peak_phase": "Release", "hit": ""}

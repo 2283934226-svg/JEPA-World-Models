@@ -1,0 +1,1 @@
+{"id": 46, "obj": "oval44x64x42", "name": "side", "pose": 3, "config": [0, 0, 160, 0, 3, [0, 0, 3]], "same": false, "state": "bb0c69e5abf97734781495918014016d6d9bf0877a478bad35d7f82d9d9d8f2d", "hit": "", "ok": 0, "reason": "hold criteria", "slip": 0.0, "peak": 0.469, "error": 1385.42, "time": 5.790000000000268, "peakN": 31.367747797918597, "risk": 0, "phase": ""}

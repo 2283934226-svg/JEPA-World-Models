@@ -1,0 +1,1 @@
+{"id": 107, "obj": "cap40x64", "name": "waitRoll", "pose": 19, "config": [80, 5, 160, 0, null, null], "same": true, "state": "aee728c0dcdf38ef72bcc7c6d8a534f0b431791014f9b902bd112f3e6120e876", "hit": "floor/object", "ok": 0, "reason": "penetration limit", "slip": 0.0, "peak": 0.71, "error": null, "time": 1.940999999999897, "peakN": 30.80537822629904, "risk": 1, "phase": "Lift"}

@@ -1,0 +1,1 @@
+{"id": 43, "obj": "oval44x64x42", "name": "wait160", "pose": 3, "config": [160, 0, 160, 0, null, null], "same": true, "state": "77a8f33c9adddd692cfe0276219954d50758025c2cbfc831a048329fe7153c2d", "hit": "", "ok": 0, "reason": "hold criteria", "slip": 11.59, "peak": 0.15, "error": 18.77, "time": 5.0510000000000215, "peakN": 46.526890848599336, "risk": 0, "phase": ""}

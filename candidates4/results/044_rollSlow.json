@@ -1,0 +1,1 @@
+{"id": 44, "obj": "oval44x64x42", "name": "rollSlow", "pose": 3, "config": [0, 9, 420, 0, null, null], "same": true, "state": "ba044a09b0264c4cad09b478f86f02218715073504162ac5150eb1917043877d", "hit": "", "ok": 0, "reason": "hold criteria", "slip": 8.2, "peak": 0.107, "error": 12.01, "time": 4.890999999999968, "peakN": 49.09008675675071, "risk": 0, "phase": ""}

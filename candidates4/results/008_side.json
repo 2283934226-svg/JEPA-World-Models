@@ -1,0 +1,1 @@
+{"id": 8, "obj": "oval42x56x36", "name": "side", "pose": 3, "config": [0, 0, 160, 0, 3, [0, 0, 3]], "same": false, "state": "421350fa8477f29e23893cedaf8d8c23272f4841b47b654546fbd20bf3e0e5ec", "hit": "floor/object", "ok": 0, "reason": "penetration limit", "slip": 0.0, "peak": 0.522, "error": null, "time": 1.949999999999896, "peakN": 36.029160099842855, "risk": 1, "phase": "Lift"}

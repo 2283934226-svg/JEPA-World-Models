@@ -1,0 +1,1 @@
+{"id": 115, "obj": "cap42x76", "name": "rotate", "pose": 3, "config": [0, 0, 160, 0, 3, [3, -3, 0]], "same": false, "state": "43ef0145f231196a658fd85c276a240c22a84076682a4e1216e601d603d9f8e7", "hit": "", "ok": 0, "reason": "placement criteria", "slip": 1.1, "peak": 0.166, "error": 73.61, "time": 5.790000000000268, "peakN": 98.78907778063532, "risk": 0, "phase": ""}

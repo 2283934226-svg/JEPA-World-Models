@@ -1,0 +1,1 @@
+{"id": 109, "obj": "cap42x76", "name": "inward", "pose": 3, "config": [0, 0, 160, 0, 3, [0, 0, -3]], "same": false, "state": "827765efaf172447c279631fe7b70793e0faa9e4527b0e173cb8af89658842d8", "hit": "", "ok": 0, "reason": "hold criteria", "slip": 0.0, "peak": 0.45, "error": 104.98, "time": 5.790000000000268, "peakN": 26.096697158487455, "risk": 0, "phase": ""}

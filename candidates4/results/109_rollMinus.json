@@ -1,0 +1,1 @@
+{"id": 109, "obj": "cap42x76", "name": "rollMinus", "pose": 3, "config": [0, -5, 200, 0, null, null], "same": true, "state": "79f061854056d23ceaa617598a71ad6b106b256090bc0848c6a1dfdd10114da4", "hit": "floor/object", "ok": 0, "reason": "penetration limit", "slip": 0.0, "peak": 0.705, "error": null, "time": 1.786999999999914, "peakN": 26.291930165422244, "risk": 1, "phase": "Lift"}

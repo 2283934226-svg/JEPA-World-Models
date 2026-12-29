@@ -1,0 +1,1 @@
+{"id": 79, "obj": "cap36x68", "name": "waitRoll", "pose": 3, "config": [80, 5, 160, 0, null, null], "same": true, "state": "8b302f571ec981fddbb11072308ef3523603ea2261317e9cb40e9bcfd07e3a85", "hit": "", "ok": 0, "reason": "placement criteria", "slip": 0.29, "peak": 0.291, "error": 43.88, "time": 5.870000000000295, "peakN": 123.38545407798858, "risk": 0, "phase": ""}

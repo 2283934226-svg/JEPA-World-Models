@@ -1,0 +1,1 @@
+{"id": 83, "obj": "cap36x68", "name": "inward", "pose": 3, "config": [0, 0, 160, 0, 3, [0, 0, -3]], "same": false, "state": null, "hit": "", "ok": 0, "reason": "penetration limit", "slip": 0.0, "peak": 0.503, "error": null, "time": 1.3529999999999618, "peakN": 0.0, "risk": 1, "phase": "Close"}

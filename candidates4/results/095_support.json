@@ -1,0 +1,1 @@
+{"id": 95, "obj": "cap40x64", "name": "support", "pose": 3, "config": [80, 0, 180, 0.055, null, null], "same": true, "state": "ebdcb366d66249291af2f72be7a1958e661b8ec1b79271a6bd6939cc0a9f07cc", "hit": "", "ok": 0, "reason": "hold criteria", "slip": 12.76, "peak": 0.499, "error": 1118.25, "time": 5.870000000000295, "peakN": 25.197586212469496, "risk": 0, "phase": ""}

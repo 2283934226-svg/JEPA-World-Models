@@ -1,0 +1,1 @@
+{"id": 50, "obj": "oval44x64x42", "name": "inward", "pose": 3, "config": [0, 0, 160, 0, 3, [0, 0, -3]], "same": false, "state": "e37ef06bbe2675d4e0b7e660f8c4181dd418342c50c169a7c0940184a6afe106", "hit": "", "ok": 0, "reason": "hold criteria", "slip": 7.72, "peak": 0.101, "error": 17.0, "time": 4.890999999999968, "peakN": 43.90853711137671, "risk": 0, "phase": ""}

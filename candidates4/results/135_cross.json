@@ -1,0 +1,1 @@
+{"id": 135, "obj": "cap46x62", "name": "cross", "pose": 15, "config": [0, 0, 160, 0, 15, null], "same": false, "state": "638e0561c1d50c50d64e57b1b2a72ae4741a70fd74d119db89fbff4dde469413", "hit": "", "ok": 0, "reason": "hold criteria", "slip": 0.0, "peak": 0.455, "error": 327.68, "time": 5.790000000000268, "peakN": 21.519001142001123, "risk": 0, "phase": ""}

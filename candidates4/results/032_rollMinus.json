@@ -1,0 +1,1 @@
+{"id": 32, "obj": "oval60x46x38", "name": "rollMinus", "pose": 19, "config": [0, -5, 200, 0, null, null], "same": true, "state": "6b0f5ac28bb9048ada919c243eed4abe8a42a82700e0ad1855c44bcd18daf794", "hit": "", "ok": 0, "reason": "penetration limit", "slip": 0.0, "peak": 0.597, "error": null, "time": 5.697000000000237, "peakN": 93.89484151382628, "risk": 1, "phase": "Settle"}

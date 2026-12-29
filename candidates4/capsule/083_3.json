@@ -1,0 +1,1 @@
+{"id": 83, "obj": "cap36x68", "name": 3, "pose": 3, "config": [0, 8, 320, -0.04, 3, [0, 0, -3]], "state": null, "ok": 0, "reason": "penetration limit", "slip": 0.0, "peak": 0.503, "error": null, "time": 1.3529999999999618, "peakN": 0.0, "risk": 1, "phase": "Close", "peak_phase": "", "hit": ""}

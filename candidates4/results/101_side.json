@@ -1,0 +1,1 @@
+{"id": 101, "obj": "cap40x64", "name": "side", "pose": 3, "config": [0, 0, 160, 0, 3, [0, 0, 3]], "same": false, "state": "ea1ebda6c57095eef3744de3fe7754ed81e2fd7aa3cec1cc19191da966c0d211", "hit": "", "ok": 0, "reason": "hold criteria", "slip": 0.0, "peak": 0.421, "error": 116.95, "time": 5.790000000000268, "peakN": 21.81543496784031, "risk": 0, "phase": ""}
