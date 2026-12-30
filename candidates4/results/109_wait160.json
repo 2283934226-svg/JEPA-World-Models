@@ -1,1 +1,0 @@
-{"id": 109, "obj": "cap42x76", "name": "wait160", "pose": 3, "config": [160, 0, 160, 0, null, null], "same": true, "state": "79f061854056d23ceaa617598a71ad6b106b256090bc0848c6a1dfdd10114da4", "hit": "floor/object", "ok": 0, "reason": "penetration limit", "slip": 0.0, "peak": 0.618, "error": null, "time": 1.9439999999998967, "peakN": 25.438216693899726, "risk": 1, "phase": "Lift"}

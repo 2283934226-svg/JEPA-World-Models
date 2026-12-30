@@ -1,1 +1,0 @@
-{"id": 101, "obj": "cap40x64", "name": "swap", "pose": 3, "config": [0, 0, 160, 0, "swap", null], "same": false, "state": "6a58061f5305c2fdc6a86d49426aed76719d330d9efbda852d808fd023bcbbf7", "hit": "", "ok": 0, "reason": "hold criteria", "slip": 0.0, "peak": 0.5, "error": 451.94, "time": 5.790000000000268, "peakN": 44.51441353393248, "risk": 0, "phase": ""}

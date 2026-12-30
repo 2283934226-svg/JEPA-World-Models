@@ -1,1 +1,0 @@
-{"id": 108, "obj": "cap42x76", "name": "rollSlow", "pose": 3, "config": [0, 9, 420, 0, null, null], "same": true, "state": "35c067a82aa993b1e8aed0de3279ff8d2cb355523ac1625c25214c4b1a58a9ed", "hit": "floor/object", "ok": 0, "reason": "penetration limit", "slip": 0.0, "peak": 0.651, "error": null, "time": 1.7829999999999144, "peakN": 21.119968753290713, "risk": 1, "phase": "Lift"}

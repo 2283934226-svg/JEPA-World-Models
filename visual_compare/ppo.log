@@ -1,9 +1,0 @@
-PPO training  32/288   |   batch passes 11/32    |   Q close
-PPO training  64/288   |   batch passes 11/32    |   Q close
-PPO training  96/288   |   batch passes 21/32    |   Q close
-PPO training  128/288   |   batch passes 23/32    |   Q close
-PPO training  160/288   |   batch passes 18/32    |   Q close
-PPO training  192/288   |   batch passes 21/32    |   Q close
-PPO training  224/288   |   batch passes 18/32    |   Q close
-PPO training  256/288   |   batch passes 14/32    |   Q close
-PPO training  288/288   |   batch passes 20/32    |   Q close

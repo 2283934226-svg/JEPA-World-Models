@@ -1,1 +1,0 @@
-{"id": 119, "obj": "cap42x76", "name": "swapRoll", "pose": 3, "config": [0, 5, 160, 0, "swap", null], "same": false, "state": "ce8e3681c8ae625881ef9eff123fce9532ec044ed663d9c43cab5e2e5400ffff", "hit": "", "ok": 0, "reason": "hold criteria", "slip": 0.0, "peak": 0.453, "error": 115.71, "time": 5.790000000000268, "peakN": 20.148398487390878, "risk": 0, "phase": ""}

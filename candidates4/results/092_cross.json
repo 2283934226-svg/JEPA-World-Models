@@ -1,1 +1,0 @@
-{"id": 92, "obj": "cap40x64", "name": "cross", "pose": 15, "config": [0, 0, 160, 0, 15, null], "same": false, "state": "8aedf940e5eeac512ab17c7562777f939a5481e9b0b41dcf93cf59aca0a6af8d", "hit": "destination/object", "ok": 0, "reason": "penetration limit", "slip": 0.0, "peak": 0.5, "error": null, "time": 1.6649999999999274, "peakN": 28.38008615383662, "risk": 1, "phase": "Lift"}

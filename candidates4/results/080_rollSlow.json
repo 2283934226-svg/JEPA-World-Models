@@ -1,1 +1,0 @@
-{"id": 80, "obj": "cap36x68", "name": "rollSlow", "pose": 3, "config": [0, 9, 420, 0, null, null], "same": true, "state": "067096b2db58527dfb77a5fea9599482d91872401450abebf061eff6ae333d14", "hit": "", "ok": 0, "reason": "hold criteria", "slip": 0.0, "peak": 0.423, "error": 101.26, "time": 5.790000000000268, "peakN": 51.07137213360053, "risk": 0, "phase": ""}

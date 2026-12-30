@@ -1,1 +1,0 @@
-{"id": 33, "obj": "oval60x46x38", "name": "waitRoll", "pose": 19, "config": [80, 5, 160, 0, null, null], "same": true, "state": "23dd69364dfaaab8b88f2383d70e9df4b04f7419dd53ef6013ba70f8f54a2d17", "hit": "", "ok": 0, "reason": "hold criteria", "slip": 15.48, "peak": 0.127, "error": 19.65, "time": 4.970999999999995, "peakN": 37.6842746625346, "risk": 0, "phase": ""}

@@ -1,5 +1,0 @@
-method,test_count,joint_air_350ms,joint_carry_880ms,joint_carry_and_placed,strict_success,overlap_failures
-front,15,12,10,2,0,10
-middle,15,9,7,5,0,5
-near,15,10,0,0,0,10
-reference,15,13,6,0,0,10

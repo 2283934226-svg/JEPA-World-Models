@@ -1,1 +1,0 @@
-{"id": 9, "obj": "oval42x56x36", "name": "swap", "pose": 3, "config": [0, 0, 160, 0, "swap", null], "same": false, "state": "560e92954a9dd4ecc72d19211d8993f6a2223d05b9db707b3e80ef3e060992e9", "hit": "", "ok": 1, "reason": "verified", "slip": 0.32, "peak": 0.383, "error": 18.36, "time": 5.790000000000268, "peakN": 19.55083629305724, "risk": 0, "phase": ""}

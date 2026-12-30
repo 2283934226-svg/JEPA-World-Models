@@ -1,1 +1,0 @@
-{"id": 90, "obj": "cap40x64", "name": "swap", "pose": 19, "config": [0, 0, 160, 0, "swap", null], "same": false, "state": "ac1d6604b2062c48b2afadaf83042578058d2d016732362f9a5c7cb2aeb28e19", "hit": "floor/object", "ok": 0, "reason": "penetration limit", "slip": 0.0, "peak": 0.742, "error": null, "time": 2.0639999999998837, "peakN": 26.951558932408993, "risk": 1, "phase": "Carry"}

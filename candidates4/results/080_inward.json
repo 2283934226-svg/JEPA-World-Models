@@ -1,1 +1,0 @@
-{"id": 80, "obj": "cap36x68", "name": "inward", "pose": 3, "config": [0, 0, 160, 0, 3, [0, 0, -3]], "same": false, "state": "2d5c91233785b02838aedef06aca5478f4bad45aae3ba71cf2d8f8d098893c68", "hit": "floor/object", "ok": 0, "reason": "penetration limit", "slip": 0.0, "peak": 0.609, "error": null, "time": 1.7819999999999145, "peakN": 51.54174903268093, "risk": 1, "phase": "Lift"}

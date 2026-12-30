@@ -1,1 +1,0 @@
-{"id": 80, "obj": "cap36x68", "name": 4, "pose": 15, "config": [0, 5, 320, 0, 15, [0, 0, -3]], "state": "61a81282c098f249709d36fd0cade82ab0ea1a4a8678b8a2b770e9693c1bdeae", "ok": 0, "reason": "hold criteria", "slip": 0.0, "peak": 0.284, "error": 80.79, "time": 5.790000000000268, "peakN": 17.8252511635516, "risk": 0, "phase": "", "peak_phase": "Lift", "hit": ""}

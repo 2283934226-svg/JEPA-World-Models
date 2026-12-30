@@ -1,1 +1,0 @@
-{"id": 119, "obj": "cap42x76", "name": 6, "pose": 7, "config": [0, 0, 320, 0, 7, [0, 0, 0]], "state": "8efcde25b4b5d6a03deb6bf5ece0d353187381991e02f4d97b53bc850e042aca", "ok": 0, "reason": "penetration limit", "slip": 0.0, "peak": 0.675, "error": null, "time": 1.7899999999999137, "peakN": 21.033643176322514, "risk": 1, "phase": "Lift", "peak_phase": "Lift", "hit": "floor/object"}

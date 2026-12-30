@@ -1,9 +1,0 @@
-reference,full_only,reference_only,different_grasp
-Fixed,1,2,5
-NN,0,31,64
-PPO,0,31,72
-MLP,0,31,72
-JEPA-4,1,1,5
-No-CEM,1,9,25
-Open-loop,1,3,0
-Fast-JEPA,0,0,0

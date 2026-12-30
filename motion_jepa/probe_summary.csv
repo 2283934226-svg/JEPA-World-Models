@@ -1,5 +1,0 @@
-mode,N,wins,over,floor_hits,hold_fail,place_fail,both_touched,gap_ms,peak_xy_close_med_mm,adjusted,decision_ms,p95_ms,slip_ok_mm,place_ok_mm,sim_ok_s
-fixed,54,12,36,36,6,0,0,,45.5609,0,,,3.755,5.8125,5.6495
-force,54,12,36,36,6,0,0,,45.5609,12,0.0634,0.1107,3.7025,5.3425,5.5683
-mlp,54,11,36,35,7,0,0,,45.5609,17,0.3563,0.6838,3.75,5.3009,5.5481
-jepa,54,12,37,37,5,0,0,,45.5609,23,0.3621,0.6987,3.7108,5.3925,5.5864

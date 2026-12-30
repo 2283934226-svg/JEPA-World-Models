@@ -1,1 +1,0 @@
-{"id": 100, "obj": "cap40x64", "name": 8, "pose": 3, "config": [0, 5, 320, 0.04, 3, [0, 5, 0]], "state": "b78cf0474894048cdd60f96eeaafe16748767b5410dd7b7c07de649a97ed07c8", "ok": 1, "reason": "verified", "slip": 5.63, "peak": 0.344, "error": 13.56, "time": 5.790000000000268, "peakN": 78.38441995758637, "risk": 0, "phase": "", "peak_phase": "Release", "hit": ""}

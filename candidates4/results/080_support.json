@@ -1,1 +1,0 @@
-{"id": 80, "obj": "cap36x68", "name": "support", "pose": 3, "config": [80, 0, 180, 0.055, null, null], "same": true, "state": "067096b2db58527dfb77a5fea9599482d91872401450abebf061eff6ae333d14", "hit": "floor/object", "ok": 0, "reason": "penetration limit", "slip": 0.0, "peak": 0.819, "error": null, "time": 1.8819999999999035, "peakN": 35.7502904048651, "risk": 1, "phase": "Lift"}

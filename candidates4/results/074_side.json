@@ -1,1 +1,0 @@
-{"id": 74, "obj": "cap36x68", "name": "side", "pose": 3, "config": [0, 0, 160, 0, 3, [0, 0, 3]], "same": false, "state": "c85e6ce3da9882605b57f3d42441c88be5ea997156d79fb51f14c6f29db69525", "hit": "floor/object", "ok": 0, "reason": "penetration limit", "slip": 0.0, "peak": 0.721, "error": null, "time": 1.758999999999917, "peakN": 42.10182358071133, "risk": 1, "phase": "Lift"}

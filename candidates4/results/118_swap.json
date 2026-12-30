@@ -1,1 +1,0 @@
-{"id": 118, "obj": "cap42x76", "name": "swap", "pose": 3, "config": [0, 0, 160, 0, "swap", null], "same": false, "state": "ce16413339551554917b90700a3ac8b282a0ed51c15dbad93f3e996f22d91a5a", "hit": "floor/object", "ok": 0, "reason": "penetration limit", "slip": 0.0, "peak": 1.102, "error": null, "time": 1.7989999999999127, "peakN": 25.52442739039018, "risk": 1, "phase": "Lift"}

@@ -1,1 +1,0 @@
-{"id": 35, "obj": "oval60x46x38", "name": "cross", "pose": 15, "config": [0, 0, 160, 0, 15, null], "same": false, "state": "58bf0e294966c050345f321b946a11446265ab13b858b33fc490cedca4dc237c", "hit": "floor/object", "ok": 0, "reason": "penetration limit", "slip": 0.0, "peak": 0.516, "error": null, "time": 1.958999999999895, "peakN": 35.317558727688166, "risk": 1, "phase": "Lift"}

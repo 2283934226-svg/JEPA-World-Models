@@ -1,1 +1,0 @@
-{"id": 32, "obj": "oval60x46x38", "name": "support", "pose": 19, "config": [80, 0, 180, 0.055, null, null], "same": true, "state": "6b0f5ac28bb9048ada919c243eed4abe8a42a82700e0ad1855c44bcd18daf794", "hit": "", "ok": 0, "reason": "penetration limit", "slip": 0.0, "peak": 0.663, "error": null, "time": 5.780000000000265, "peakN": 85.91653614145332, "risk": 1, "phase": "Settle"}

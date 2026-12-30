@@ -1,1 +1,0 @@
-{"id": 32, "obj": "oval60x46x38", "name": "ease", "pose": 19, "config": [0, 0, 180, -0.06, null, null], "same": true, "state": "6b0f5ac28bb9048ada919c243eed4abe8a42a82700e0ad1855c44bcd18daf794", "hit": "", "ok": 0, "reason": "penetration limit", "slip": 0.0, "peak": 0.701, "error": null, "time": 5.687000000000234, "peakN": 82.78808139659427, "risk": 1, "phase": "Settle"}

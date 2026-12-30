@@ -1,1 +1,0 @@
-{"id": 110, "obj": "cap42x76", "name": "ease", "pose": 3, "config": [0, 0, 180, -0.06, null, null], "same": true, "state": "3f409135f524e7a2956e61881c621e7c37b5ac43b8487ef553f0916e22a49f2a", "hit": "floor/object", "ok": 0, "reason": "penetration limit", "slip": 0.0, "peak": 0.789, "error": null, "time": 1.8359999999999086, "peakN": 25.454109777989736, "risk": 1, "phase": "Lift"}

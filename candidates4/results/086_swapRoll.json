@@ -1,1 +1,0 @@
-{"id": 86, "obj": "cap36x68", "name": "swapRoll", "pose": 3, "config": [0, 5, 160, 0, "swap", null], "same": false, "state": "d46eb8e7ecc44d9385e660117969c595c4f8db9aefd30e5db62472aa82ff69ca", "hit": "floor/object", "ok": 0, "reason": "penetration limit", "slip": 0.0, "peak": 0.535, "error": null, "time": 1.7729999999999155, "peakN": 67.54716832641017, "risk": 1, "phase": "Lift"}

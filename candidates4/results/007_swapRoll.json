@@ -1,1 +1,0 @@
-{"id": 7, "obj": "oval42x56x36", "name": "swapRoll", "pose": 19, "config": [0, 5, 160, 0, "swap", null], "same": false, "state": "c1d031f19c4988e7a10bb25a7519b49f4b8206a45441197364bb0b753e79c6a5", "hit": "", "ok": 1, "reason": "verified", "slip": 1.58, "peak": 0.124, "error": 14.34, "time": 4.890999999999968, "peakN": 53.464661427742215, "risk": 0, "phase": ""}

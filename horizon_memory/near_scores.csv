@@ -1,9 +1,0 @@
-group,mode,near_wins,full_wins,first,second,N,gained,lost,delta_pp,low,high,p_unadjusted
-all,jepa_both,103,85,near,full,216,29,11,8.33,-4.63,20.83,0.3125
-curved,jepa_both,15,11,near,full,108,5,1,3.7,0.0,11.11,1.0
-all,jepa_multi,106,102,near,full,216,21,17,1.85,-6.94,11.57,0.9375
-curved,jepa_multi,16,17,near,full,108,3,4,-0.93,-2.78,0.0,1.0
-all,mlp_both,104,89,near,full,216,26,11,6.94,-1.39,16.67,0.3125
-curved,mlp_both,17,8,near,full,108,10,1,8.33,0.0,25.0,1.0
-all,mlp_multi,105,95,near,full,216,25,15,4.63,-6.48,18.06,0.6875
-curved,mlp_multi,15,10,near,full,108,7,2,4.63,-2.78,16.67,1.0

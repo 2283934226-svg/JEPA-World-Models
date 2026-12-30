@@ -1,1 +1,0 @@
-{"id": 109, "obj": "cap42x76", "name": "rotate", "pose": 3, "config": [0, 0, 160, 0, 3, [3, -3, 0]], "same": false, "state": "39034bfa8edc84d0574b9e7a79b5eb127c6c159ed8d987ca12d78cca942c3aa5", "hit": "floor/object", "ok": 0, "reason": "penetration limit", "slip": 0.0, "peak": 0.727, "error": null, "time": 1.776999999999915, "peakN": 21.819899618204595, "risk": 1, "phase": "Lift"}

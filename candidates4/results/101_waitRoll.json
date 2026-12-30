@@ -1,1 +1,0 @@
-{"id": 101, "obj": "cap40x64", "name": "waitRoll", "pose": 19, "config": [80, 5, 160, 0, null, null], "same": true, "state": "a214abc839077d64ca9c4dc08464831bba6beb36a28b9782805388a95b39f3bc", "hit": "", "ok": 0, "reason": "hold criteria", "slip": 0.0, "peak": 0.41, "error": 251.7, "time": 5.870000000000295, "peakN": 24.969643956580768, "risk": 0, "phase": ""}
