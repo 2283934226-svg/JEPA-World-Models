@@ -1,0 +1,60 @@
+from pathlib import Path
+import cv2 as c, numpy as np, json,time,sys,subprocess
+root=Path(__file__).resolve().parent
+win='JEPA | Experiment 4B - MuJoCo | Q close'
+record='record' in sys.argv
+if record:
+ pipe=subprocess.Popen('gst-launch-1.0 -q fdsrc ! rawvideoparse format=bgr width=1080 height=650 framerate=30/1 ! videoconvert ! vp8enc deadline=1 threads=3 target-bitrate=2000000 ! webmmux ! filesink location=experiment4b.webm'.split(),stdin=subprocess.PIPE)
+else:
+ c.namedWindow(win,c.WINDOW_NORMAL);c.resizeWindow(win,1080,650);c.moveWindow(win,40,50)
+white=(244,240,225);mint=(185,224,68);gold=(60,174,255);muted=(176,154,131)
+def label(s,x,y,col=white,sz=.63):
+ c.putText(im,str(s),(x,y),0,sz,col,1,c.LINE_AA)
+def line(x,y,u,v,col=muted,w=1):c.line(im,(x,y),(u,v),col,w,c.LINE_AA)
+start=None;frame=0
+while True:
+ im=np.full((650,1080,3),(36,27,17),np.uint8)
+ label('04B   /   ACTIVE FORCE SELECTION',32,44,mint,.95)
+ label('MuJoCo    /    twin sliders',740,43)
+ status=json.loads((root/'progress.json').read_text()) if (root/'progress.json').exists() else {}
+ rows=status.get('rows',[])
+ label(status.get('msg','Matching the two 160 ms histories  |  preparing experiment'),32,89)
+ line(32,112,1045,112)
+ label('MODEL      SEED      FORCE     GAP',30,156,muted,.58)
+ done=len(rows)==9
+ if done and start is None:start=time.monotonic()
+ elapsed=(frame/30 if record else time.monotonic()-start) if done else 0
+ idx=int(elapsed/5)%9 if done else len(rows)-1
+ for i,r in enumerate(rows):
+    y=201+39*i
+    if i==idx:c.rectangle(im,(21,y-25),(397,y+9),(82,65,34),-1)
+    for s,x in [(r['model'],32),(r['seed'],141),(f"{r['force']:.3f}",233),(f"{r['gap']:.2f}",324)]:label(s,x,y,mint if i==idx else white,.59)
+ line(412,134,412,566)
+ if rows:
+    r=rows[idx];k=min(320,int((elapsed%5)*80)) if done else 320
+    label(f"{r['model']}  /  {r['seed']}     REPLAY    {k} ms",444,155)
+    label('A    1.2 kg',444,202,mint);label('B    2.0 kg',744,202,gold)
+    label('OFFSETS FROM UNCHANGED FORCE   /   mm',445,256,muted,.56)
+    for y in [300,390,480]:line(474,y,1024,y,(73,63,48))
+    line(749,277,749,495)
+    for sign,y in [(20,304),(0,394),(-20,484)]:label(sign,430,y,muted,.48)
+    for key,col in [('b',gold),('a',mint)]:
+        pts=np.array([[474+j*550//320,390-round(v*4.5)] for j,v in enumerate(r[key][:k+1])],np.int32)
+        c.polylines(im,[pts],False,col,3,c.LINE_AA);c.circle(im,tuple(pts[-1]),6,col,-1)
+    label('0',470,518);label('160 ms',712,518);label('320 ms',952,518)
+    label(f"Force {2.943 if k<=160 else r['force']:.3f} N     |     Gap {abs(r['a'][k]-r['b'][k]):.3f} mm",450,563,mint,.73)
+ else:
+    label('HISTORY   /   2.943 N for 160 ms',451,192)
+    label('A    1.2 kg    friction 0.20',451,253,mint)
+    label('B    2.0 kg    friction 0.10',451,303,gold)
+    label('Identical motion before intervention',451,364)
+    label('Candidates: 1 to 5 N + unchanged force',451,418,muted)
+    label('Seeds     2701     2702     2703',451,466,muted)
+ line(32,590,1045,590);label('Force in N   /   final gap in mm   /   A and B labels hidden from models',32,626,muted,.56)
+ if record:
+    pipe.stdin.write(im.tobytes());frame+=1
+    if frame>=1350:pipe.stdin.close();pipe.wait();break
+ else:
+    label('Q  close',957,626)
+    c.imshow(win,im)
+    if c.waitKey(30) in [27,113] or c.getWindowProperty(win,c.WND_PROP_VISIBLE)<1:break
