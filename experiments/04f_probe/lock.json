@@ -1,0 +1,52 @@
+{
+  "created": "2026-12-31T02:11:59.298553+00:00",
+  "commit": "1337a704bdb6e4b96dcf8ab8faf75fa7d9e556bf",
+  "plan": {
+    "groups": 600,
+    "version": [
+      "3.10.12",
+      "2.2.6",
+      "2.7.1+cpu",
+      "3.3.7"
+    ],
+    "sha256": {
+      "../../research/04F-protocol.md": "c17fe44d758dc8ab638d1b27d993cc6ec78d8be9680bdc37dd65741e6ac82fac",
+      "RUN.md": "ecd51424d2cd1adc96550dad1854b7c2e6788045277b0a28588513490eadefe6",
+      "models.py": "cfe630b8b118753f146ebde8223ea6bed242da1abbfabe2e2cdbf8c621f69851",
+      "physics.py": "44191dd661d210209cd4cfc350681d0c2e5d67568c93a5746b258f18a528fd68",
+      "predict.py": "1e83622cb33d4d28135f628b73eb4526ebde0afda61cb2ca6f5cbbd5bd2c491b",
+      "score.py": "5cc8094bd0b13172acd13fcc6309f4e151753e9441bddc83801c257ffb9dc409",
+      "lock.py": "3f3374e890b9217a0908288e391e66550d081353a35fcb8af30d0ad788b52061",
+      "train/obs.npz": "160e8030b6e5161343aa386e64af6f6a77b2ace506d50d4fdafa0b738d77e805",
+      "train/raw.npz": "776ec6b33af4ac3dc22163acb3d3832991b57f8a49a1bb0aa01dc6d4ffd081a1",
+      "train/truth.npz": "4c4f96106b837cdf6595ec7aaddce4ee2155e43029dd527a27faffec33fcc381",
+      "weights/GRU-JEPA_2701.pt": "413e21edc54aadbffb99d335b264e2675e9ed7620f6078b9284dbd2f149bdd45",
+      "weights/GRU-JEPA_2702.pt": "939fef83f920d777f1dadab39b1fd33e07b366f8de24d904ff03954979a347d2",
+      "weights/GRU-JEPA_2703.pt": "e1db7ed78218d15cd61d6df3d581421ce355255cfacb5398f82d9e7515a70b84",
+      "weights/GRU_2701.pt": "5f0b5f5df4365751d9c594ea407cf5b3670f020470ec9b79accd937277f5b3f2",
+      "weights/GRU_2702.pt": "62a465488ab0765932a7747ef4b5869e8072152fea934a1803ace32c67715412",
+      "weights/GRU_2703.pt": "7feda72398de5627e583797a4898c0db99d36074ec338bbeb62b34668170e11e",
+      "weights/MLP-JEPA_2701.pt": "700013e5c667130692bb70f5cfb5ac680b4af22cec71507004db9ff608b9c87e",
+      "weights/MLP-JEPA_2702.pt": "0a8799a785ba40e03d27d3d959855870fa864b2592c67be78c501df139a1d076",
+      "weights/MLP-JEPA_2703.pt": "d7d223adbdbe97a51f4a860e62f1bfa842146627a1c31a5eea6870cedd34d667",
+      "weights/MLP_2701.pt": "f4fe7dbd8ef1439603473e3ad5dab127a07d70285b3579ecf979c1d76ef0ae86",
+      "weights/MLP_2702.pt": "d36692348616d5eda82487f2cdfbc504dec15d5f1f8af97f7b156e62d69983bf",
+      "weights/MLP_2703.pt": "e650be03d6b2bdd9b66fd7141269b51446418639f2a6ebf2175f210ec5692e2f",
+      "weights/audit.json": "cdb1008a05b8605033b04aad86eca44e57530289e8c3a42cd3404b1bd35204c1",
+      "dev/cases.npz": "10473aa5114ab610167dc8124176ee6e5c246a1813b0d25cd0e8c0807552b40f",
+      "dev/effects.csv": "06a800c7e46ee4e7fd321b46213cc9215e35979e234439e32ca0b56b8d7dfb56",
+      "dev/obs.npz": "ac23cfe2bf7cd02e418e89d24d7833469f90caf25dd26e2f9da9010d766ccec6",
+      "dev/pilot.json": "a5cea41d83742c2bff607a302d8524626a8940413185d6ac0ad20947b53e4598",
+      "dev/raw.npz": "4eac4cc9d23d301b197dd01af98f3c28e80d8717afcf33cac649b58f7cd96f67",
+      "dev/result.json": "85a0221c914c7c33a81f1942ae4eeef1b9c7bd73e9ce5990d3960e8dc5facba2",
+      "dev/scores.csv": "499209d6f636c79e1680f2c3cb575c1bd816427a1cc15cb58ef70057bc8692cf",
+      "dev/truth.npz": "754ec3156159d93f11d5e6335f762ec5ae8eee677337249d146e13f990fcb311"
+    },
+    "seed": 42112,
+    "noise": 42122,
+    "bootstrap": 42130,
+    "primary": "GRU-JEPA H-P",
+    "min_gain_mm": 0.05,
+    "secondary": "GRU incremental only if H1 and mask check pass"
+  }
+}
