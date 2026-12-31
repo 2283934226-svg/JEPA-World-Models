@@ -1,0 +1,19 @@
+{
+  "conflicts": 59,
+  "floor_mm": 0.16200193879009184,
+  "H_signal_quartiles": [
+    0.0,
+    0.0,
+    8.038873388460929e-14
+  ],
+  "H_identical": 0.875,
+  "H_privileged_mm": 0.16200193879009184,
+  "P_signal_quartiles": [
+    2.295451760453443,
+    3.710946179730084,
+    6.21075301470097
+  ],
+  "P_identical": 0.0,
+  "P_privileged_mm": 0.006260140932410423,
+  "pass": true
+}
