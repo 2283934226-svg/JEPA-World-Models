@@ -1,0 +1,2 @@
+conflict transition counts Counter({(np.False_, np.False_): 137, (np.True_, np.False_): 53, (np.True_, np.True_): 6, (np.False_, np.True_): 4})
+OK 66 paired loss and utility arrays independently verified

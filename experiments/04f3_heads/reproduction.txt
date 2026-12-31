@@ -1,0 +1,236 @@
++ set -eu
++ py=/home/user/桌面/jepa+omnihand3/hand-test/env/bin/python
++ export OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1
++ OPENBLAS_NUM_THREADS=1
++ MKL_NUM_THREADS=1
++ OMP_NUM_THREADS=1
++ sha256sum -c plan.sha256
+DESIGN.md: 成功
+limit.py: 成功
+heads_v1.py: 成功
+heads.py: 成功
+analyse.py: 成功
++ sha256sum -c results.sha256
+DESIGN.md: 成功
+README.md: 成功
+analyse.py: 成功
+heads.py: 成功
+heads_v1.py: 成功
+limit.py: 成功
+plot.py: 成功
+replay.py: 成功
+verify.py: 成功
+watch.py: 成功
+GRU-JEPA_2701.json: 成功
+GRU-JEPA_2702.json: 成功
+GRU-JEPA_2703.json: 成功
+GRU_2701.json: 成功
+GRU_2702.json: 成功
+GRU_2703.json: 成功
+MLP-JEPA_2701.json: 成功
+MLP-JEPA_2702.json: 成功
+MLP-JEPA_2703.json: 成功
+MLP_2701.json: 成功
+MLP_2702.json: 成功
+MLP_2703.json: 成功
+audit.json: 成功
+limit.json: 成功
+mechanics.npz: 成功
+paired.npz: 成功
+effects.csv: 成功
+mechanical_scores.csv: 成功
+physics.csv: 成功
+physics_effects.csv: 成功
+physics_pairs.csv: 成功
+seeds.csv: 成功
+summary.csv: 成功
+heads.log: 成功
+limit.log: 成功
+rescore.log: 成功
+verify.log: 成功
+plan.sha256: 成功
+scores/10NN_2701.npy: 成功
+scores/10NN_2702.npy: 成功
+scores/10NN_2703.npy: 成功
+scores/GRU-JEPA_2701.npy: 成功
+scores/GRU-JEPA_2702.npy: 成功
+scores/GRU-JEPA_2703.npy: 成功
+scores/GRU_2701.npy: 成功
+scores/GRU_2702.npy: 成功
+scores/GRU_2703.npy: 成功
+scores/MLP-JEPA_2701.npy: 成功
+scores/MLP-JEPA_2702.npy: 成功
+scores/MLP-JEPA_2703.npy: 成功
+scores/MLP_2701.npy: 成功
+scores/MLP_2702.npy: 成功
+scores/MLP_2703.npy: 成功
+weights/GRU-JEPA_2701.pt: 成功
+weights/GRU-JEPA_2702.pt: 成功
+weights/GRU-JEPA_2703.pt: 成功
+weights/GRU_2701.pt: 成功
+weights/GRU_2702.pt: 成功
+weights/GRU_2703.pt: 成功
+weights/MLP-JEPA_2701.pt: 成功
+weights/MLP-JEPA_2702.pt: 成功
+weights/MLP-JEPA_2703.pt: 成功
+weights/MLP_2701.pt: 成功
+weights/MLP_2702.pt: 成功
+weights/MLP_2703.pt: 成功
+results.png: 成功
+replay.html: 成功
++ /home/user/桌面/jepa+omnihand3/hand-test/env/bin/python verify.py
+conflict transition counts Counter({(np.False_, np.False_): 137, (np.True_, np.False_): 53, (np.True_, np.True_): 6, (np.False_, np.True_): 4})
+OK 66 paired loss and utility arrays independently verified
+++ mktemp -d ../04f3_replay.XXXXXXXX
++ out=../04f3_replay.65kLc1fn
++ cp analyse.py heads.py heads_v1.py limit.py plot.py replay.py verify.py watch.py ../04f3_replay.65kLc1fn/
++ cd ../04f3_replay.65kLc1fn
++ /home/user/桌面/jepa+omnihand3/hand-test/env/bin/python limit.py
+1 verified
+5 verified
+10 verified
+15 verified
+20 verified
+25 verified
+30 verified
+35 verified
+40 verified
+45 verified
+50 verified
+55 verified
+60 verified
+65 verified
+70 verified
+75 verified
+80 verified
+85 verified
+90 verified
+95 verified
+100 verified
+105 verified
+110 verified
+115 verified
+120 verified
+125 verified
+130 verified
+135 verified
+140 verified
+145 verified
+150 verified
+155 verified
+160 verified
+165 verified
+170 verified
+175 verified
+180 verified
+185 verified
+190 verified
+195 verified
+200 verified
++ /home/user/桌面/jepa+omnihand3/hand-test/env/bin/python heads.py
+MLP-JEPA_2701 6 [0.11556817 0.0291153  0.01465934]
+MLP_2701 6 [0.01792351 0.02226177 0.01519572]
+GRU_2701 6 [0.01321154 0.01906691 0.01155138]
+MLP-JEPA_2701 12 [0.03125435 0.02113316 0.01204387]
+MLP_2701 12 [0.01101725 0.02019154 0.01140159]
+GRU_2701 12 [0.01040057 0.01805135 0.01039053]
+MLP-JEPA_2701 18 [0.01771707 0.01926092 0.01107765]
+MLP_2701 18 [0.00960469 0.01897696 0.01025359]
+GRU_2701 18 [0.00974284 0.01712801 0.00973074]
+MLP-JEPA_2701 24 [0.0148471  0.01900986 0.01081638]
+MLP_2701 24 [0.00938278 0.01808371 0.00994471]
+GRU_2701 24 [0.00963791 0.01664244 0.00949317]
+MLP-JEPA_2701 30 [0.01330138 0.01874917 0.01062428]
+MLP_2701 30 [0.00933661 0.01711297 0.00976207]
+GRU_2701 30 [0.00954194 0.01608018 0.00929787]
+MLP-JEPA_2701 36 [0.01218746 0.01876394 0.01050887]
+MLP_2701 36 [0.00926132 0.0165532  0.00972788]
+GRU_2701 36 [0.00942667 0.01585309 0.00927151]
+GRU-JEPA_2701 6 [0.10470522 0.02436988 0.01421433]
+MLP_2702 6 [0.02156595 0.02022937 0.01156107]
+MLP-JEPA_2702 6 [0.06608176 0.01998444 0.01080504]
+MLP_2702 12 [0.01154532 0.01799088 0.01062126]
+GRU-JEPA_2701 12 [0.02727261 0.02001558 0.01191306]
+MLP-JEPA_2702 12 [0.01603541 0.0174669  0.01011942]
+MLP_2702 18 [0.01024534 0.01701394 0.01026038]
+GRU-JEPA_2701 18 [0.01544048 0.01888821 0.01096481]
+MLP-JEPA_2702 18 [0.01273864 0.01652798 0.00972926]
+MLP_2702 24 [0.00999122 0.01647207 0.01012135]
+GRU-JEPA_2701 24 [0.01298993 0.01845491 0.01054551]
+MLP-JEPA_2702 24 [0.01205544 0.01622382 0.00955504]
+MLP_2702 30 [0.00989506 0.0159393  0.0100045 ]
+GRU-JEPA_2701 30 [0.01174323 0.01805295 0.01027254]
+MLP-JEPA_2702 30 [0.01156336 0.01612623 0.00935485]
+MLP_2702 36 [0.00980238 0.0156761  0.00986126]
+GRU-JEPA_2701 36 [0.01081088 0.0179545  0.01015228]
+MLP-JEPA_2702 36 [0.01107448 0.01594751 0.00918865]
+GRU_2702 6 [0.03263543 0.03662464 0.01270895]
+GRU-JEPA_2702 6 [0.04809235 0.02408759 0.01294131]
+MLP_2703 6 [0.01549891 0.02106351 0.01300829]
+GRU_2702 12 [0.01434498 0.02502034 0.01136504]
+MLP_2703 12 [0.01122614 0.01968458 0.01144098]
+GRU-JEPA_2702 12 [0.01747618 0.02044911 0.01175606]
+GRU_2702 18 [0.01127911 0.02103795 0.01095813]
+MLP_2703 18 [0.01044791 0.01894923 0.01057391]
+GRU-JEPA_2702 18 [0.01255367 0.01884261 0.01140253]
+GRU_2702 24 [0.01041069 0.01944148 0.0108829 ]
+MLP_2703 24 [0.01033113 0.01865859 0.01023122]
+GRU-JEPA_2702 24 [0.01097694 0.01802051 0.01124721]
+GRU_2702 30 [0.00997943 0.01847005 0.01077329]
+MLP_2703 30 [0.01025166 0.0182062  0.00987717]
+GRU-JEPA_2702 30 [0.01021683 0.0175182  0.01113352]
+GRU_2702 36 [0.00966631 0.01780243 0.01065251]
+MLP_2703 36 [0.01018011 0.0179189  0.00965139]
+GRU-JEPA_2702 36 [0.00968392 0.01691714 0.01092622]
+MLP-JEPA_2703 6 [0.0428436  0.03434321 0.01427032]
+GRU_2703 6 [0.01322666 0.01830146 0.01061623]
+GRU-JEPA_2703 6 [0.03702055 0.03337736 0.01494824]
+MLP-JEPA_2703 12 [0.01358117 0.02399564 0.01180005]
+GRU_2703 12 [0.0108721  0.01701525 0.00981654]
+GRU-JEPA_2703 12 [0.01224749 0.02386348 0.0114255 ]
+MLP-JEPA_2703 18 [0.01161872 0.02101353 0.01109326]
+GRU_2703 18 [0.00998901 0.01611283 0.00931448]
+GRU-JEPA_2703 18 [0.01023951 0.02027624 0.01020663]
+MLP-JEPA_2703 24 [0.01082624 0.02009666 0.01089025]
+GRU_2703 24 [0.00966881 0.01547597 0.00919148]
+MLP-JEPA_2703 30 [0.01050752 0.01952823 0.01066904]
+GRU-JEPA_2703 24 [0.0095781  0.01900377 0.00998319]
+GRU_2703 30 [0.0094359  0.014785   0.00897045]
+MLP-JEPA_2703 36 [0.01034859 0.01914595 0.01051024]
+GRU-JEPA_2703 30 [0.00930056 0.01821388 0.00980723]
+GRU_2703 36 [0.00928501 0.01438285 0.00891004]
+GRU-JEPA_2703 36 [0.00913775 0.01775267 0.00974034]
+MLP_2702 swap error 2.1316282072803006e-14
+GRU_2701 swap error 2.1316282072803006e-14
+MLP_2701 swap error 1.0658141036401503e-14
+MLP-JEPA_2702 swap error 1.4210854715202004e-14
+GRU-JEPA_2701 swap error 1.4210854715202004e-14
+MLP-JEPA_2701 swap error 3.197442310920451e-14
+GRU_2702 swap error 1.0658141036401503e-14
+MLP_2703 swap error 1.7763568394002505e-14
+GRU_2703 swap error 7.771561172376096e-15
+GRU-JEPA_2702 swap error 1.4210854715202004e-14
+MLP-JEPA_2703 swap error 2.1316282072803006e-14
+GRU-JEPA_2703 swap error 4.263256414560601e-14
++ /home/user/桌面/jepa+omnihand3/hand-test/env/bin/python analyse.py
+baseline and scores verified
++ /home/user/桌面/jepa+omnihand3/hand-test/env/bin/python verify.py
+conflict transition counts Counter({(np.False_, np.False_): 137, (np.True_, np.False_): 53, (np.True_, np.True_): 6, (np.False_, np.True_): 4})
+OK 66 paired loss and utility arrays independently verified
++ /home/user/桌面/jepa+omnihand3/hand-test/env/bin/python replay.py
++ python3 plot.py
++ for f in summary effects seeds physics physics_pairs physics_effects mechanical_scores
++ cmp summary.csv ../04f3_replay.65kLc1fn/summary.csv
++ for f in summary effects seeds physics physics_pairs physics_effects mechanical_scores
++ cmp effects.csv ../04f3_replay.65kLc1fn/effects.csv
++ for f in summary effects seeds physics physics_pairs physics_effects mechanical_scores
++ cmp seeds.csv ../04f3_replay.65kLc1fn/seeds.csv
++ for f in summary effects seeds physics physics_pairs physics_effects mechanical_scores
++ cmp physics.csv ../04f3_replay.65kLc1fn/physics.csv
++ for f in summary effects seeds physics physics_pairs physics_effects mechanical_scores
++ cmp physics_pairs.csv ../04f3_replay.65kLc1fn/physics_pairs.csv
++ for f in summary effects seeds physics physics_pairs physics_effects mechanical_scores
++ cmp physics_effects.csv ../04f3_replay.65kLc1fn/physics_effects.csv
++ for f in summary effects seeds physics physics_pairs physics_effects mechanical_scores
++ cmp mechanical_scores.csv ../04f3_replay.65kLc1fn/mechanical_scores.csv
+从头复跑后七份 CSV 逐字节一致，复跑副本现存放在 tmp/reproduction/04f3_replay.65kLc1fn。

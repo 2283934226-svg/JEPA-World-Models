@@ -1,0 +1,86 @@
+{
+  "MLP_2701": {
+    "name": "MLP_2701",
+    "before": "cf1998cf950ead58f0af558ef607c0351872625427a157be6a578c433f94219b",
+    "after": "cf1998cf950ead58f0af558ef607c0351872625427a157be6a578c433f94219b",
+    "batch_data": "fea81eeb2a48e8678ec96a6e5fffb0c5e32cbc619f83c2318ea3511fdaff4dad",
+    "fitted": "0c4e067e815bd1bcab1ec7f7d490bebe4c50bf91940661c969f5103fdb17b89a"
+  },
+  "MLP-JEPA_2701": {
+    "name": "MLP-JEPA_2701",
+    "before": "abb5194f01d8b760b6056165a20a324516387d7ead3b419cf54b74880da10969",
+    "after": "abb5194f01d8b760b6056165a20a324516387d7ead3b419cf54b74880da10969",
+    "batch_data": "fea81eeb2a48e8678ec96a6e5fffb0c5e32cbc619f83c2318ea3511fdaff4dad",
+    "fitted": "a0d407da1a92c00d8b6e171ce6a0e84ea99a7fc539cd902410d0c606f3b8f62e"
+  },
+  "GRU_2701": {
+    "name": "GRU_2701",
+    "before": "fe052df33664415e8780e59761dd8baa3acf82521d310eecd9f52fd075fe0c12",
+    "after": "fe052df33664415e8780e59761dd8baa3acf82521d310eecd9f52fd075fe0c12",
+    "batch_data": "fea81eeb2a48e8678ec96a6e5fffb0c5e32cbc619f83c2318ea3511fdaff4dad",
+    "fitted": "42c0b19896ab0c8e23aefa58366314e9d029221bf6372dd235b5758dcda2d0bb"
+  },
+  "GRU-JEPA_2701": {
+    "name": "GRU-JEPA_2701",
+    "before": "c2dc9dbf3583eb23e303a7f5048fdb3eefd219c7c7707aa8d94a85d2b7eb403f",
+    "after": "c2dc9dbf3583eb23e303a7f5048fdb3eefd219c7c7707aa8d94a85d2b7eb403f",
+    "batch_data": "fea81eeb2a48e8678ec96a6e5fffb0c5e32cbc619f83c2318ea3511fdaff4dad",
+    "fitted": "63113121e06575fb3f8c3fa831119f2d4850c0ef48604e6825d101f381467394"
+  },
+  "MLP_2702": {
+    "name": "MLP_2702",
+    "before": "0e3225e17ce585d3563b24aadcc18a0f60ab123973f6041e887e42af21d134ee",
+    "after": "0e3225e17ce585d3563b24aadcc18a0f60ab123973f6041e887e42af21d134ee",
+    "batch_data": "faca719caed53c8dc1a3e5c8e1d0677d7ea968bcc54ade4b64a1f627b1500c70",
+    "fitted": "6f4828b7698176303365c6048ad091112f10e185609083889e48c2f54a3b5d63"
+  },
+  "MLP-JEPA_2702": {
+    "name": "MLP-JEPA_2702",
+    "before": "c2122c875d65e55cb9d4b2ed87b9b4930eedad6c8a7f9aa8084b097fb73c396d",
+    "after": "c2122c875d65e55cb9d4b2ed87b9b4930eedad6c8a7f9aa8084b097fb73c396d",
+    "batch_data": "faca719caed53c8dc1a3e5c8e1d0677d7ea968bcc54ade4b64a1f627b1500c70",
+    "fitted": "820c8b3411083cb2ae321795a1f8ae6b83b6cdb52f99a3dc1107ee16a5f62959"
+  },
+  "GRU_2702": {
+    "name": "GRU_2702",
+    "before": "9ffd124de771ea02cd73fcc970bd37acaf24510ec259d41108c4709eb6103945",
+    "after": "9ffd124de771ea02cd73fcc970bd37acaf24510ec259d41108c4709eb6103945",
+    "batch_data": "faca719caed53c8dc1a3e5c8e1d0677d7ea968bcc54ade4b64a1f627b1500c70",
+    "fitted": "d7845484356f5fc2e34e450a7e0d17e000dd0842dbafb0fc891a6acbe9d97bb3"
+  },
+  "GRU-JEPA_2702": {
+    "name": "GRU-JEPA_2702",
+    "before": "bdcfed44512b53bb4343f2eff9724112461e33098c7fef9ef94472b2a3f10661",
+    "after": "bdcfed44512b53bb4343f2eff9724112461e33098c7fef9ef94472b2a3f10661",
+    "batch_data": "faca719caed53c8dc1a3e5c8e1d0677d7ea968bcc54ade4b64a1f627b1500c70",
+    "fitted": "3431ad9b8ba32abcd0a627fc9d0445e2d1726509e5f0c044f36ea1a81e5a5b7a"
+  },
+  "MLP_2703": {
+    "name": "MLP_2703",
+    "before": "20b598ef562cde81dc7d5dbc6f10b2176ff39dfd4acc52578b68e8085dd41bc0",
+    "after": "20b598ef562cde81dc7d5dbc6f10b2176ff39dfd4acc52578b68e8085dd41bc0",
+    "batch_data": "de4d3062e153db52e5efb2611c49c966035985a6232a7442acdca46835cdbfe0",
+    "fitted": "adc519d298462e52ab0854e66ade6c30c78776f7864a74ad35a1cafea8a8059f"
+  },
+  "MLP-JEPA_2703": {
+    "name": "MLP-JEPA_2703",
+    "before": "63bcaed3bda3445b7542bbef9f48285765a77b89dbcd9596bdc2e6e9cc718400",
+    "after": "63bcaed3bda3445b7542bbef9f48285765a77b89dbcd9596bdc2e6e9cc718400",
+    "batch_data": "de4d3062e153db52e5efb2611c49c966035985a6232a7442acdca46835cdbfe0",
+    "fitted": "43080cdf7a0bdaef9de096774cfcb9c0240e71f92cd6d43a1997de413886eae7"
+  },
+  "GRU_2703": {
+    "name": "GRU_2703",
+    "before": "6bdde181906176ade831adad61967952985473c433f322d377d114d2d04bf872",
+    "after": "6bdde181906176ade831adad61967952985473c433f322d377d114d2d04bf872",
+    "batch_data": "de4d3062e153db52e5efb2611c49c966035985a6232a7442acdca46835cdbfe0",
+    "fitted": "c2bd6743145b5bf4d0a84cd3b3cae8841ca65b28b7a57115d3270df9a61b0031"
+  },
+  "GRU-JEPA_2703": {
+    "name": "GRU-JEPA_2703",
+    "before": "adb4e6ce8f510f2c3014e411e03fbb18eeb9bb57653aa096f591f3b11f7669d5",
+    "after": "adb4e6ce8f510f2c3014e411e03fbb18eeb9bb57653aa096f591f3b11f7669d5",
+    "batch_data": "de4d3062e153db52e5efb2611c49c966035985a6232a7442acdca46835cdbfe0",
+    "fitted": "b04f46e009ddda84564471fb7069a476a9c18ef2a2990a57ecba719dc53a6daa"
+  }
+}

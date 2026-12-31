@@ -1,5 +1,7 @@
 # 研究设计
 
+[实验总索引与研究逻辑](experiment-map.md) · [导师讨论稿 PDF](../output/pdf/JEPA-research-logic.pdf) · [下一轮设计与结项模板](experiment-template.md)
+
 1. **物理表征与可辨识性**。先确定哪些观测在物理上能区分不同参数，再比较冻结表征的线性读出。当前进度见[实验四](../experiments/04_slider/)。
 2. **反事实推理**。从完全相同的历史分叉不同作用力，记录各分支的真实变化。比较预测差与物理差，同时检验不确定性。对完全相同且缺乏辨识信息的输入，避免以恢复唯一真值作为评价要求。
 3. **泛化与时间尺度**。将未见力序列、未见质量摩擦组合、范围外参数和不同环境分开评估。保留原始状态与视觉观测两条实验路径。
@@ -12,3 +14,23 @@
 ## 4E 更新
 
 [分布外泛化与孪生诊断](../experiments/04e_ood/) 已完成。下一步优先检验短试探动作能否降低相同历史下的歧义，保留等时长不试探对照。
+
+## 4F 固定试探 · 已完成
+
+[短时探测与反事实选力](04F-protocol.md) · [四页讨论稿](../output/pdf/JEPA-4F-protocol.pdf)
+
+[正式结果与复核](../experiments/04f_probe/README.md) · [配对区间](../experiments/04f_probe/test/effects.csv)
+
+600 组孪生场景上，GRU-JEPA 的平均收益为 0.0017 mm，未达到预设的 0.05 mm。按方案不作第二层确认性检验。10 近邻改善 0.0887 mm，提示后续先检查响应输入和候选排序。上方方案及总索引保留设计时的状态。
+
+## 4F-2 新增物理响应与动作排序 · 开发诊断完成
+
+[方案](../experiments/04f2_diagnosis/DESIGN.md) · [三种子结果](../experiments/04f2_diagnosis/README.md) · [讨论稿](../output/pdf/JEPA-4F2-diagnosis.pdf) · [复核与案例](../experiments/04f2_diagnosis/RUN.md)
+
+同组互换试探响应后，按真实世界评分。标准化让 GRU-JEPA 融合层的间距更容易读出，匹配响应的平均收益仍为负。下一步优先检验评分目标，保留独立确认样本。
+
+## 4F-3 冻结表征与独立限位对照 · 开发诊断完成
+
+[结果与复核](../experiments/04f3_heads/README.md) · [方案](../experiments/04f3_heads/DESIGN.md) · [训练与仿真回放](../experiments/04f3_heads/replay.html)
+
+GRU-JEPA 差值头优于直接间距头，但未胜过原头。单独放宽执行限位使两世界最优力冲突从 59/200 降至 10/200。建议下一轮检验模型是否能利用显式限位条件。

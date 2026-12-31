@@ -6,7 +6,23 @@
 
 [实验四 · 水平滑块](experiments/04_slider/) · [研究设计](research/) · [历史研究与实验一至三](https://github.com/2283934226-svg/JEPA-World-Models/tree/background-research)
 
-## 最新结果 · 4E 分布外物理推理
+## 最新结果 · 4F-3 冻结表征与机械限位
+
+[4F-3 实验报告](experiments/04f3_heads/) · [逐种子数据](experiments/04f3_heads/seeds.csv) · [独立限位对照](experiments/04f3_heads/physics.csv) · [训练与仿真回放](experiments/04f3_heads/replay.html)
+
+在 200 组开发场景中，冻结 GRU-JEPA 的融合表征后，差值头比直接间距头降低了 0.4877 mm 的平均选力损失，仍比原头高 0.2670 mm。单独将最终执行的行程上限从 118 mm 放宽到 300 mm，两个世界没有共同最优力的场景由 59 组降到 10 组。模型没有接收新限位信息。
+
+![4F-3 评分头和机械限位对照](experiments/04f3_heads/results.png)
+
+下载回放文件后用浏览器打开，可切换模型、种子、外力与物理世界。复现时先按[运行说明](experiments/04f3_heads/README.md#运行与复核)配置环境，把示例中的 Python 路径替换为自己的解释器路径。两次开发诊断均使用自研 JEPA 辅助目标，未使用官方 Fast-JEPA 权重。
+
+### 上游证据
+
+- [4F 固定试探](experiments/04f_probe/) 在 600 组正式场景中，GRU-JEPA 相对等待的收益为 0.0017 mm，未达到预定目标。
+- [4F-2 新增观测与动作排序](experiments/04f2_diagnosis/) 用孪生世界互换试探响应，检验可解码的间距能否改善选力。[四页讨论稿](output/pdf/JEPA-4F2-diagnosis.pdf)
+- [实验索引与研究逻辑](research/experiment-map.md) · [设计与结项模板](research/experiment-template.md)
+
+## 4E 分布外物理推理
 
 [4E 完整报告与复现](experiments/04e_ood/) · [首批结果](experiments/04e_ood/summary.csv) · [第二批复测](experiments/04e_ood/replication.csv)
 
