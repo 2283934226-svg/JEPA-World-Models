@@ -34,3 +34,15 @@
 [结果与复核](../experiments/04f3_heads/README.md) · [方案](../experiments/04f3_heads/DESIGN.md) · [训练与仿真回放](../experiments/04f3_heads/replay.html)
 
 GRU-JEPA 差值头优于直接间距头，但未胜过原头。单独放宽执行限位使两世界最优力冲突从 59/200 降至 10/200。建议下一轮检验模型是否能利用显式限位条件。
+
+## 4F-4 机械限位与动作效应 · 开发诊断完成
+
+[报告](../experiments/04f4_limits/) · [配对结果](../experiments/04f4_limits/effects.csv) · [回放](../experiments/04f4_limits/replay.html)
+
+在三档未见限位上，GRU-JEPA 的真实、隐藏、错排输入平均选力损失依次为 0.5178、0.8916、1.3317 mm。正确限位对五种方法都有效，同骨干对照尚不支持 JEPA 带来额外收益。外推档只有 9/400 个世界触限，后续应匹配物理难度。
+
+## 4F-5 匹配触限率与最优动作反转率 · 开发诊断完成
+
+[研究报告](../experiments/04f5_match/README.md) · [匹配核查](../experiments/04f5_match/balance.csv) · [交互回放](../experiments/04f5_match/replay.html)
+
+3,200 组新场景，沿用 4F-4 的三种子模型。三档触限率和反转率统一为 33.33%、66.67% 后，GRU 减 GRU-JEPA 的损失差为 −0.0320 mm，三个种子的方向不一致。细分触限动作数并改变配比后差值为 +0.0127 mm，区间跨零。下一步检查触限且反转时最优候选的排序。

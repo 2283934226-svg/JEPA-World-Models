@@ -6,7 +6,23 @@
 
 [实验四 · 水平滑块](experiments/04_slider/) · [研究设计](research/) · [历史研究与实验一至三](https://github.com/2283934226-svg/JEPA-World-Models/tree/background-research)
 
-## 最新结果 · 4F-3 冻结表征与机械限位
+## 最新结果 · 4F-5 匹配触限率与最优动作反转率
+
+[研究报告](experiments/04f5_match/) · [匹配核查](experiments/04f5_match/balance.csv) · [逐种子数据](experiments/04f5_match/seeds.csv) · [配对区间](experiments/04f5_match/effects.csv) · [交互回放](experiments/04f5_match/replay.html)
+
+在 3,200 组新开发场景中，我们沿用 4F-4 的三种子模型，将 128、152、180 mm 三档的触限率统一为 33.33%，最优动作反转率统一为 66.67%。GRU-JEPA 平均比 GRU 多损失 0.0320 mm，三个种子中两次改善、一次变差。主比较没有达到预设的改善标准。
+
+![4F-5 匹配结果和种子差异](experiments/04f5_match/results.png)
+
+下载回放 HTML 后可离线查看同一物理世界中五种方法的选力和真实仿真轨迹。运行环境和复核步骤见[报告](experiments/04f5_match/README.md)。逐次决策与损失已保存在 decisions.npz，逐动作预测缓存可运行 infer5.py 重新生成。
+
+## 4F-4 机械限位与动作效应
+
+[研究报告](experiments/04f4_limits/) · [物理难度](experiments/04f4_limits/physical.csv) · [训练与仿真回放](experiments/04f4_limits/replay.html)
+
+正确的机械限位信息能帮助五种方法选力。但在 180 mm 外推档，只有 9/400 个世界触限。这一发现促成了 4F-5 的难度匹配实验。
+
+## 4F-3 冻结表征与机械限位
 
 [4F-3 实验报告](experiments/04f3_heads/) · [逐种子数据](experiments/04f3_heads/seeds.csv) · [独立限位对照](experiments/04f3_heads/physics.csv) · [训练与仿真回放](experiments/04f3_heads/replay.html)
 

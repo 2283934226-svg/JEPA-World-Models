@@ -1,0 +1,17 @@
+10 sampled groups passed independent contact scan, history pilot and anchor checks
+MLP 2701 OK
+MLP-JEPA 2701 OK
+GRU 2701 OK
+GRU-JEPA 2701 OK
+10NN 2701 OK
+MLP 2702 OK
+MLP-JEPA 2702 OK
+GRU 2702 OK
+GRU-JEPA 2702 OK
+10NN 2702 OK
+MLP 2703 OK
+MLP-JEPA 2703 OK
+GRU 2703 OK
+GRU-JEPA 2703 OK
+10NN 2703 OK
+Verified 450 individual endpoint predictions, all 2,304,000 model choices and losses, all strata means, 2701 direction metrics
