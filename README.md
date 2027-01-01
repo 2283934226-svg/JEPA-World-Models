@@ -6,6 +6,14 @@
 
 [实验四 · 水平滑块](experiments/04_slider/) · [研究设计](research/) · [历史研究与实验一至三](https://github.com/2283934226-svg/JEPA-World-Models/tree/background-research)
 
+在 MuJoCo 中，两块滑块过去的运动完全相同时，模型能否预测换一种外力会发生什么，并选出让两块滑块分得最开的动作？**选力损失**是最优动作与所选动作的真实终点间距之差，越小越好。本系列采用自研 JEPA 模型，未使用官方 Fast-JEPA 权重。
+
+**图表导航**　[4F-6 动作排序](#chart-4f6) · [4F-5 难度匹配](#chart-4f5) · [4F-4 限位信息](#chart-4f4) · [4F-3 冻结表征](#chart-4f3) · [4F-2 响应互换](#chart-4f2) · [4F 固定试探](#chart-4f)
+
+[4E 分布外推理](#chart-4e) · [4D 非线性限位](#chart-4d) · [4C 辅助目标](#chart-4c) · [4B 主动选力](#chart-4b) · [4A 物理表征](#chart-4a)
+
+<a name="chart-4f6"></a>
+
 ## 最新结果 · 4F-6 动作效应预测与决策质量
 
 [分析报告](experiments/04f6_ranking/) · [五种方法汇总](experiments/04f6_ranking/summary.csv) · [逐种子与分层结果](experiments/04f6_ranking/scores.csv) · [配对区间](experiments/04f6_ranking/effects.csv) · [交互案例](experiments/04f6_ranking/explore.html)
@@ -15,6 +23,8 @@
 GRU-JEPA 的总损失有 75.53% 来自选中真实排名第三或更低的动作。下载交互页后可离线切换 36 个案例和五种方法，对照十种外力的预测间距与 MuJoCo 真值。
 
 ![4F-6 动作排序与选力损失分解](experiments/04f6_ranking/results.png)
+
+<a name="chart-4f5"></a>
 
 ## 4F-5 匹配触限率与最优动作反转率
 
@@ -26,11 +36,17 @@ GRU-JEPA 的总损失有 75.53% 来自选中真实排名第三或更低的动作
 
 下载回放 HTML 后可离线查看同一物理世界中五种方法的选力和真实仿真轨迹。运行环境和复核步骤见[报告](experiments/04f5_match/README.md)。逐次决策与损失已保存在 decisions.npz，逐动作预测缓存可运行 infer5.py 重新生成。
 
+<a name="chart-4f4"></a>
+
 ## 4F-4 机械限位与动作效应
 
-[研究报告](experiments/04f4_limits/) · [物理难度](experiments/04f4_limits/physical.csv) · [训练与仿真回放](experiments/04f4_limits/replay.html)
+[研究报告](experiments/04f4_limits/) · [五种方法汇总](experiments/04f4_limits/summary.csv) · [逐种子数据](experiments/04f4_limits/seeds.csv) · [物理难度](experiments/04f4_limits/physical.csv) · [训练与仿真回放](experiments/04f4_limits/replay.html)
 
-正确的机械限位信息能帮助五种方法选力。但在 180 mm 外推档，只有 9/400 个世界触限。这一发现促成了 4F-5 的难度匹配实验。
+在训练未见的三档限位上，GRU-JEPA 得到正确限位时，平均选力损失为 0.5178 mm。隐藏限位时为 0.8916 mm，打乱限位时为 1.3317 mm。五种方法都受益于正确的限位信息。但在 180 mm 外推档，只有 9/400 个世界触限，因此 4F-5 进一步匹配了物理难度。
+
+![4F-4 五种方法在真实、隐藏和错排限位下的选力损失及动作效应](experiments/04f4_limits/results.png)
+
+<a name="chart-4f3"></a>
 
 ## 4F-3 冻结表征与机械限位
 
@@ -40,13 +56,29 @@ GRU-JEPA 的总损失有 75.53% 来自选中真实排名第三或更低的动作
 
 ![4F-3 评分头和机械限位对照](experiments/04f3_heads/results.png)
 
-下载回放文件后用浏览器打开，可切换模型、种子、外力与物理世界。复现时先按[运行说明](experiments/04f3_heads/README.md#运行与复核)配置环境，把示例中的 Python 路径替换为自己的解释器路径。两次开发诊断均使用自研 JEPA 辅助目标，未使用官方 Fast-JEPA 权重。
+下载回放文件后用浏览器打开，可切换模型、种子、外力与物理世界。复现时先按[运行说明](experiments/04f3_heads/README.md#运行与复核)配置环境，把示例中的 Python 路径替换为自己的解释器路径。
 
-### 上游证据
+<a name="chart-4f2"></a>
 
-- [4F 固定试探](experiments/04f_probe/) 在 600 组正式场景中，GRU-JEPA 相对等待的收益为 0.0017 mm，未达到预定目标。
-- [4F-2 新增观测与动作排序](experiments/04f2_diagnosis/) 用孪生世界互换试探响应，检验可解码的间距能否改善选力。[四页讨论稿](output/pdf/JEPA-4F2-diagnosis.pdf)
-- [实验索引与研究逻辑](research/experiment-map.md) · [设计与结项模板](research/experiment-template.md)
+## 4F-2 互换试探响应，检验信息价值
+
+[研究报告](experiments/04f2_diagnosis/) · [五种方法汇总](experiments/04f2_diagnosis/summary.csv) · [逐种子数据](experiments/04f2_diagnosis/seeds.csv) · [线性探针](experiments/04f2_diagnosis/probe.csv) · [四页讨论稿](output/pdf/JEPA-4F2-diagnosis.pdf)
+
+在 200 组开发场景中，保持动作和运动历史不变，只互换两个世界的试探响应。输入标准化后，给 GRU-JEPA 正确响应时，平均选力损失比互换响应时高 0.0346 mm。相同条件下，十近邻（10NN）的损失降低了 0.1519 mm。
+
+![4F-2 五种方法的选力损失与响应匹配收益，十近邻的平均收益为正](research/figures/4f2.png)
+
+<a name="chart-4f"></a>
+
+## 4F 短时试探与等时等待
+
+[研究报告](experiments/04f_probe/) · [实验方案](research/04F-protocol.md) · [五种方法汇总](experiments/04f_probe/summary.csv) · [执行与复核](experiments/04f_probe/RUN.md)
+
+在 600 组正式评估场景中，先改变外力试探 60 ms，相比等时等待，GRU-JEPA 的平均选力损失仅降低 0.0017 mm。场景配对 95% 区间为 [−0.0086, +0.0117] mm，低于预定的 0.05 mm 改善目标。
+
+![4F 固定试探相对等时等待的选力收益和动作切换率](experiments/04f_probe/comparison.png)
+
+<a name="chart-4e"></a>
 
 ## 4E 分布外物理推理
 
@@ -56,17 +88,47 @@ GRU-JEPA 的总损失有 75.53% 来自选中真实排名第三或更低的动作
 
 ![分布外选力对照](experiments/04e_ood/results.png)
 
-[4B 主动选力](experiments/04b_active/) · [4C 骨干与辅助目标](experiments/04c_factorial/) · [4D 非线性限位](experiments/04d_nonlinear/)
+<a name="chart-4d"></a>
+
+## 4D 非线性运动与机械限位
+
+[研究报告](experiments/04d_nonlinear/) · [逐种子数据](experiments/04d_nonlinear/scores.csv) · [规则与近邻对照](experiments/04d_nonlinear/policies.csv) · [配对区间](experiments/04d_nonlinear/effects.csv)
+
+在 120 对留出滑块上，固定 5 N 在关闭限位时命中最优动作 102 次，加入 118 mm 软限位后只命中 50 次。4B 中始终最优的最大力变化规则，在这里命中 48 次。
+
+![4D 机械限位下固定外力、近邻和学习模型的选力对照](experiments/04d_nonlinear/results.png)
+
+<a name="chart-4c"></a>
+
+## 4C JEPA 辅助目标的独立贡献
+
+[研究报告](experiments/04c_factorial/) · [逐种子数据](experiments/04c_factorial/scores.csv) · [配对区间](experiments/04c_factorial/effects.csv)
+
+分别在 MLP 和 GRU 上加入 JEPA 辅助目标，同一骨干共享初始化和样本顺序。GRU 的最优动作命中率平均提高 1.11 个百分点，位移差的平均绝对误差也增加了 0.0480 mm。命中率提高并不保证预测更准确。
+
+![4C 加入 JEPA 后两种骨干的命中率变化和位移差预测误差变化](research/figures/4c.png)
+
+<a name="chart-4b"></a>
+
+## 4B 从相同运动历史中主动选力
+
+[研究报告](experiments/04b_active/) · [逐种子数据](experiments/04b_active/scores.csv) · [选力记录](experiments/04b_active/decisions.csv) · [候选动作预测](experiments/04b_active/predictions.csv)
+
+在 120 对留出滑块上，选择与初始外力相差最大的候选力，120 次全部命中最优动作。固定 5 N 只命中 69 次。简单的力差规则就能完成这项任务，因此仅凭高命中率还无法判断模型是否学到了质量和摩擦。
+
+![4B 三种网络和三种规则的最优外力命中率与平均分离间距](research/figures/4b.png)
+
+<a name="chart-4a"></a>
 
 ## 4A 物理表征
 
-给定不同长度的运动历史，模型能读出多少质量和摩擦信息？当两组物理参数产生同一段轨迹时，什么样的干预能让它们显现出差异？
+[研究报告](experiments/04_slider/) · [三种子结果](experiments/04_slider/summary.csv) · [匹配轨迹物理对照](experiments/04_slider/matched_control.csv)
 
-实验四首轮使用 MuJoCo 的一维滑块和精确位置序列，比较外力可见与隐藏两种条件。用相同的线性探针读取冻结编码器的表征。仅留出外力序列，物理参数组合在训练阶段出现过。
+用线性探针从冻结表征中读出质量和摩擦。外力可见时，JEPA 的质量平均绝对误差从单帧的 0.433 kg 降至 4 帧的 0.302 kg，增加到 16 帧后回升至 0.336 kg。本轮只留出外力序列，训练中已出现相同的质量和摩擦组合。
 
-![质量和摩擦读出误差](experiments/04_slider/history.png)
+![4A 不同历史长度和外力可见条件下的质量、摩擦读出误差](experiments/04_slider/history.png)
 
-[三种子结果](experiments/04_slider/summary.csv) · [匹配轨迹物理对照](experiments/04_slider/matched_control.csv)
+[实验索引与研究逻辑](research/experiment-map.md) · [设计与结项模板](research/experiment-template.md) · [4B、4C、4F-2 绘图脚本](research/figures/plot.py)
 
 ## 历史资料
 
