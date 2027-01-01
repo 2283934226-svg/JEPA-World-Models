@@ -1,0 +1,28 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4F-6 · 动作排序诊断</title>
+<style>
+*{box-sizing:border-box}body{background:#edf3f5;color:#17344c;max-width:1020px;margin:25px auto;padding:0 18px;font:16px/1.65 system-ui}h1{font-size:27px;margin:0 0 14px}small,p{color:#456074}select{color:inherit;font:inherit;padding:4px 8px;border-radius:6px;background:white;border:1px solid #b1c3cf}section{background:white;border-radius:12px;padding:18px;margin:12px 0}#controls{display:flex;gap:10px;flex-wrap:wrap}table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px solid #dce6ed;text-align:right;white-space:nowrap;padding:4px 10px}td:first-child,th:first-child{text-align:left}b{color:#00766a}i{display:block;height:7px;border-radius:3px;margin:1px 0 2px 0}#story{margin-top:12px}#meta{margin-bottom:8px}small{font-size:14px}#bars{width:32%}
+</style>
+<small>JEPA WORLD MODELS　 /　4F-6　·　MuJoCo 开发集</small>
+<h1>前两名排对了，为什么还会选错？</h1>
+<section><div id="controls">
+<select id="seed"><option>2701</option><option>2702</option><option>2703</option></select>
+<select id="zone"><option value="active">前二触限</option><option value="near">距限位 2 mm 内</option><option value="far">远离限位</option></select>
+<select id="type"><option value="C">C　前二正确，其他动作胜出</option><option value="B">B　前二颠倒，选第三名或以后</option><option value="A">A　选第二名</option><option value="win">选第一名</option></select>
+<select id="model"><option>MLP</option><option>MLP-JEPA</option><option>GRU</option><option selected>GRU-JEPA</option><option>10NN</option></select>
+</div><small>案例类型由 GRU-JEPA 的结果决定。切换模型时保留案例，每类使用按组号、限位、世界和测量顺序遇到的首个匹配样本。</small>
+<div id="story"></div></section>
+<section><div id="meta"></div><div style="overflow:auto"><table><thead><tr><th>真值排名</th><th>力 N</th><th>触限</th><th>真实间距</th><th>预测间距</th><th id="bars"><b>真值</b> ／ <span style="color:#b8562f">预测</span>　mm</th><th>预测排名</th></tr></thead><tbody id="rows"></tbody></table></div><p id="eq"></p><small>间距越大越好。高亮行为模型的选择，触限按实际约束激活记录。表内显示值有四舍五入，排名使用原始精度。案例用于解释机制，不能估计发生频率。</small></section>
+<script>
+const D=DATA_HERE,E=id=>document.getElementById(id),fmt=n=>n.toFixed(4)
+function render(){
+ const a=D.data.find(r=>r.seed==E('seed').value&&r.zone==E('zone').value&&r.case==E('type').value)
+ const m=E('model').value,p=a.scores[D.models.indexOf(m)],g=a.truth,sort=x=>x.map((_,i)=>i).sort((u,v)=>x[v]-x[u]||a.f[u]-a.f[v]),real=sort(g),rank=sort(p),[u,v]=real,c=rank[0],d=g[u]-g[v],err=(p[v]-g[v])-(p[u]-g[u]),scale=Math.max(...g,...p)
+ E('story').innerHTML='<b>'+m+'</b>　前两名'+(rank.indexOf(u)<rank.indexOf(v)?'顺序正确':'顺序颠倒')+'，选中真实第 '+(real.indexOf(c)+1)+' 名。实际损失 <b>'+fmt(g[u]-g[c])+' mm</b>。'
+ E('meta').textContent='第 '+a.group+' 组　世界 '+a.world+'　限位 '+a.limit+' mm　第 '+a.draw+' 次测量'
+ E('rows').innerHTML=real.map((i,r)=>'<tr style="background:'+(i===c?'#ffefdf':'white')+'"><td>'+(r+1)+(i===c?'　已选':'')+'</td><td>'+fmt(a.f[i])+'</td><td>'+(a.hit[i]?'是':'否')+'</td><td>'+fmt(g[i])+'</td><td>'+fmt(p[i])+'</td><td><i style="background:#008378;width:'+g[i]*100/scale+'%"></i><i style="background:#c96337;width:'+p[i]*100/scale+'%"></i></td><td>'+(rank.indexOf(i)+1)+'</td></tr>').join('')
+ E('eq').textContent='真实第一名领先 '+fmt(d)+' mm。第二名相对第一名被多估 '+fmt(err)+' mm（负值表示少估），预测领先量为 '+fmt(p[u]-p[v])+' mm。'
+}
+for(const id of ['seed','zone','type','model'])E(id).onchange=render
+render()
+</script></html>

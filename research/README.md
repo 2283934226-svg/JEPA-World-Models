@@ -46,3 +46,9 @@ GRU-JEPA 差值头优于直接间距头，但未胜过原头。单独放宽执�
 [研究报告](../experiments/04f5_match/README.md) · [匹配核查](../experiments/04f5_match/balance.csv) · [交互回放](../experiments/04f5_match/replay.html)
 
 3,200 组新场景，沿用 4F-4 的三种子模型。三档触限率和反转率统一为 33.33%、66.67% 后，GRU 减 GRU-JEPA 的损失差为 −0.0320 mm，三个种子的方向不一致。细分触限动作数并改变配比后差值为 +0.0127 mm，区间跨零。下一步检查触限且反转时最优候选的排序。
+
+## 4F-6 动作效应预测与决策质量 · 开发集二次分析完成
+
+[分析报告](../experiments/04f6_ranking/README.md) · [配对区间](../experiments/04f6_ranking/effects.csv) · [交互案例](../experiments/04f6_ranking/explore.html)
+
+沿用 4F-5 的冻结预测。GRU 加入 JEPA 后，前两名排序准确率在三个种子上均下降，平均下降 2.71 个百分点。MLP 加入 JEPA 后排序平均提高 1.24 个百分点，但错选代价上升。GRU-JEPA 的总损失有 75.53% 来自选中第三名及以后的动作，边界附近尚未显示稳定优势。建议独立检验高外力触限后的间距高估。

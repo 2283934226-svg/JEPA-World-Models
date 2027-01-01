@@ -6,7 +6,17 @@
 
 [实验四 · 水平滑块](experiments/04_slider/) · [研究设计](research/) · [历史研究与实验一至三](https://github.com/2283934226-svg/JEPA-World-Models/tree/background-research)
 
-## 最新结果 · 4F-5 匹配触限率与最优动作反转率
+## 最新结果 · 4F-6 动作效应预测与决策质量
+
+[分析报告](experiments/04f6_ranking/) · [五种方法汇总](experiments/04f6_ranking/summary.csv) · [逐种子与分层结果](experiments/04f6_ranking/scores.csv) · [配对区间](experiments/04f6_ranking/effects.csv) · [交互案例](experiments/04f6_ranking/explore.html)
+
+本轮复用 4F-5 的冻结预测，分析 3,200 组开发场景中的 230.4 万次决策。加入 JEPA 辅助目标后，GRU 区分真实最优与次优动作的准确率在三个种子上均下降，平均下降 2.71 个百分点。MLP 的排序准确率平均提高 1.24 个百分点，但平均选力损失上升。
+
+GRU-JEPA 的总损失有 75.53% 来自选中真实排名第三或更低的动作。下载交互页后可离线切换 36 个案例和五种方法，对照十种外力的预测间距与 MuJoCo 真值。
+
+![4F-6 动作排序与选力损失分解](experiments/04f6_ranking/results.png)
+
+## 4F-5 匹配触限率与最优动作反转率
 
 [研究报告](experiments/04f5_match/) · [匹配核查](experiments/04f5_match/balance.csv) · [逐种子数据](experiments/04f5_match/seeds.csv) · [配对区间](experiments/04f5_match/effects.csv) · [交互回放](experiments/04f5_match/replay.html)
 

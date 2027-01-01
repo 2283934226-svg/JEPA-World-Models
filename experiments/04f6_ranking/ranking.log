@@ -1,0 +1,10 @@
+MLP checked
+MLP-JEPA checked
+GRU checked
+GRU-JEPA checked
+10NN checked
+MLP {'pair': np.float64(0.68069), 'top1': np.float64(0.58678), 'L': np.float64(0.86597), 'pA': np.float64(0.17775), 'pB': np.float64(0.14156), 'pC': np.float64(0.09391), 'LA': np.float64(0.22881), 'LB': np.float64(0.34672), 'LC': np.float64(0.29043), 'effect_error': np.float64(2.15623), 'cos': np.float64(0.9648), 'common': np.float64(2.36814), 'differential': np.float64(1.39896), 'tie': np.float64(0.0)}
+MLP-JEPA {'pair': np.float64(0.69306), 'top1': np.float64(0.6015), 'L': np.float64(0.90205), 'pA': np.float64(0.16756), 'pB': np.float64(0.13938), 'pC': np.float64(0.09156), 'LA': np.float64(0.2114), 'LB': np.float64(0.37243), 'LC': np.float64(0.31822), 'effect_error': np.float64(2.13394), 'cos': np.float64(0.96778), 'common': np.float64(2.39458), 'differential': np.float64(1.3637), 'tie': np.float64(0.0)}
+GRU {'pair': np.float64(0.70949), 'top1': np.float64(0.61375), 'L': np.float64(0.88113), 'pA': np.float64(0.17063), 'pB': np.float64(0.11988), 'pC': np.float64(0.09575), 'LA': np.float64(0.21143), 'LB': np.float64(0.33838), 'LC': np.float64(0.33131), 'effect_error': np.float64(2.13769), 'cos': np.float64(0.97073), 'common': np.float64(2.28999), 'differential': np.float64(1.3188), 'tie': np.float64(0.0)}
+GRU-JEPA {'pair': np.float64(0.68243), 'top1': np.float64(0.58374), 'L': np.float64(0.91314), 'pA': np.float64(0.17658), 'pB': np.float64(0.14099), 'pC': np.float64(0.09869), 'LA': np.float64(0.22345), 'LB': np.float64(0.36294), 'LC': np.float64(0.32675), 'effect_error': np.float64(2.10903), 'cos': np.float64(0.96861), 'common': np.float64(2.38954), 'differential': np.float64(1.36308), 'tie': np.float64(0.0)}
+10NN {'pair': np.float64(0.65335), 'top1': np.float64(0.56445), 'L': np.float64(1.0796), 'pA': np.float64(0.19798), 'pB': np.float64(0.14866), 'pC': np.float64(0.0889), 'LA': np.float64(0.31043), 'LB': np.float64(0.48901), 'LC': np.float64(0.28016), 'effect_error': np.float64(3.17394), 'cos': np.float64(0.93618), 'common': np.float64(4.91551), 'differential': np.float64(1.90381), 'tie': np.float64(0.0)}

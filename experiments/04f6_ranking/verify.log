@@ -1,0 +1,8 @@
+MLP full-order checks OK
+MLP-JEPA full-order checks OK
+GRU full-order checks OK
+GRU-JEPA full-order checks OK
+10NN full-order checks OK
+shuffled rank control 0.5025762660494295
+shuffled rank control 0.1001328813114496
+Main interval verified independently. 2,304,000 decisions checked.

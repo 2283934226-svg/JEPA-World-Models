@@ -1,0 +1,6 @@
+2027-01-01  4F-6 independent-directory rerun from identical frozen 4F-5 inputs.
+plan.sha256 passed in both directories.
+8 CSVs, 3 logs, explore.html, results.png were byte-identical.
+All arrays in world_metrics.npz matched exactly.
+36 examples x 5 methods passed Node checks in both runs.
+Same data and software. No independent evidence added.
