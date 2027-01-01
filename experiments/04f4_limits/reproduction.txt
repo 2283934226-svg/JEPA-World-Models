@@ -1,0 +1,4 @@
+Full independent rerun passed
+Independent rerun from simulate.py through verify.py in a clean sibling directory.
+Byte-identical files: audit.json, summary.csv, physical.csv, seeds.csv, effects.csv.
+Exact array matches: train.npz, dev.npz, paired.npz and 15 pred/*.npz files.

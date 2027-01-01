@@ -1,0 +1,2 @@
+Verified 118 mm trajectories, training matches, 144 network checks, 3 neighbour references, 90 paired loss vectors, 45 aggregate action metrics.
+Exploratory GRU minus 10NN: 0.004512519447405903 [-0.08263573  0.09770742] [ 0.00944147  0.04581957 -0.04172347]
