@@ -1,0 +1,67 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4F-8 · 触限分支回放</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.6 system-ui,sans-serif;margin:0;color:#12334b;background:#f1f6f8}
+main{max-width:980px;margin:auto;padding:24px}small,p{color:#4c697c}small{letter-spacing:1px;font-weight:bold}
+h1{font-size:clamp(22px,4vw,32px);margin:5px 0}p{margin:6px 0 15px}section,nav{background:white;border:1px solid #d6e4eb;border-radius:13px;margin:14px 0;padding:18px}
+nav,.flex{display:flex;flex-wrap:wrap;gap:12px;align-items:center}label{flex:1;min-width:110px;font-size:14px}label:first-child{flex:2;min-width:208px}
+select,button{display:block;width:100%;padding:7px 6px;font:inherit;border-radius:6px;border:1px solid #bdd1de;color:inherit;background:white}
+button{background:#12334b;color:white;width:118px;cursor:pointer}input{accent-color:#008579;flex:1;min-width:100px}
+svg{display:block;width:100%;font-size:16px}output{min-width:68px;text-align:right}.flex div{flex:1;min-width:170px}
+b{display:block;font-size:24px}#delta{color:#00796e}#estimate{color:#bc4a25}#hint{font-size:14px;margin-bottom:0}strong{font-weight:600}
+</style><main>
+<small>JEPA WORLD MODELS　 /　4F-8　 ·　 MUJOCO</small>
+<h1>加力后，哪块滑块的终点偏了？</h1>
+<p>两条分支从同一初态出发。浅蓝圆点为轻滑块，深蓝方块为重滑块。橙线表示行程上限，标记变橙表示曾触限。紫色竖线标出模型预测的终点。</p>
+<nav><label>按原限位选案例<select id="example"></select></label><label>当前限位<select id="limit"></select></label><label>预测模型<select id="model"></select></label><label>种子<select id="seed"></select></label><label>测量序号<select id="trial"></select></label></nav>
+<section><strong id="desc"></strong><svg id="graph" viewBox="0 0 850 259" role="img" aria-label="同一初态下两种外力的滑块运动"></svg>
+<div class="flex"><button id="play">慢速回放</button><input type="range" min="0" max="160" value="160" id="time" aria-label="时间"><output id="clock"></output></div></section>
+<section><strong>160 ms 终点间距变化　·　5 N 减 4.5 N</strong><div class="flex" style="margin:14px 0">
+<div>仿真真值<b id="delta"></b></div><div>模型预测<b id="estimate"></b></div><div>预测减真值<b id="bias"></b></div></div>
+<div id="parts"></div><p id="hint"></p></section>
+<p>每类每档取首例。单侧指两档均仅轻块触限，新触限指仅在 5 N 时轻块首次触限。替换使用仿真终点，仅作误差诊断。切换限位后类别可能改变。300 mm 仅作物理对照，模型未参与。回放使用逐毫秒仿真位置，滑块标记大小仅作示意，限位为软约束。模型只预测终点。</p></main>
+<script>
+const data=__DATA__;
+const $=id=>document.getElementById(id), val=id=>+$(id).value;
+function menu(id,items){$(id).innerHTML=items.map((x,i)=>'<option value="'+i+'">'+x+'</option>').join('');$(id).value='0'}
+const names=Object.keys(data[0].pred), limits=[128,152,180,300];
+menu('example',data.map(x=>x.name));menu('limit',limits.map(x=>x+' mm'));menu('model',names);$('model').value='3';
+menu('seed',[2701,2702,2703]);menu('trial',[1,2,3,4,5,6,7,8]);
+const fmt=x=>(x>0?'+':'')+x.toFixed(3)+' mm',tag=x=>x>.1?'增长':x<-.1?'反转':'平台';
+let start=null,token=0;
+function draw(){
+ const c=data[val('example')],l=val('limit'),lim=limits[l],t=val('time'),tr=c.points[l],first=c.first[l];
+ const gap=(k,j)=>Math.abs(tr[k][0][j]-tr[k][1][j]),d=gap(1,160)-gap(0,160);
+ $('clock').textContent=t+' ms';$('desc').textContent=c.params.map(([m,u],i)=>(i?'重':'轻')+'滑块 '+m+' kg，摩擦系数 '+u).join('　 /　');
+ for(let key of ['model','seed','trial'])$(key).disabled=l===3;
+ const pred=l===3?null:c.pred[names[val('model')]][val('seed')][l][val('trial')];
+ let x=v=>86+v*615/Math.max(lim+12,...(pred?pred.flat().map(a=>a+3):[])),s='<g fill="#12334b">';
+ for(let i=0;i<2;i++){
+   const y=58+i*104;
+   s+='<text x="4" y="'+(y+5)+'">'+(i?'5.0':'4.5')+' N</text><text x="708" y="'+(y+5)+'">间距 '+gap(i,t).toFixed(3)+' mm</text>';
+   for(let j=0;j<2;j++){
+     const a=x(tr[i][j][t]),b=y+(j?12:-12),on=first[i][j]&&first[i][j]<=t;
+     s+='<path stroke="#d1dfe7" stroke-width="5" d="M86 '+b+' H'+x(lim)+'"/>';
+     s+='<rect x="'+(a-8)+'" y="'+(b-8)+'" width="16" height="16" rx="'+(j?2:8)+'" fill="'+(on?'#c24d20':j?'#14384e':'#49a3cb')+'"/>';
+     if(pred)s+='<path stroke="#883fc7" stroke-width="3" d="M'+x(pred[i][j])+' '+(b-10)+' v20"/>';
+   }
+   s+='<text x="86" y="'+(y+44)+'" font-size="14" fill="#567485">首次触限　'+first[i].map((v,j)=>(j?'重':'轻')+' '+(v?v+' ms':'未触限')).join('　')+'</text>';
+ }
+ $('graph').innerHTML=s+'<path stroke="#cf602d" stroke-width="2" stroke-dasharray="5 4" d="M'+x(lim)+' 12 V213"/><text x="'+x(lim)+'" y="236" text-anchor="middle" fill="#bd4d27">'+lim+' mm</text><text x="86" y="236">0 mm</text></g>';
+ $('delta').textContent=fmt(d)+' · '+tag(d);
+ const p=pred?pred.map(a=>Math.abs(a[0]-a[1])):null,v=p?p[1]-p[0]:0;
+ $('estimate').textContent=p?fmt(v)+' · '+tag(v):'—';$('bias').textContent=p?fmt(v-d):'—';
+ const table=[0,1].map(j=>{
+    let a=tr[1][j][160]-tr[0][j][160],f=pred?pred.map((v,i)=>Math.abs(tr[i][j][160]-v[1-j])):null;
+    return '<tr><td>'+(j?'重滑块':'轻滑块')+'</td><td>'+fmt(a)+'</td><td>'+(pred?fmt(pred[1][j]-pred[0][j]):'—')+'</td><td>'+(f?fmt(f[1]-f[0]):'—')+'</td></tr>';
+ }).join('');
+ $('parts').innerHTML='<table style="width:100%;text-align:left;font-size:15px;background:#f1f6f8;padding:8px"><tr><th>对象</th><th>真实位移增量</th><th>预测位移增量</th><th>仅替换该块后间距变化</th></tr>'+table+'</table>';
+ $('hint').textContent='4.5 N 与 5 N 的实际间距依次为 '+[gap(0,160),gap(1,160)].map(x=>x.toFixed(3)).join(' 和 ')+' mm。'+(p?'预测为 '+p.map(x=>x.toFixed(3)).join(' 和 ')+' mm。':'');
+}
+function stop(){cancelAnimationFrame(token);token=0;start=null;$('play').textContent='慢速回放'}
+function frame(now){if(start===null)start=now-val('time')*20;$('time').value=Math.min(160,Math.floor((now-start)/20));draw();if(val('time')<160)token=requestAnimationFrame(frame);else stop()}
+$('play').onclick=()=>{if(token){stop();token=0;return}if(val('time')===160)$('time').value=0;$('play').textContent='暂停';token=requestAnimationFrame(frame)};
+$('time').oninput=()=>{stop();token=0;draw()};
+for(let id of ['example','limit','model','seed','trial'])$(id).onchange=()=>{if(id==='example')$('limit').value=data[val('example')].limit;draw()};
+$('example').onchange();
+</script></html>

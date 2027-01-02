@@ -1,0 +1,16 @@
+metric,count,groups
+tpr,6645,1541
+tnr,31755,3188
+twins,1121,827
+switch,907,747
+light_mae,38400,3200
+hit_mae,6645,1541
+heavy_mae,38400,3200
+single_mae,649,529
+single_reverse,649,529
+single_L,649,529
+late_L,574,484
+still_L,48,46
+middle_L,75,72
+late_hit,1148,484
+still_hit,96,46

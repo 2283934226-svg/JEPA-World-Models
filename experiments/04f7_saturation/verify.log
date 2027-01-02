@@ -1,0 +1,18 @@
+11 groups passed replay, anchor, probe and joint activation checks
+MLP 2701 single-input checks OK
+MLP-JEPA 2701 single-input checks OK
+GRU 2701 single-input checks OK
+GRU-JEPA 2701 single-input checks OK
+10NN 2701 single-input checks OK
+MLP 2702 single-input checks OK
+MLP-JEPA 2702 single-input checks OK
+GRU 2702 single-input checks OK
+GRU-JEPA 2702 single-input checks OK
+10NN 2702 single-input checks OK
+MLP 2703 single-input checks OK
+MLP-JEPA 2703 single-input checks OK
+GRU 2703 single-input checks OK
+GRU-JEPA 2703 single-input checks OK
+10NN 2703 single-input checks OK
+2,304,000 decisions, 450 one-action predictions and three thresholds verified
+primary paired interval verified

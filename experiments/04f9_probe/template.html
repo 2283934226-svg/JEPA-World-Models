@@ -1,0 +1,45 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4F-9 · 驱动力和触限预测</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f6f8;color:#11354d;font:16px/1.6 system-ui,sans-serif}main{max-width:1030px;margin:auto;padding:26px}small,p{color:#48677b}small{letter-spacing:1px;font-weight:bold}h1{font-size:clamp(22px,4vw,32px);margin:5px 0}h2{font-size:19px;margin:0 0 12px}p{margin:8px 0 16px}section,nav{background:white;border:1px solid #d6e4eb;border-radius:13px;margin:16px 0;padding:18px;overflow:auto}
+nav{display:flex;flex-wrap:wrap;gap:12px;align-items:center}label{flex:1;min-width:112px;font-size:14px}label:first-child{flex:2.5;min-width:279px}
+select{display:block;width:100%;padding:8px;font:inherit;border-radius:6px;border:1px solid #bdd1de;color:inherit;background:white}
+table{width:100%;border-collapse:collapse;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}th,td{padding:9px;border-bottom:1px solid #e2ebef}th{color:#48677b;font-size:14px}th:first-child,td:first-child{text-align:left}b{color:#00796e}.bad{color:#bc4a25}section p{margin-bottom:0}#status{font-weight:bold}
+</style><main>
+<small>JEPA WORLD MODELS　 /　 4F-9　 ·　 MUJOCO</small>
+<h1>同一段历史，哪个世界的轻块会触限？</h1>
+<p>两个世界有相同的运动历史、候选外力和行程上限。切换输入或表征，比较探针的判断。分数越高，越倾向于判为触限。</p>
+<nav><label>案例与初选外力<select id="case"></select></label><label>输入或表征<select id="model"></select></label><label>种子<select id="seed"></select></label><label>测量<select id="draw"></select></label><label>当前外力<select id="force"></select></label></nav>
+<section><h2>01　轻滑块触限判断</h2>
+<table><thead><tr><th>世界</th><th>首次触限</th><th>分类分数</th><th>探针判断</th><th>实际余量</th><th>回归余量</th><th>原模型余量</th></tr></thead><tbody id="rows"></tbody></table>
+<p id="status"></p><p>分类分数为逻辑回归的线性输出，零及以上判为触限。余量单位为 mm，负值表示终点超过名义限位。软限位允许少量越界。</p></section>
+<section><h2>02　从 4.5 N 到 5 N，间距如何改变？</h2>
+<table><thead><tr><th>世界</th><th>两档触限均判对</th><th>实际间距变化</th><th>连续探针预测</th><th>原模型预测</th></tr></thead><tbody id="deltas"></tbody></table>
+<p>这里比较两档终点的绝对间距，单位为 mm。变化低于 −0.10 算反转，高于 +0.10 算增长，其余算平台。橙色标出类别判断错误。</p></section>
+<p>按仿真顺序取前 12 个异结果孪生对，以及单侧触限和两档近静止各前 6 个组合。后两类只要求其中一个世界满足条件。选择原始输入、随机表征或历史基线时，原模型栏留空。此页只展示案例，统计结论见完整报告。</p>
+</main><script>
+const db=__DATA__, $=k=>document.getElementById(k),val=k=>+$(k).value;
+const names=Object.keys(db[0].pred);
+function menu(k,a){$(k).innerHTML=a.map((v,j)=>'<option value="'+j+'">'+v+'</option>').join('');$(k).value='0'}
+menu('case',db.map(x=>x.name));menu('model',names);menu('seed',[2701,2702,2703]);menu('draw',[1,2,3,4,5,6,7,8]);menu('force',['4.5 N','5 N']);
+const fmt=v=>v.toFixed(3),mark=(v,b)=>'<b class="'+(b?'':'bad')+'">'+v+'</b>';
+const diff=v=>Math.abs(v[1][0]-v[1][1])-Math.abs(v[0][0]-v[0][1]),tag=v=>v<-.1?'反转':v>.1?'增长':'平台';
+function render(){
+ const c=db[val('case')],f=val('force'),j=val('draw'),[z,r,p]=c.pred[names[val('model')]][val('seed')];
+ let a='',b='',ok=0;
+ for(let w=0;w<2;w++){
+  const y=c.truth[w],u=z[w][j],v=r[w][j],n=p?p[w][j]:null,d=diff(c.actual[w]),hit=u[f]>=0,good=+hit===y[f],both=u.every((x,i)=>+(x>=0)===y[i]);
+  ok+=+good;
+  const row=x=>'<tr><td>'+['A','B'][w]+'</td>'+x.map(t=>'<td>'+t+'</td>').join('')+'</tr>';
+  const disp=x=>mark(fmt(x)+' '+tag(x),tag(x)===tag(d));
+  a+=row([y[f]?c.times[w][f]+' ms':'未触限',fmt(u[f]),mark(hit?'触限':'未触限',good),fmt(c.actual[w][f][0]),fmt(v[f][0]),n?fmt(n[f][0]):'—']);
+  b+=row([mark(both?'是':'否',both),fmt(d)+' '+tag(d),disp(diff(v)),n?disp(diff(n)):'—']);
+ }
+ const q=(z[0][j][f]-z[1][j][f])*(c.truth[0][f]-c.truth[1][f]);
+ $('status').textContent=(c.truth[0][f]===c.truth[1][f]?'两世界结果相同，跳过排序':Math.abs(q)<1e-10?'打分相同，排序计半分':q>0?'触限的世界得分更高，排序正确':'触限的世界得分较低，排序错误')+'　·　逐例判对 '+ok+' / 2';
+ $('rows').innerHTML=a;$('deltas').innerHTML=b;
+}
+$('case').onchange=()=>{$('force').value=db[val('case')].f;render()};
+for(let i of ['force','draw','seed','model'])$(i).onchange=render;
+$('case').onchange();
+</script></html>
