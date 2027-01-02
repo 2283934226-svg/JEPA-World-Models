@@ -52,3 +52,39 @@ GRU-JEPA 差值头优于直接间距头，但未胜过原头。单独放宽执�
 [分析报告](../experiments/04f6_ranking/README.md) · [配对区间](../experiments/04f6_ranking/effects.csv) · [交互案例](../experiments/04f6_ranking/explore.html)
 
 沿用 4F-5 的冻结预测。GRU 加入 JEPA 后，前两名排序准确率在三个种子上均下降，平均下降 2.71 个百分点。MLP 加入 JEPA 后排序平均提高 1.24 个百分点，但错选代价上升。GRU-JEPA 的总损失有 75.53% 来自选中第三名及以后的动作，边界附近尚未显示稳定优势。建议独立检验高外力触限后的间距高估。
+
+## 4F-7 机械限位下的大外力效应高估 · 独立开发验证完成
+
+[研究报告](../experiments/04f7_saturation/README.md) · [配对区间](../experiments/04f7_saturation/effects.csv) · [交互回放](../experiments/04f7_saturation/replay.html)
+
+在 3,200 组新场景上复用冻结模型。5 N 触限时，GRU-JEPA 对 4.5→5 N 间距变化平均高估 1.226 mm，识别出 8.83% 的平台和 46.57% 的反转。普通网络也存在高估。事后分层显示，两档均只有轻滑块触限的 650 个组合贡献了 GRU-JEPA 在触限组有符号增量偏差总和的 60.1%。下一轮应在新样本中验证这一机制，分别分析两块滑块的运动与触限时间。
+
+## 4F-8 分段动力学与端点误差 · 独立开发验证完成
+
+[研究报告](../experiments/04f8_dynamics/) · [误差归因](../experiments/04f8_dynamics/effects.csv) · [分支回放](../experiments/04f8_dynamics/replay.html)
+
+两档都仅轻块触限时，GRU-JEPA 对轻块增量的高估比对重块增量的低估多 2.487 mm，三个种子同向，替换终点检验也指向轻块。两档下均近静止的子组未显示明确主导项。下一轮建议检验冻结表征中能否读出触限与剩余行程，并与当前终点预测对照。
+
+## 4F-9 触限信息的线性可读性 · 独立开发验证完成
+
+[实验报告](../experiments/04f9_probe/) · [配对结果](../experiments/04f9_probe/effects.csv) · [交互案例](../experiments/04f9_probe/explore.html)
+
+冻结表征可以线性读出轻块触限信息。GRU-JEPA 相对完整原始输入的平衡准确率提高 0.858 个百分点，未达预设幅度。辅助分析显示，两个骨干加入 JEPA 后都更常把真实触限的世界排在前面，但余量回归误差都增大了。下一轮应在新组中复核排序改善能否转化为逐例阈值判断与连续物理量预测。
+
+## 4F-10 相对排序与绝对物理量 · 独立复验完成
+
+[实验报告](../experiments/04f10_rank/) · [判据](../experiments/04f10_rank/DESIGN.md) · [配对区间](../experiments/04f10_rank/effects.csv) · [交互回放](../experiments/04f10_rank/replay.html)
+
+在新场景上冻结模型与探针，两种骨干的触限排序优势重现。回归探针的误差在 MLP 的一个种子下降，未满足预设的跨骨干、跨种子一致性。用同一原模型终点预测比较全部 32,327 对可排序样本，加入 JEPA 后排序和毫米误差均改善，但两侧都触限时排序平均下降。下一步应控制读出目标和起点信息，检验直接估计余量与预测位移再换算余量之间的差异。
+
+## 4F-11 从触限判断到选力决策 · 独立验证完成
+
+[实验报告](../experiments/04f11_transfer/) · [判据](../experiments/04f11_transfer/DESIGN.md) · [配对区间](../experiments/04f11_transfer/effects.csv) · [交互回放](../experiments/04f11_transfer/replay.html)
+
+GRU-JEPA 的触限排序与选力响应相差 78.82 个百分点，95% 配对区间为 [76.78, 80.79]，三个种子差值均超过预设的 50 个百分点。普通网络也出现类似差距。坐标对照可降低绝对误差，所测共享偏置校正增加了全体损失。替换轻块终点的影响远大于替换重块，下一步应拆分轻块两档力的位移误差并检验首次触限时刻的影响。
+
+## 4F-12 触限时间与持续翻转 · 独立验证完成
+
+[实验报告](../experiments/04f12_timing/) · [事前设计](../experiments/04f12_timing/DESIGN.md) · [配对差值](../experiments/04f12_timing/comparisons.csv) · [逐帧回放](../experiments/04f12_timing/replay.html)
+
+GRU-JEPA 在负侧选错与选对时，快速翻转占比相差 −9.84 个百分点，95% 配对区间 [−13.38, −6.28]。按物理延迟分组，晚翻转组更易错选，且终点优势较小，4.5 N 同样触限的比例较低。建议用新开发样本匹配这些条件，检验翻转时间与决策误差的关系能否保持。

@@ -1,0 +1,13 @@
+pairs, unique, per limit, reversals, median delay, historical median T 883 864 [486 333  64] 883 7.0 125.0
+hits, classes 13774 [ 2700 10618   456]
+fixed curve cohort 598
+{'zone': 'wrong', 'model': 'GRU-JEPA', 'metric': 'within10', 'mean': '0.8566140364130844', 'den_total': '13237', '2701': '0.8590980480143594', '2702': '0.8534781603882597', '2703': '0.8571749382438806', 'lo': np.float64(0.8271247253862832), 'hi': np.float64(0.8850762192767498)}
+primary pass True
+153,600 block trajectories: first active step and terminal velocity verified
+6 replay cases match previous simulator with reversed action checks
+2701 3829 4457 0.8590980480143594
+2702 3693 4327 0.8534781603882597
+2703 3817 4453 0.8571749382438806
+bootstrap verified 11339 13237 0.8566140364130845
+PASS
+57 simulation, readout and prediction files verified. All score tables, cluster arrays, replay and plot matched.

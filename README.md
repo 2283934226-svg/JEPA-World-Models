@@ -8,13 +8,73 @@
 
 在 MuJoCo 中，两块滑块过去的运动完全相同时，模型能否预测换一种外力会发生什么，并选出让两块滑块分得最开的动作？**选力损失**是最优动作与所选动作的真实终点间距之差，越小越好。本系列采用自研 JEPA 模型，未使用官方 Fast-JEPA 权重。
 
-**图表导航**　[4F-6 动作排序](#chart-4f6) · [4F-5 难度匹配](#chart-4f5) · [4F-4 限位信息](#chart-4f4) · [4F-3 冻结表征](#chart-4f3) · [4F-2 响应互换](#chart-4f2) · [4F 固定试探](#chart-4f)
+**图表导航**　[4F-12 触限与翻转时间](#chart-4f12) · [4F-11 触限与选力](#chart-4f11) · [4F-10 相对排序与绝对量](#chart-4f10) · [4F-9 线性探针](#chart-4f9) · [4F-8 端点误差](#chart-4f8) · [4F-7 触限与高估](#chart-4f7) · [4F-6 动作排序](#chart-4f6) · [4F-5 难度匹配](#chart-4f5) · [4F-4 限位信息](#chart-4f4) · [4F-3 冻结表征](#chart-4f3) · [4F-2 响应互换](#chart-4f2)
 
-[4E 分布外推理](#chart-4e) · [4D 非线性限位](#chart-4d) · [4C 辅助目标](#chart-4c) · [4B 主动选力](#chart-4b) · [4A 物理表征](#chart-4a)
+[4F 固定试探](#chart-4f) · [4E 分布外推理](#chart-4e) · [4D 非线性限位](#chart-4d) · [4C 辅助目标](#chart-4c) · [4B 主动选力](#chart-4b) · [4A 物理表征](#chart-4a)
+
+<a name="chart-4f12"></a>
+
+## 最新结果 · 4F-12 轻块触限后，最优外力何时翻转？
+
+[研究报告](experiments/04f12_timing/) · [设计与判据](experiments/04f12_timing/DESIGN.md) · [区间及逐种子数据](experiments/04f12_timing/effects.csv) · [逐帧回放](experiments/04f12_timing/replay.html)
+
+在 883 对困难场景中，真实最优外力在轻块触限后翻转，延迟中位数为 7 ms。GRU-JEPA 错选 5 N 的测量中，85.66% 在触限后 10 ms 内翻转。选对时该比例为 95.50%，快速翻转不能单独解释错误。全体真实触限分支上，冻结特征的线性探针能以 4.92 ms 的平均绝对误差读出首次触限时间。困难样本上，轨迹探针漏判了 62.80% 的翻转。
+
+![4F-12 物理曲线、分组错误率与双侧决策](experiments/04f12_timing/results.png)
+
+<a name="chart-4f11"></a>
+
+## 4F-11 从触限判断到选力决策
+
+[研究报告](experiments/04f11_transfer/) · [设计与判据](experiments/04f11_transfer/DESIGN.md) · [区间及逐种子数据](experiments/04f11_transfer/effects.csv) · [可切换终点真值的回放](experiments/04f11_transfer/replay.html)
+
+6,400 组独立开发场景中，842 对满足两边最优力相反且 5 N 仅一侧轻块触限的筛选条件。GRU-JEPA 的触限排序正确率为 95.66%，选力响应正确率为 16.84%，两边都选对的比例为 4.44%。仅将轻块终点预测替换成仿真真值后，双侧选对率升至 82.33%，仅替换重块时为 8.28%。两项替换只用于诊断。原模型在全体场景中的单侧选力准确率为 83.72%。
+
+![4F-11 触限排序、选力响应和终点替换诊断](experiments/04f11_transfer/results.png)
+
+<a name="chart-4f10"></a>
+
+## 4F-10 相对排序与绝对物理量
+
+[研究报告](experiments/04f10_rank/) · [逐种子结果](experiments/04f10_rank/scores.csv) · [配对区间](experiments/04f10_rank/effects.csv) · [同一余量的两种评分](experiments/04f10_rank/quantity.png) · [仿真回放](experiments/04f10_rank/replay.html)
+
+冻结模型和 4F-9 的探针，使用 6,400 组新开发场景。在仅一方触限的 2,254 对中，加入 JEPA 后，MLP 和 GRU 的触限排序正确率分别提高 5.03 和 3.41 个百分点，三个种子同向。余量回归探针的平均误差增大，但 MLP 在种子 2702 的误差下降，预设联合判据未通过。原模型终点误差平均减少 0.076 和 0.081 mm。
+
+![4F-10 触限排序、余量误差与逐种子验证](experiments/04f10_rank/results.png)
+
+<a name="chart-4f9"></a>
+
+## 4F-9 冻结表征中的触限信息
+
+[研究报告](experiments/04f9_probe/) · [五种方法和对照](experiments/04f9_probe/summary.csv) · [区间与种子](experiments/04f9_probe/effects.csv) · [交互案例](experiments/04f9_probe/explore.html)
+
+用 3,200 个新孪生组拟合线性探针，另取 3,200 组独立评测。GRU-JEPA 表征的触限平衡准确率为 97.36%，比完整原始输入高 0.86 个百分点，未达到预设的 1 个百分点。对触限结果不同的 1,121 对孪生世界，加入 JEPA 后，MLP 和 GRU 的排序正确率分别提高 5.69 和 4.03 个百分点。但两种骨干对剩余行程的线性回归误差均增大。
+
+![4F-9 触限信息与连续动作效应](experiments/04f9_probe/results.png)
+
+<a name="chart-4f8"></a>
+
+## 4F-8 机械约束下的分段动力学
+
+[研究报告](experiments/04f8_dynamics/) · [五种方法](experiments/04f8_dynamics/summary.csv) · [配对区间](experiments/04f8_dynamics/effects.csv) · [分支回放](experiments/04f8_dynamics/replay.html)
+
+3,200 组新开发场景中，613 个组合在两档外力下均仅轻块触限。加力后，轻块终点平均回退 0.158 mm，GRU-JEPA 却预测前进 3.125 mm。诊断时仅将轻块预测换成真值，间距变化的平均绝对误差下降 73.1%，只换重块下降 10.0%。主要差异集中在较晚触限的组合。两档下轻块都已近静止的 59 个组合中，尚无法判定哪块贡献更大。
+
+![4F-8 分解轻重滑块的预测误差](experiments/04f8_dynamics/results.png)
+
+<a name="chart-4f7"></a>
+
+## 4F-7 机械限位下的大外力效应高估
+
+[实验报告](experiments/04f7_saturation/) · [五种方法汇总](experiments/04f7_saturation/summary.csv) · [配对区间](experiments/04f7_saturation/effects.csv) · [轻重滑块分解](experiments/04f7_saturation/mechanism.png) · [交互回放](experiments/04f7_saturation/replay.html)
+
+3,200 组独立开发场景中，5 N 触限的 3,822 个世界与限位组合来自 1,514 个孪生组。从同一初态分别施加 4.5 N 和 5 N，真实间距平均缩小 0.975 mm，GRU-JEPA 却预测增大 0.251 mm。四个神经网络都高估了加力收益，尚无证据表明 JEPA 在两个骨干、三个种子上都加重了高估。
+
+![4F-7 触限后的增量偏差、平台与反转识别](experiments/04f7_saturation/results.png)
 
 <a name="chart-4f6"></a>
 
-## 最新结果 · 4F-6 动作效应预测与决策质量
+## 4F-6 动作效应预测与决策质量
 
 [分析报告](experiments/04f6_ranking/) · [五种方法汇总](experiments/04f6_ranking/summary.csv) · [逐种子与分层结果](experiments/04f6_ranking/scores.csv) · [配对区间](experiments/04f6_ranking/effects.csv) · [交互案例](experiments/04f6_ranking/explore.html)
 

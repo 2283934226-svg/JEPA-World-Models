@@ -1,0 +1,78 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4F-12 · 触限与选力翻转</title>
+<style>
+*{box-sizing:border-box}body{background:#f0f5f8;color:#13354c;font:15px/1.55 system-ui,sans-serif;margin:0}
+main{max-width:1010px;margin:auto;padding:24px 14px}h1{font-size:clamp(21px,3.3vw,30px);margin:3px 0}h2{margin:0;font-size:18px}
+header,section{padding:20px 26px;border-radius:13px;margin-bottom:14px;background:white}
+header{background:#12354a;color:white}header small{color:#7de2d1;letter-spacing:1px}header div{color:#d2e5eb}
+nav,footer{display:flex;align-items:center;gap:13px;flex-wrap:wrap}nav{justify-content:space-between;margin-bottom:16px}
+select,button{font:inherit;border:1px solid #c6d7df;border-radius:6px;padding:7px 12px;background:white;color:inherit;cursor:pointer}
+button{background:#08766c;color:white;border:0;min-width:74px}input{flex:1;min-width:100px;accent-color:#08766c}
+small,p,label{color:#4d677c;font-size:14px}p{margin:7px 0}svg{width:100%;min-width:580px;display:block}
+.scroll{overflow:auto}table{border-collapse:collapse;width:100%;white-space:nowrap;font-variant-numeric:tabular-nums}
+td,th{padding:9px 10px;text-align:right;border-bottom:1px solid #dce7ee}th{color:#4d677c;font-weight:500}td:first-child,th:first-child{text-align:left}
+#note{padding:10px 14px;background:#e9f6f5;color:#006a63;margin:13px 0 5px;border-radius:6px;font-weight:bold}
+#clock{width:75px;text-align:right;font-variant-numeric:tabular-nums}a{color:#026561}
+</style><main>
+<header><small>4F-12　/　MUJOCO　·　孪生世界选力实验</small>
+<h1>触限后，哪档外力更好？</h1>
+<div>6,400 组新场景　·　883 对主样本　·　每档限位按组号展示前两例</div></header>
+<section><nav><label>场景 <select id="pair"></select></label>
+<label>模型 <select id="method"></select></label><label>种子 <select id="seed"></select></label>
+<label>测量 <select id="draw"></select></label></nav>
+<div class="scroll"><svg id="rail" viewBox="0 0 900 185"></svg></div>
+<footer><button id="play">播放</button><input aria-label="时间" id="tick" type="range" min="0" max="160" value="139"><b id="clock"></b>
+<button id="contact">首次触限</button><button id="turn">持续翻转</button></footer>
+<div id="note"></div></section>
+<section><h2 id="title"></h2><p>Δ = 5 N 间距 − 4.5 N 间距，正值选 5 N，负值选 4.5 N。橙色虚线为首次触限，蓝色虚线为持续翻转。</p>
+<div class="scroll"><svg id="chart" viewBox="0 0 900 260"></svg>
+<table><thead><tr><th>世界</th><th>当前 Δ</th><th>真实终点 Δ</th><th>模型终点 Δ</th><th>探针首触 · 5 N</th><th>真实首触 · 5 N</th></tr></thead><tbody id="table"></tbody></table></div>
+<p>单位为 mm 和 ms。曲线展示最终应选 4.5 N 的一侧。冻结模型仅输出终点，轨迹和首触时刻来自在旧场景上单独拟合的线性探针。播放速度为慢放。</p></section></main>
+<script>
+const data=DATA_HERE;
+const el=id=>document.getElementById(id), idx=id=>el(id).selectedIndex, tick=el('tick');
+const list=(id,arr)=>arr.forEach(v=>el(id).add(new Option(v)));
+list('pair',data.samples.map(a=>'组 '+(a.g+1)+' / '+a.level+' mm'));
+list('method',['GRU-JEPA','GRU','MLP-JEPA','MLP','10NN']);list('seed',[2701,2702,2703]);list('draw',[1,2,3,4,5,6,7,8]);
+const teal='#00786b',navy='#15354d',orange='#bd4b23',blue='#326ba9',grid='#d6e0e9';
+function text(x,y,s,c=navy){return '<text x="'+x+'" y="'+y+'" fill="'+c+'" font-size="14">'+s+'</text>'}
+function line(x,y,u,v,c=grid,d=0){return '<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="'+c+'" stroke-dasharray="'+d+'"/>'}
+let timer=null,h,tau;
+function update(){
+ const k=idx('pair'),m=el('method').value,s=idx('seed'),r=idx('draw'),a=data.samples[k],p=data.pred[m][k][s][r],t=+tick.value;
+ const n=a.delta[0]<0?0:1,w='AB'[n],start=a.pos[0][0][0][0],x=v=>150+590*(v-start)/(a.level-start);
+ h=a.first[n][1][0];tau=a.tau;
+ const gap=(i,f,j)=>Math.abs(a.pos[i][f][0][j]-a.pos[i][f][1][j]),d=(i,j)=>gap(i,1,j)-gap(i,0,j);
+ let rail=text(5,17,'■ 轻块　 ● 重块　 橙色表示已激活限位　 虚线为机械限位')+text(785,17,'间距（mm）')+line(740,26,740,180,orange,4),table='';
+ for(let i=0;i<2;i++){
+  for(let f=0;f<2;f++){
+   let y=48+38*(i*2+f);
+   rail+=text(6,y+5,'世界 '+'AB'[i]+'　'+(4.5+.5*f).toFixed(1)+' N')+line(150,y,740,y)+text(795,y+5,gap(i,f,t).toFixed(3));
+   for(let b=0;b<2;b++){
+    let z=x(a.pos[i][f][b][t]),q=a.first[i][f][b],color=q&&q<=t?orange:b?blue:teal;
+    rail+=b?'<circle cx="'+z+'" cy="'+(y+7)+'" r="6" fill="'+color+'"/>':'<rect x="'+(z-6)+'" y="'+(y-13)+'" width="12" height="12" fill="'+color+'"/>';
+   }
+  }
+  table+='<tr>'+['AB'[i],d(i,t).toFixed(3),a.delta[i].toFixed(3),p[i][0].toFixed(3),p[i][1]>=0?p[i][2].toFixed(1):'未触限',a.first[i][1][0]||'未触限'].map(z=>'<td>'+z+'</td>').join('')+'</tr>';
+ }
+ el('table').innerHTML=table;el('rail').innerHTML=rail;el('clock').textContent=t+' ms';
+ el('note').textContent='世界 '+w+'　·　5 N 轻块在 '+h+' ms 触限，过了 '+(tau-h)+' ms，4.5 N 从 '+tau+' ms 起持续领先超过 0.10 mm。';
+ el('title').textContent='世界 '+w+'　/　间距增量 Δ（mm）';
+ let real=Array.from({length:160},(_,i)=>d(n,i+1)),pred=data.curves[m][s][k][r][n],end=p[n][0];
+ let top=Math.ceil(Math.max(...real,...pred,end,1)),base=Math.floor(Math.min(...real,...pred,end,-1));
+ let X=j=>55+5*j,Y=z=>213-(z-base)*167/(top-base);
+ let svg=text(55,19,'━　MuJoCo 真值',teal)+text(250,19,'━　轨迹探针',orange)+text(420,19,'●　原模型终点',navy)+text(705,19,'执行时间（ms）');
+ for(let z of [base,0,top])svg+=text(5,Y(z)+5,z)+line(55,Y(z),855,Y(z),z?grid:navy);
+ for(let j=0;j<=160;j+=20)svg+=text(X(j)-9,243,j);
+ svg+=line(X(h),36,X(h),218,orange,5)+line(X(tau),36,X(tau),218,blue,5)+line(X(t),36,X(t),218,navy);
+ for(let [a,c] of [[real,teal],[pred,orange]])svg+='<polyline stroke-width="3" stroke="'+c+'" fill="none" points="'+a.map((v,i)=>X(i+1)+','+Y(v)).join(' ')+'"/>';
+ el('chart').innerHTML=svg+'<circle cx="855" cy="'+Y(end)+'" r="5" fill="'+navy+'"/>';
+}
+function pause(){clearInterval(timer);timer=null;el('play').textContent='播放'}
+function show(t){pause();tick.value=t;update()}
+el('play').onclick=()=>{if(timer)return pause();el('play').textContent='暂停';timer=setInterval(()=>{tick.value=(+tick.value+1)%161;update()},55)};
+el('turn').onclick=()=>show(tau);el('contact').onclick=()=>show(h);
+tick.oninput=()=>show(tick.value);
+document.querySelectorAll('select').forEach(s=>s.onchange=()=>{update();if(s.id=='pair')show(h)});
+update();
+</script>
