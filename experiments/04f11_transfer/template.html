@@ -1,0 +1,69 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4F-11 · 冻结模型的孪生世界对照</title>
+<style>
+*{box-sizing:border-box}body{background:#f0f5f8;color:#13354c;font:15px/1.55 system-ui,sans-serif;margin:0}
+main{max-width:1010px;margin:auto;padding:24px 14px}h1{font-size:clamp(21px,3.3vw,30px);margin:3px 0}h2{margin:0;font-size:18px}
+header,section{padding:20px 26px;border-radius:13px;margin-bottom:14px;background:white}
+header{background:#12354a;color:white}header small{color:#7de2d1;letter-spacing:1px}header div{color:#d2e5eb}
+nav,footer{display:flex;align-items:center;gap:13px;flex-wrap:wrap}nav{justify-content:space-between;margin-bottom:16px}
+select,button{font:inherit;border:1px solid #c6d7df;border-radius:6px;padding:7px 12px;background:white;color:inherit;cursor:pointer}
+button{background:#08766c;color:white;border:0;min-width:74px}input{flex:1;min-width:100px;accent-color:#08766c}
+small,p,label{color:#4d677c;font-size:14px}p{margin:7px 0}svg{width:100%;min-width:580px;display:block}
+.scroll{overflow:auto}table{border-collapse:collapse;width:100%;white-space:nowrap;font-variant-numeric:tabular-nums}
+td,th{padding:9px 10px;text-align:right;border-bottom:1px solid #dce7ee}th{color:#4d677c;font-weight:500}td:first-child,th:first-child{text-align:left}
+#note{padding:10px 14px;background:#e9f6f5;color:#006a63;margin:13px 0 5px;border-radius:6px;font-weight:bold}
+#clock{width:75px;text-align:right;font-variant-numeric:tabular-nums}a{color:#026561}
+</style><main>
+<header><small>4F-11　/　MUJOCO　·　孪生世界选力实验</small><h1>知道哪边触限，能否选对外力？</h1>
+<div>6,400 组新场景　·　842 对主样本　·　选择让两块终点间距更大的外力</div></header>
+<section>
+<nav><select aria-label="场景" id="scene"></select><select aria-label="方法" id="method"></select><select aria-label="种子" id="seed"></select><select aria-label="测量" id="draw"></select></nav>
+<h2 id="heading"></h2><p>■ 轻块　● 重块　橙色表示已触限。虚线为上限，右侧为当前间距。四条记录从相同历史分叉。</p>
+<div class="scroll"><svg id="plot" viewBox="0 0 910 208"></svg></div>
+<footer><button id="toggle">暂停</button><input type="range" id="time" min="0" max="160" value="0" aria-label="时间"><b id="clock"></b><button id="end">看终点</button></footer>
+</section>
+<section>
+<nav><h2>160 ms 终点选力</h2><select id="mode" aria-label="终点替换"></select></nav>
+<p id="info"></p>
+<div class="scroll"><table><thead><tr><th>世界</th><th>5 N 轻块触限</th><th>触限分数</th><th>真实 Δ</th><th>应选</th><th>预测 Δ</th><th>实际选择</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div id="note"></div><small>Δ 是 5 N 间距减去 4.5 N 间距，单位 mm。正值选 5 N，负值选 4.5 N。触限探针独立评分。轨迹按 1 ms 记录，切换读出方式只改决策。使用真实终点仅供误差诊断。</small></section>
+<section><h2>怎样读这个案例</h2><p>默认选择 GRU-JEPA。先看两边的触限分数，再比较预测 Δ 与真实 Δ 的符号。切换轻块与重块真值，检查哪种替换能让模型改变选择。</p>
+<small>按每档限位选取最先出现的两对主样本。选力响应 R 表示真正应选 5 N 的世界获得更高的预测 Δ。双侧选对 U 要求每个世界独立选对。</small></section></main>
+<script>
+const cases=__SAMPLES__,answers=__ANSWERS__,el=id=>document.getElementById(id);
+function choices(id,labels){labels.forEach(v=>el(id).add(new Option(v)));el(id).onchange=update}
+choices('scene',cases.map(c=>'组 '+(c.g+1)+' / '+c.level+' mm'));
+choices('method',Object.keys(answers));el('method').value='GRU-JEPA';
+choices('seed',[2701,2702,2703].map(s=>'种子 '+s));choices('draw',Array.from({length:8},(_,k)=>'测量 '+(k+1)));
+choices('mode',['原模型','用轻块真实终点','用重块真实终点','减去无试探参考分差']);
+let playing=true,c;
+const force=d=>Math.abs(d)<=1e-7?'平局':d>0?'5 N':'4.5 N';
+function update(){
+ const i=el('scene').selectedIndex;c=cases[i];const p=answers[el('method').value][i][el('seed').selectedIndex][el('draw').selectedIndex];
+ const mode=el('mode').selectedIndex,k=[0,2,3,4][mode];
+ el('heading').textContent='上限 '+c.level+' mm　/　两种世界，两个候选动作';
+ el('info').textContent=['使用冻结模型预测的轻块和重块终点。','诊断用真值替换两档轻块终点，保留重块预测。','诊断用真值替换两档重块终点，保留轻块预测。','把两个世界的预测 Δ 同时减去参考分差，分数相对顺序不变。'][mode];
+ let correct=0;
+ el('rows').innerHTML=p.map((a,w)=>{
+ const h=c.first[w][1][0];correct+=Number(force(a[k])===force(c.delta[w]));
+ return '<tr>'+['AB'[w],h?h+' ms':'未触限',a[1].toFixed(3),c.delta[w].toFixed(3),force(c.delta[w]),a[k].toFixed(3),force(a[k])].map(v=>'<td>'+v+'</td>').join('')+'</tr>'}).join('');
+ let r=(p[0][k]-p[1][k])*Math.sign(c.delta[0])>1e-7,hr=(p[0][1]-p[1][1])*(c.first[0][1][0]?1:-1)>1e-10;
+ el('note').textContent='触限排序 '+(hr?'正确':'未通过')+'　·　选力响应 R '+(r?'正确':'未通过')+'　·　两边选对 '+correct+'/2';
+ paint()
+}
+function paint(){
+ const t=+el('time').value;el('clock').textContent=t+' ms';
+ const start=c.pos[0][0][0][0],x=v=>120+625*(v-start)/(c.level+2-start);
+ let svg='';
+ for(let i=0;i<4;i++){
+ let w=Math.floor(i/2),a=i%2,ps=c.pos[w][a].map(z=>z[t]);
+ svg+='<g transform="translate(0 '+(25+52*i)+')" fill="#12354a"><text y="6" font-weight="bold">'+'AB'[w]+' · '+(4.5+a*.5).toFixed(1)+' N</text><path stroke="#dce6ed" stroke-width="4" d="M120 0 H'+x(c.level)+'"/>';
+ ps.forEach((v,j)=>{let h=c.first[w][a][j],col=h&&t>=h?'#c34a20':j?'#386a9e':'#00796c';
+ svg+=j?'<circle fill="'+col+'" cx="'+x(v)+'" cy="7" r="7"/>':'<rect fill="'+col+'" x="'+(x(v)-7)+'" y="-15" width="14" height="14"/>'});
+ svg+='<text x="793" y="6">'+Math.abs(ps[0]-ps[1]).toFixed(3)+' mm</text></g>'}
+ el('plot').innerHTML=svg+'<path d="M'+x(c.level)+' 4 v200" stroke="#c34a20" stroke-width="2" stroke-dasharray="5 4"/>'
+}
+function play(b){playing=b;el('toggle').textContent=b?'暂停':'播放'}
+el('toggle').onclick=()=>play(!playing);el('time').oninput=()=>{play(false);paint()};el('end').onclick=()=>{play(false);el('time').value=160;paint()};
+update();let hold=0;setInterval(()=>{if(!playing)return;const t=+el('time').value;if(t===160&&++hold<38)return;hold=0;el('time').value=(t+1)%161;paint()},30)
+</script></html>

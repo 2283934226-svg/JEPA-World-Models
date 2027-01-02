@@ -1,0 +1,4 @@
+[{'zone': 'main', 'pairs': 842, 'groups': 818}, {'zone': 'opposite', 'pairs': 1091, 'groups': 1054}, {'zone': 'loose', 'pairs': 854, 'groups': 828}, {'zone': 'strict', 'pairs': 697, 'groups': 688}, {'zone': 'loose_opposite', 'pairs': 1820, 'groups': 1572}, {'zone': 'strict_opposite', 'pairs': 816, 'groups': 806}, {'zone': 'all', 'pairs': 19200, 'groups': 6400}, {'zone': '128', 'pairs': 462, 'groups': 462}, {'zone': '152', 'pairs': 335, 'groups': 335}, {'zone': '180', 'pairs': 45, 'groups': 45}]
+2701 complete
+2702 complete
+2703 complete

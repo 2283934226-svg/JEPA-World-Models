@@ -1,0 +1,65 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4F-10 · 冻结模型的孪生世界对照</title>
+<style>
+*{box-sizing:border-box}body{background:#f0f5f8;color:#13354c;font:15px/1.55 system-ui,sans-serif;margin:0}
+main{max-width:1010px;margin:auto;padding:24px 14px}h1{font-size:clamp(21px,3.3vw,30px);margin:3px 0}h2{margin:0;font-size:18px}
+header,section{padding:20px 26px;border-radius:13px;margin-bottom:14px;background:white}
+header{background:#12354a;color:white}header small{color:#7de2d1;letter-spacing:1px}header div{color:#d2e5eb}
+nav,footer{display:flex;align-items:center;gap:13px;flex-wrap:wrap}nav{justify-content:space-between;margin-bottom:16px}
+select,button{font:inherit;border:1px solid #c6d7df;border-radius:6px;padding:7px 12px;background:white;color:inherit;cursor:pointer}
+button{background:#08766c;color:white;border:0;min-width:74px}input{flex:1;min-width:100px;accent-color:#08766c}
+small,p,label{color:#4d677c;font-size:14px}p{margin:7px 0}svg{width:100%;min-width:580px;display:block}
+.scroll{overflow:auto}table{border-collapse:collapse;width:100%;white-space:nowrap;font-variant-numeric:tabular-nums}
+td,th{padding:9px 10px;text-align:right;border-bottom:1px solid #dce7ee}th{color:#4d677c;font-weight:500}td:first-child,th:first-child{text-align:left}
+#note{padding:10px 14px;background:#e9f6f5;color:#006a63;margin:13px 0 5px;border-radius:6px;font-weight:bold}
+#clock{width:75px;text-align:right;font-variant-numeric:tabular-nums}a{color:#026561}
+</style><main>
+<header><small>4F-10　 /　MUJOCO　·　独立开发验证</small><h1>能分辨哪边触限，也能估准剩余行程吗？</h1>
+<div>6,400 组新场景　·　2,254 对仅一方触限　·　模型与线性探针均冻结</div></header>
+<section>
+<nav><select aria-label="场景" id="scene"></select><select aria-label="方法" id="method"></select><select aria-label="种子" id="seed"></select><select aria-label="测量" id="draw"></select></nav>
+<h2 id="heading"></h2><p>下图回放两个世界的轻滑块。标记中心为当前位置，虚线为上限，橙色表示已激活限位约束。</p>
+<div class="scroll"><svg id="plot" viewBox="0 0 910 161"></svg></div>
+<footer><button id="toggle">暂停</button><input type="range" id="time" min="0" max="160" value="0" aria-label="时间"><b id="clock"></b><button id="end">看终点</button></footer>
+</section>
+<section><h2>160 ms 终点预测与真值</h2>
+<p>触限分数越高，越倾向于触限。逐例判断以零为阈值。余量为行程上限减终点位置，单位 mm。</p>
+<div class="scroll"><table><thead><tr><th>世界</th><th>真实触限</th><th>分类分数</th><th>判定</th><th>真实余量</th><th>线性回归</th><th>原模型</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div id="note"></div><p id="order"></p><small>负余量表示终点略超出软限位。分类分数未经概率校准。10NN 的探针读取两块预测余量。</small></section>
+<section><h2>如何读这组对照</h2>
+<p>默认案例中，GRU-JEPA 对两边都给了正分，但真实触限的 B 得分更高。排序正确，单独判断只对了一边。</p>
+<p>每档限位和外力展示首个触限结果不同的孪生对。轨迹取自仿真，每帧 1 ms，慢速循环。切换模型只改变预测，测量编号对应同一种子下的试探噪声。</p>
+<small>三种子平均，加入 JEPA 后 MLP 和 GRU 的触限排序分别改善 5.03 和 3.41 个百分点。MLP 的回归误差在种子 2702 下降，联合判据未通过。</small></section></main>
+<script>
+const cases=__SAMPLES__,answers=__ANSWERS__,el=id=>document.getElementById(id);
+function choices(id,labels){labels.forEach(v=>el(id).add(new Option(v)));el(id).onchange=update}
+choices('scene',cases.map(c=>c.limit+' mm  /  '+c.force.toFixed(1)+' N'));
+choices('method',Object.keys(answers));el('method').value='GRU-JEPA';
+choices('seed',[2701,2702,2703].map(s=>'种子 '+s));choices('draw',Array.from({length:8},(_,k)=>'测量 '+(k+1)));
+let playing=true,c;
+function update(){
+ const i=el('scene').selectedIndex;c=cases[i];const p=answers[el('method').value][i][el('seed').selectedIndex][el('draw').selectedIndex];
+ el('heading').textContent='组 '+(c.g+1)+'　/　相同历史、相同外力，两种物理响应';
+ let correct=0,err=0,native=0;
+ el('rows').innerHTML=p.map(([a,b,d],w)=>{
+ const hit=!!c.first[w],r=c.limit-c.pos[w][160];correct+=Number((a>=0)===hit);err+=Math.abs(b-r)/2;native+=Math.abs(d-r)/2;
+ return '<tr>'+['AB'[w],hit?c.first[w]+' ms':'未触限',a.toFixed(3),a>=0?'触限':'未触限',r.toFixed(3),b.toFixed(3),d.toFixed(3)].map(v=>'<td>'+v+'</td>').join('')+'</tr>'}).join('');
+ const x=(p[0][0]-p[1][0])*(c.first[0]?1:-1);
+ el('note').textContent=(Math.abs(x)<=1e-10?'并列':x>0?'排序正确':'排序错误')+'　·　逐例判对 '+correct+'/2　·　回归 MAE '+err.toFixed(3)+' mm　·　原模型 MAE '+native.toFixed(3)+' mm';
+ const gap=c.pos[1][160]-c.pos[0][160];
+ const winner=d=>Math.abs(d)<=1e-10?'并列':d<0?'A':'B';
+ el('order').textContent='哪边剩余行程更短？　真实 '+winner(gap)+'　·　线性回归 '+winner(p[0][1]-p[1][1])+'　·　原模型 '+winner(p[0][2]-p[1][2])+(Math.abs(gap)<=0.1?'　·　真实差值过小，统计时不计排序':'');
+ paint()
+}
+function paint(){
+ const t=+el('time').value;el('clock').textContent=t+' ms';
+ const x=v=>120+630*(v-c.pos[0][0])/(c.limit+2-c.pos[0][0]);
+ el('plot').innerHTML=c.pos.map((p,i)=>{
+ let y=30+78*i,col=c.first[i]&&t>=c.first[i]?'#c34a20':i?'#386a9e':'#00796c';
+ return '<g transform="translate(0 '+y+')" fill="'+col+'"><text y="6" font-weight="bold">世界 '+ 'AB'[i]+'</text><path stroke="#dce6ed" stroke-width="5" d="M120 0 H'+x(c.limit)+'"/><path stroke="'+col+'" stroke-width="4" d="M120 0 H'+x(p[t])+'"/><circle cx="'+x(p[t])+'" r="9"/><text x="790" y="6">'+p[t].toFixed(3)+' mm</text><text fill="#526a7d" x="120" y="31">质量 '+c.mass[i].toFixed(3)+' kg</text></g>'
+ }).join('')+'<path d="M'+x(c.limit)+' 4 v142" stroke="#c34a20" stroke-width="2" stroke-dasharray="5 4"/>'
+}
+function play(b){playing=b;el('toggle').textContent=b?'暂停':'播放'}
+el('toggle').onclick=()=>play(!playing);el('time').oninput=()=>{play(false);paint()};el('end').onclick=()=>{play(false);el('time').value=160;paint()};
+update();let hold=0;setInterval(()=>{if(!playing)return;const t=+el('time').value;if(t===160&&++hold<38)return;hold=0;el('time').value=(t+1)%161;paint()},30)
+</script></html>
